@@ -1,6 +1,6 @@
 Welcome to the FluentFTP wiki!
 
-This is mostly unused because all of the relavant docs are provided in the Readme.md file.
+The wiki is mostly unused because all of the relevant docs are provided in the Readme.md file.
 We only list untested code and other misc stuff here.
 
 ### X509 certificates for SFTP
