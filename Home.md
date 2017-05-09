@@ -14,7 +14,6 @@ We only list untested code and other misc stuff here.
 
 #### 16.5.0
 - Add async/await support to all methods for .NET 4.5 and onwards (Thank you [jblacker](https://github.com/jblacker))
-- 
 
 ### X509 certificates for SFTP
 
