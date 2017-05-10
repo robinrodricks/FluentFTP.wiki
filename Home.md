@@ -11,6 +11,7 @@ We only list untested code and other misc stuff here.
 - Add `existsMode` to UploadFile() and UploadFiles() allowing for skip/overwrite and append
 - Remove all usages of string.Format to fix reliability issues caused with UTF filenames
 - Fix issue of broken files when uploading/downloading through a FTP proxy
+- Improve performance of FileExists() and GetNameListing()
 
 #### 16.5.0
 - Add async/await support to all methods for .NET 4.5 and onwards (Thank you [jblacker](https://github.com/jblacker))
