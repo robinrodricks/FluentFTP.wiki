@@ -3,19 +3,6 @@ Welcome to the FluentFTP wiki!
 The wiki is mostly unused because all of the relevant docs are provided in the Readme.md file.
 We only list untested code and other misc stuff here.
 
-### Changelog
-
-#### 17.0.0
-- Add new OS-specific directory listing parsers to GetListing() and GetObjectInfo()
-- Support GetObjectInfo() even if machine listings are not supported by the server
-- Add `existsMode` to UploadFile() and UploadFiles() allowing for skip/overwrite and append
-- Remove all usages of string.Format to fix reliability issues caused with UTF filenames
-- Fix issue of broken files when uploading/downloading through a FTP proxy
-- Improve performance of FileExists() and GetNameListing()
-
-#### 16.5.0
-- Add async/await support to all methods for .NET 4.5 and onwards (Thank you [jblacker](https://github.com/jblacker))
-
 ### X509 certificates for SFTP
 
 Firstly see this FAQ entry - https://github.com/hgupta9/FluentFTP#client-certificates
