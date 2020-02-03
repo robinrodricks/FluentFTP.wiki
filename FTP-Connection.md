@@ -23,7 +23,7 @@
 
 ## FTP Settings
 
-*You can [automatically detect FTP connection settings](#faq_autodetect) that work with your server.*
+*You can [automatically detect FTP connection settings](https://github.com/robinrodricks/FluentFTP/wiki/Automatic-Connection#faq_autodetect) that work with your server.*
 
   - **DataConnectionType** - Active or Passive connection. **Default:** FtpDataConnectionType.AutoPassive (tries EPSV then PASV then gives up)
   
