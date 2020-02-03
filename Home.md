@@ -1,3 +1,9 @@
+# FluentFTP Examples
+
+- [Quick Start Example](/robinrodricks/FluentFTP/wiki/Quick-Start-Example) - A code snippet to get you started with FluentFTP
+
+- [Examples](https://github.com/robinrodricks/FluentFTP/tree/master/FluentFTP.Examples) - Example code that covers many of the basic use cases
+
 # FluentFTP Documentation
 
 ### 1. Connect to your FTP server
@@ -47,7 +53,5 @@
 - [Classes](/robinrodricks/FluentFTP/wiki/Classes) - A list of all the classes and their methods
 
 - [Contributing](/robinrodricks/FluentFTP/wiki/Contributing) - FAQs on using Github and creating pull requests
-
-- [Examples](https://github.com/robinrodricks/FluentFTP/tree/master/FluentFTP.Examples) - Example code that covers many of the basic use cases
 
 - [Notes](https://github.com/robinrodricks/FluentFTP/blob/master/NOTES.md) - Old notes and info
