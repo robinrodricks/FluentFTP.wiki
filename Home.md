@@ -32,6 +32,8 @@
 
 - [Troubleshooting](/robinrodricks/FluentFTP/wiki/Troubleshooting) - Common issues and how to fix them
 
+- [FAQs and commonly asked questions](https://github.com/robinrodricks/FluentFTP/issues?q=label%3Afaq+is%3Aclosed) - Issues that have already been solved.
+
 - [Timeouts and Sockets](/robinrodricks/FluentFTP/wiki/Timeouts-Sockets) - Modifying the timeout and advanced socket settings
 
 - [Path Utilities](/robinrodricks/FluentFTP/wiki/Path-Utilities) - Methods to work with FTP file and folder paths
@@ -43,8 +45,6 @@
 - [FTP Support Table](/robinrodricks/FluentFTP/wiki/FTP-Support) - The FTP commands supported by FluentFTP
 
 - [Classes](/robinrodricks/FluentFTP/wiki/Classes) - A list of all the classes and their methods
-
-- [FAQs and commonly asked questions](https://github.com/robinrodricks/FluentFTP/issues?q=label%3Afaq+is%3Aclosed) - Issues that have already been solved.
 
 - [Contributing](/robinrodricks/FluentFTP/wiki/Contributing) - FAQs on using Github and creating pull requests
 
