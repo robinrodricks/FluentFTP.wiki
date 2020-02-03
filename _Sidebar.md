@@ -1,4 +1,6 @@
-- [Quick Start Example](/robinrodricks/FluentFTP/wiki/Quick-Start-Example)
+- Examples
+  - [Quick Start Example](/robinrodricks/FluentFTP/wiki/Quick-Start-Example)
+  - [Examples](https://github.com/robinrodricks/FluentFTP/tree/master/FluentFTP.Examples)
 - [Documentation](/robinrodricks/FluentFTP/wiki)
   - [Automatic Connection](/robinrodricks/FluentFTP/wiki/Automatic-Connection)
   - [FTP Connection](/robinrodricks/FluentFTP/wiki/FTP-Connection)
