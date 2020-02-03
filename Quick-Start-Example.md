@@ -65,7 +65,7 @@ if (client.DirectoryExists("/htdocs/extras/")){ }
 
 // upload a file and retry 3 times before giving up
 client.RetryAttempts = 3;
-client.UploadFile(@"C:\MyVideo.mp4", "/htdocs/big.txt", FtpExists.Overwrite, false, FtpVerify.Retry);
+client.UploadFile(@"C:\MyVideo.mp4", "/htdocs/big.txt", FtpRemoteExists.Overwrite, false, FtpVerify.Retry);
 
 // disconnect! good bye!
 client.Disconnect();
@@ -138,7 +138,7 @@ if (await client.DirectoryExistsAsync("/htdocs/extras/")){ }
 
 // upload a file and retry 3 times before giving up
 client.RetryAttempts = 3;
-await client.UploadFileAsync(@"C:\MyVideo.mp4", "/htdocs/big.txt", FtpExists.Overwrite, false, FtpVerify.Retry);
+await client.UploadFileAsync(@"C:\MyVideo.mp4", "/htdocs/big.txt", FtpRemoteExists.Overwrite, false, FtpVerify.Retry);
 
 // disconnect! good bye!
 await client.DisconnectAsync();
