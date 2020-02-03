@@ -1,7 +1,5 @@
 ## API
 
-Please see these [FAQ entries](#faq_trace) for help on logging & debugging.
-
   - client.**OnLogEvent** - A property of `FtpClient`. Assign this to a callback that will be fired every time a message is logged.
   
   - FtpTrace.**LogFunctions** - Include high-level function calls in logs? **Default:** true.
