@@ -40,12 +40,12 @@
 
 - [FTP Support Table](/robinrodricks/FluentFTP/wiki/FTP-Support) - The FTP commands supported by FluentFTP
 
-- [Classes](/robinrodricks/FluentFTP/wiki/Classes)
+- [Classes](/robinrodricks/FluentFTP/wiki/Classes) - A list of all the classes and their methods
 
-### Old documentation
+- [FAQs and commonly asked questions](https://github.com/robinrodricks/FluentFTP/issues?q=label%3Afaq+is%3Aclosed) - Issues that have already been solved.
 
-**Note:** Check these [FAQs and commonly asked questions](https://github.com/robinrodricks/FluentFTP/issues?q=label%3Afaq+is%3Aclosed) that have already been solved.
+- [Contributing](/robinrodricks/FluentFTP/wiki/Contributing) - FAQs on using Github and creating pull requests
 
-- [Examples](https://github.com/robinrodricks/FluentFTP/tree/master/FluentFTP.Examples)
+- [Examples](https://github.com/robinrodricks/FluentFTP/tree/master/FluentFTP.Examples) - Example code that covers many of the basic use cases
 
-- [Notes](https://github.com/robinrodricks/FluentFTP/blob/master/NOTES.md)
+- [Notes](https://github.com/robinrodricks/FluentFTP/blob/master/NOTES.md) - Old notes and info
