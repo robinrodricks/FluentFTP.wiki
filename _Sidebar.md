@@ -16,4 +16,4 @@
 - [Powershell Usage](/robinrodricks/FluentFTP/wiki/Powershell)
 - [FTP Support Table](/robinrodricks/FluentFTP/wiki/FTP-Support)
 - [Classes](/robinrodricks/FluentFTP/wiki/Classes)
-- (Contributing)(/robinrodricks/FluentFTP/wiki/Contributing)
+- [Contributing](/robinrodricks/FluentFTP/wiki/Contributing)
