@@ -1,0 +1,259 @@
+## API
+
+<a name="highlevel"></a>
+*High-level API:*
+
+  - **Upload**() - Uploads a Stream or byte[] to the server. Returns true if succeeded, false if failed or file does not exist. Exceptions are thrown for critical errors. Supports very large files since it uploads data in chunks.
+
+  - **Download**() - Downloads a file from the server to a Stream or byte[]. Returns true if succeeded, false if failed or file does not exist. Exceptions are thrown for critical errors. Supports very large files since it downloads data in chunks.
+
+  - **UploadFile**() - Uploads a file from the local file system to the server. Use `FtpExists.Append` to resume a partial upload. Returns true if succeeded, false if failed or file does not exist. Exceptions are thrown for critical errors. Supports very large files since it uploads data in chunks. Optionally [verifies the hash](#faq_verifyhash) of a file & retries transfer if hash mismatches.
+
+  - **DownloadFile**() - Downloads a file from the server to the local file system. Use `FtpLocalExists.Append` to resume a partial download. Returns true if succeeded, false if failed or file does not exist. Exceptions are thrown for critical errors. Supports very large files since it downloads data in chunks. Local directories are created if they do not exist. Optionally [verifies the hash](#faq_verifyhash) of a file & retries transfer if hash mismatches.
+
+  - **UploadFiles**() - Uploads multiple files from the local file system to a single folder on the server. Returns the number of files uploaded. Skipped files are not counted. User-defined error handling for exceptions during file upload (ignore/abort/throw).  Optionally [verifies the hash](#faq_verifyhash) of a file & retries transfer if hash mismatches. Faster than calling `UploadFile()` multiple times.
+
+  - **DownloadFiles**() - Downloads multiple files from server to a single directory on the local file system. Returns the number of files downloaded. Skipped files are not counted. User-defined error handling for exceptions during file download (ignore/abort/throw). Optionally [verifies the hash](#faq_verifyhash) of a file & retries transfer if hash mismatches.
+
+<a name="lowlevel"></a>
+*Low-level API:*
+
+  - **OpenRead**() - *(Prefer using `Download()` for downloading to a `Stream` or `byte[]`)* Open a stream to the specified file for reading. Returns a [standard `Stream`](#stream-handling). Please call `GetReply()` after you have successfully transfered the file to read the "OK" command sent by the server and prevent stale data on the socket.
+  
+  - **OpenWrite**() - *(Prefer using `Upload()` for uploading a `Stream` or `byte[]`)* Opens a stream to the specified file for writing. Returns a [standard `Stream`](#stream-handling), any data written will overwrite the file, or create the file if it does not exist. Please call `GetReply()` after you have successfully transfered the file to read the "OK" command sent by the server and prevent stale data on the socket.
+  
+  - **OpenAppend**() - *(Prefer using `Upload()` with `FtpExists.Append` for uploading a `Stream` or `byte[]`)* Opens a stream to the specified file for appending. Returns a [standard `Stream`](#stream-handling), any data written wil be appended to the end of the file. Please call `GetReply()` after you have successfully transfered the file to read the "OK" command sent by the server and prevent stale data on the socket.
+
+
+## Settings
+
+  - **RetryAttempts** - The retry attempts allowed when a verification failure occurs during download or upload. **Default:** 1.
+  
+  - **TransferChunkSize** - Chunk size (in bytes) used during upload/download of files. **Default:** 65536 (65 KB).
+  
+  - **UploadRateLimit** - Rate limit for uploads (in kbyte/s), honored by [high level API](#highlevel). **Default:** 0 (Unlimited).
+  
+  - **DownloadRateLimit** - Rate limit for downloads (in kbyte/s), honored by [high level API](#highlevel). **Default:** 0 (Unlimited).
+  
+  - **UploadDataType** - Upload files in ASCII or Binary mode? **Default:** FtpDataType.Binary.
+  
+  - **DownloadDataType** - Download files in ASCII or Binary mode? **Default:** FtpDataType.Binary.
+
+  - **NoopInterval** - Time to wait (in milliseconds) between sending NOOP commands to keep the control socket alive during long file transfers. Setting this interval too low will have a negative impact on performance. Setting this interval to 0 disables NOOP commands altogether. Decrease this setting if you are getting timeouts during file transfers. [Read the PR notes for suggested values for this property.](https://github.com/robinrodricks/FluentFTP/pull/504) **Default:** 15000 (15 seconds).
+
+
+
+
+## FAQs
+
+  - [How can I track the progress of file transfers?](#faq_progress)
+  - [How can I upload data created on the fly?](#faq_uploadbytes)
+  - [How can I download data without saving it to disk?](#faq_downloadbytes)
+  - [How can I resume downloading a file?](#faq_resumedownload)
+  - [How can I resume uploading a file?](#faq_uploadmissing)
+  - [How can I throttle the speed of upload/download?](#faq_throttle)
+  - [How do I append to a file?](#faq_append)
+  - [How do I download files using the low-level API?](#faq_downloadlow)
+  - [How can I upload/download files with Unicode filenames when my server does not support UTF8?](#faq_utf)
+
+
+
+--------------------------------------------------------
+<a name="faq_progress"></a>
+**How can I track the progress of file transfers?**
+
+All of the [high-level methods](#highlevel) provide a `progress` argument that can be used to track upload/download progress.
+
+To use this, first create a callback method to provide to the Upload/Download method. This will be called with an `FtpProgress` object, containing the percentage transferred as well as various statistics.
+
+If you are creating your UI in WinForms, create a `ProgressBar` with the `Minimum` = 0 and `Maximum` = 100.
+
+*Using the asynchronous API:*
+```cs
+// Callback method that accepts a FtpProgress object
+Progress<FtpProgress> progress = new Progress<FtpProgress>(x => {
+
+	// When progress in unknown, -1 will be sent
+	if (x.Progress < 0){
+		progressBar.IsIndeterminate = true;
+	}else{
+		progressBar.IsIndeterminate = false;
+		progressBar.Value = x;
+	}
+});
+```
+
+*Using the synchronous API:*
+```cs
+// Callback method that accepts a FtpProgress object
+Action<FtpProgress> progress = new Action<FtpProgress>(x => {
+
+	// When progress in unknown, -1 will be sent
+	if (x.Progress < 0){
+		progressBar.IsIndeterminate = true;
+	}else{
+		progressBar.IsIndeterminate = false;
+		progressBar.Value = x;
+	}
+});
+```
+
+Now call the Upload/Download method providing the new `progress` object that you just created.
+
+*Using the asynchronous API:*
+```cs
+await client.DownloadFileAsync(localPath, remotePath, FtpLocalExists.Overwrite, FluentFTP.FtpVerify.Retry, progress);
+```
+
+*Using the synchronous API:*
+```cs
+client.DownloadFile(localPath, remotePath, FtpLocalExists.Overwrite, FluentFTP.FtpVerify.Retry, progress);
+```
+
+For .NET 2.0 users, pass an implementation of the `IProgress` class. The `Report()` method of the object you pass will be called with the progress value.
+
+
+--------------------------------------------------------
+<a name="faq_uploadbytes"></a>
+**How can I upload data created on the fly?**
+
+Use Upload() for uploading a `Stream` or `byte[]`.
+
+
+--------------------------------------------------------
+<a name="faq_downloadbytes"></a>
+**How can I download data without saving it to disk?**
+
+Use Download() for downloading to a `Stream` or `byte[]`.
+
+
+--------------------------------------------------------
+<a name="faq_resumedownload"></a>
+**How can I resume downloading a file?**
+
+Use DownloadFile() or DownloadFiles() with the `existsMode` set to `FtpLocalExists.Append`.
+
+```cs
+// download only the missing part of the file
+// by comparing its file size to the size of the local file
+client.DownloadFile(@"C:\MyVideo.mp4", "/htdocs/MyVideo.mp4", FtpLocalExists.Append);
+```
+
+Other options are:
+
+  - `FtpLocalExists.Skip` - If the local file exists, we blindly skip downloading it without any more checks.
+  
+  - `FtpLocalExists.Overwrite` - If the local file exists, we restart the download and overwrite the file. 
+  
+  - `FtpLocalExists.Append` - If the local file exists, we resume the download by checking the local file size, and append the missing data to the file.
+
+
+--------------------------------------------------------
+<a name="faq_uploadmissing"></a>
+**How can I resume uploading a file?**
+
+Using the new UploadFile() API:
+```cs
+// we compare the length of the offline file vs the online file,
+// and only write the missing part to the server
+client.UploadFile("C:\bigfile.iso", "/htdocs/bigfile.iso", FtpExists.Append);
+```
+
+
+--------------------------------------------------------
+<a name="faq_throttle"></a>
+**How can I throttle the speed of upload/download?**
+
+Set the `UploadRateLimit` and `DownloadRateLimit` properties to control the speed of data transfer. Only honored by the [high-level API](#highlevel), for both the synchronous and async versions, such as:
+
+- Upload() / Download()
+- UploadFile() / DownloadFile()
+- UploadFiles() / DownloadFiles()
+
+See this [post](https://github.com/robinrodricks/FluentFTP/pull/446#issuecomment-528769465) for more information on the recent improvements to throttling.
+
+--------------------------------------------------------
+<a name="faq_append"></a>
+**How do I append to a file?**
+
+Using the UploadFile() API:
+```cs
+// append data to an existing copy of the file
+File.AppendAllText(@"C:\readme.txt", "text to be appended" + Environment.NewLine);
+
+// only the new part of readme.txt will be written to the server
+client.UploadFile("C:\readme.txt", "/htdocs/readme.txt", FtpExists.Append);
+```
+
+Using the stream-based OpenAppend() API:
+```cs
+using (FtpClient conn = new FtpClient()) {
+	conn.Host = "localhost";
+	conn.Credentials = new NetworkCredential("ftptest", "ftptest");
+	
+	using (Stream ostream = conn.OpenAppend("/full/or/relative/path/to/file")) {
+		try {
+			ostream.Position = ostream.Length;
+			var sr = new StreamWriter(ostream);
+			sr.WriteLine(...);
+		}
+		finally {
+			ostream.Close();
+			conn.GetReply(); // to read the success/failure response from the server
+		}
+	}
+}
+```
+
+
+--------------------------------------------------------
+<a name="faq_downloadlow"></a>
+**How do I download files using the low-level API?**
+
+Using the OpenRead() API:
+
+```cs
+// create remote FTP stream and local file stream
+using (var remoteFileStream = client.OpenRead(remotePath, FtpDataType.Binary)){
+	using (var newFileStream = File.Create(localPath)){
+	
+		// read 8KB at a time (you can increase this)
+		byte[] buffer = new byte[8 * 1024];
+
+		// download file to local stream
+		int len;
+		while ((len = remoteFileStream.Read(buffer, 0, buffer.Length)) > 0){
+			newFileStream.Write(buffer, 0, len);
+		}
+	}
+}
+
+// read the FTP response and prevent stale data on the socket
+client.GetReply();
+```
+
+
+--------------------------------------------------------
+<a name="faq_utf"></a>
+**How can I upload/download files with Unicode filenames when my server does not support UTF8?**
+
+Set the [connection encoding](#faq_utf) manually to ensure that special characters work properly.
+
+The default codepage that you should use is `1252 Windows Western`. It has support for English + European characters (accented chars).
+
+```cs
+client.Encoding = System.Text.Encoding.GetEncoding(1252); // ANSI codepage 1252 (Windows Western)
+```
+
+Here is the full list of codepages based on the charset you need:
+
+  - 874 – English + Thai
+  - 1250 – English + Central Europe
+  - 1251 – English + Cyrillic (Russian)
+  - 1252 – English + European (accented characters)
+  - 1253 – English + Greek
+  - 1254 – English + Turkish
+  - 1255 – English + Hebrew
+  - 1256 – English + Arabic
+  - 1257 – English + Baltic
+  - 1258 – English + Vietnamese
