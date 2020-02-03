@@ -1,10 +1,14 @@
 # FluentFTP Documentation
 
+### 1. Connect to your FTP server
+
 - [Automatic Connection](/robinrodricks/FluentFTP/wiki/Automatic-Connection) - Auto detecting FTP/FTPS settings that work with your server
 
 - [FTP Connection](/robinrodricks/FluentFTP/wiki/FTP-Connection) - Connecting to a FTP server over plaintext HTTP
 
 - [FTPS Connection](/robinrodricks/FluentFTP/wiki/FTPS-Connection) - Connecting to a FTPS server over SSL/TLS
+
+### 2. Perform FTP commands
 
 - [Server Information](/robinrodricks/FluentFTP/wiki/Server-Information) - Getting info about your server, its OS, etc
 
@@ -20,7 +24,9 @@
 
 - [File Hashing](/robinrodricks/FluentFTP/wiki/File-Hashing) - Hashing and CRC commands performed on the server side
 
-- [Logging](/robinrodricks/FluentFTP/wiki/Logging) - Logging for debugging and production use
+### 3. Logging and troubleshooting
+
+- [Logging](/robinrodricks/FluentFTP/wiki/Logging) - Logging for debugging or production use
 
 - [Troubleshooting](/robinrodricks/FluentFTP/wiki/Troubleshooting) - Common issues and how to fix them
 
@@ -28,20 +34,18 @@
 
 - [Path Utilities](/robinrodricks/FluentFTP/wiki/Path-Utilities) - Methods to work with FTP file and folder paths
 
+### Other information
+
 - [Powershell Usage](/robinrodricks/FluentFTP/wiki/Powershell) - Using FluentFTP from Powershell scripts
 
 - [FTP Support Table](/robinrodricks/FluentFTP/wiki/FTP-Support) - The FTP commands supported by FluentFTP
 
 - [Classes](/robinrodricks/FluentFTP/wiki/Classes)
 
-## Misc Topics
+### Old documentation
+
+**Note:** Check these [FAQs and commonly asked questions](https://github.com/robinrodricks/FluentFTP/issues?q=label%3Afaq+is%3Aclosed) that have already been solved.
 
 - [Examples](https://github.com/robinrodricks/FluentFTP/tree/master/FluentFTP.Examples)
 
-- [Release Notes](https://github.com/robinrodricks/FluentFTP/blob/master/RELEASES.md)
-
 - [Notes](https://github.com/robinrodricks/FluentFTP/blob/master/NOTES.md)
-
-## FAQs
-
-**Note:** Check these [FAQs and commonly asked questions](https://github.com/robinrodricks/FluentFTP/issues?q=label%3Afaq+is%3Aclosed) that have already been solved.
