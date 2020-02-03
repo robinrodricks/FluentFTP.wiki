@@ -1,4 +1,5 @@
 - [Documentation](/robinrodricks/FluentFTP/wiki)
+  - [Logging](/robinrodricks/FluentFTP/wiki/Logging)
   - [Automatic Connection](/robinrodricks/FluentFTP/wiki/Automatic-Connection)
   - [FTP Connection](/robinrodricks/FluentFTP/wiki/FTP-Connection)
   - [FTPS Connection](/robinrodricks/FluentFTP/wiki/FTPS-Connection)
