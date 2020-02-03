@@ -21,13 +21,12 @@ foreach (FtpListItem item in client.GetListing("/htdocs")) {
 		// get the file size
 		long size = client.GetFileSize(item.FullName);
 		
+		// calculate a hash for the file on the server side (default algorithm)
+		FtpHash hash = client.GetHash(item.FullName);
 	}
 	
 	// get modified date/time of the file or folder
 	DateTime time = client.GetModifiedTime(item.FullName);
-	
-	// calculate a hash for the file on the server side (default algorithm)
-	FtpHash hash = client.GetHash(item.FullName);
 	
 }
 
@@ -96,14 +95,12 @@ foreach (FtpListItem item in await client.GetListingAsync("/htdocs")) {
 		// get the file size
 		long size = await client.GetFileSizeAsync(item.FullName);
 		
+		// calculate a hash for the file on the server side (default algorithm)
+		FtpHash hash = await client.GetHashAsync(item.FullName);
 	}
 	
 	// get modified date/time of the file or folder
 	DateTime time = await client.GetModifiedTimeAsync(item.FullName);
-	
-	// calculate a hash for the file on the server side (default algorithm)
-	FtpHash hash = await client.GetHashAsync(item.FullName);
-	
 }
 
 // upload a file
