@@ -32,7 +32,7 @@
 
 - [Troubleshooting](/robinrodricks/FluentFTP/wiki/Troubleshooting) - Common issues and how to fix them
 
-- [FAQs and commonly asked questions](https://github.com/robinrodricks/FluentFTP/issues?q=label%3Afaq+is%3Aclosed) - Issues that have already been solved.
+- [Commonly asked questions](https://github.com/robinrodricks/FluentFTP/issues?q=label%3Afaq+is%3Aclosed) - Issues that have already been solved.
 
 - [Timeouts and Sockets](/robinrodricks/FluentFTP/wiki/Timeouts-Sockets) - Modifying the timeout and advanced socket settings
 
