@@ -13,9 +13,3 @@
   - **SetFilePermissions**() - Modifies the permissions of the given file/folder, given seperate owner/group/other values (`FtpPermission` enum).
 
 
-
-## FAQs
-
-
-
---------------------------------------------------------
