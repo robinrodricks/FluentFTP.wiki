@@ -13,6 +13,6 @@
   - [Path Utilities](/robinrodricks/FluentFTP/wiki/Path-Utilities)
   - [Logging](/robinrodricks/FluentFTP/wiki/Logging)
   - [Troubleshooting](/robinrodricks/FluentFTP/wiki/Troubleshooting)
-  - [Powershell Usage](/robinrodricks/FluentFTP/wiki/Powershell)
-  - [FTP Support Table](/robinrodricks/FluentFTP/wiki/FTP-Support)
+- [Powershell Usage](/robinrodricks/FluentFTP/wiki/Powershell)
+- [FTP Support Table](/robinrodricks/FluentFTP/wiki/FTP-Support)
 - [Classes](/robinrodricks/FluentFTP/wiki/Classes)
