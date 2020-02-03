@@ -8,6 +8,8 @@
 
 - [FTPS Connection](/robinrodricks/FluentFTP/wiki/FTPS-Connection) - Connecting to a FTPS server over SSL/TLS
 
+- [FTPS Proxies](/robinrodricks/FluentFTP/wiki/FTPS-Proxies) - Connecting to an FTP/FTPS server through a Proxy
+
 ### 2. Perform FTP commands
 
 - [Server Information](/robinrodricks/FluentFTP/wiki/Server-Information) - Getting info about your server, its OS, etc
