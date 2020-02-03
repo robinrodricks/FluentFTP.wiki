@@ -1,5 +1,18 @@
 ## API
 
+  - **new FtpClient**() - Creates and returns a new FTP client instance.
+  
+  - **Host** - The FTP server IP or hostname. Required.
+  
+  - **Port** - The FTP port to connect to. **Default:** Auto (990)
+  
+  - **Credentials** - The FTP username & password to use. Must be a valid user account registered with the server. **Default:** `anonymous/anonymous`
+  
+  - **Connect**() - Connects to an FTP server (uses TLS/SSL if configured).
+  
+  - **Disconnect**() - Closes the connection to the server immediately.
+  
+  - **IsConnected** - Checks if the connection is still alive.
 
 ## FTPS Settings
 
