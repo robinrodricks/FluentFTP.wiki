@@ -48,7 +48,6 @@
 ## FAQs
 
   - [How do I login with an anonymous FTP account?](#faq_loginanon)
-  - [How do I login with an FTP proxy?](#faq_loginproxy)
 
 
 
@@ -60,10 +59,3 @@ Do NOT set the `Credentials` property, so we can login anonymously. Or you can m
 ```cs
 client.Credentials = new NetworkCredential("anonymous", "anonymous");
 ```
-
---------------------------------------------------------
-<a name="faq_loginproxy"></a>
-**How do I login with an FTP proxy?**
-
-Create a new instance of `FtpClientHttp11Proxy` or `FtpClientUserAtHostProxy` and use FTP properties/methods like normal.
-
