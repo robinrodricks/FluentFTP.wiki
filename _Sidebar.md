@@ -1,4 +1,4 @@
-- [FluentFTP Documentation](/robinrodricks/FluentFTP/wiki)
+- [Documentation](/robinrodricks/FluentFTP/wiki)
   - [Automatic Connection](/robinrodricks/FluentFTP/wiki/Automatic-Connection)
   - [FTP Connection](/robinrodricks/FluentFTP/wiki/FTP-Connection)
   - [FTPS Connection](/robinrodricks/FluentFTP/wiki/FTPS-Connection)
@@ -13,4 +13,4 @@
   - [Path Utilities](/robinrodricks/FluentFTP/wiki/Path-Utilities)
   - [Powershell Usage](/robinrodricks/FluentFTP/wiki/Powershell)
   - [FTP Support Table](/robinrodricks/FluentFTP/wiki/FTP-Support)
-- [FluentFTP Classes](/robinrodricks/FluentFTP/wiki/Classes)
+- [Classes](/robinrodricks/FluentFTP/wiki/Classes)
