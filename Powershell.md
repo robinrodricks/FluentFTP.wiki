@@ -1,4 +1,4 @@
-## Powershell
+## Use FluentFTP from Powershell
 
 You can use FluentFTP to transfer files to your FTP servers from your Powershell scripts. To get started:
 
