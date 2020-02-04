@@ -59,47 +59,6 @@ Creates a new instance of an FTP Client, with the given host, port and credentia
 
 Add a custom listener here to get events every time a message is logged.
 
-<a name='F-FluentFTP-FtpClient-_EPSVNotSupported'></a>
-### _EPSVNotSupported
-
-Used to improve performance of OpenPassiveDataStream.
-Enhanced-passive mode is tried once, and if not supported, is not tried again.
-
-<a name='F-FluentFTP-FtpClient-_FileSizeASCIINotSupported'></a>
-### _FileSizeASCIINotSupported
-
-Used to improve performance of GetFileSize.
-SIZE command is tried, and if the server cannot send it in ASCII mode, we switch to binary each time you call GetFileSize.
-However most servers will support ASCII, so we can get the file size without switching to binary, improving performance.
-
-<a name='F-FluentFTP-FtpClient-_RecursiveListSupported'></a>
-### _RecursiveListSupported
-
-Used to improve performance of GetListing.
-You can set this to true by setting the RecursiveList property.
-
-<a name='F-FluentFTP-FtpClient-m_asyncmethods'></a>
-### m_asyncmethods
-
-A list of asynchronous methods that are in progress
-
-<a name='F-FluentFTP-FtpClient-m_lastCommandUtc'></a>
-### m_lastCommandUtc
-
-When last command was sent (NOOP or other), for having [Noop](#M-FluentFTP-FtpClient-Noop 'FluentFTP.FtpClient.Noop')
-respect the [NoopInterval](#P-FluentFTP-FtpClient-NoopInterval 'FluentFTP.FtpClient.NoopInterval').
-
-<a name='F-FluentFTP-FtpClient-m_lock'></a>
-### m_lock
-
-Used for internally synchronizing access to this
-object from multiple threads
-
-<a name='F-FluentFTP-FtpClient-m_stream'></a>
-### m_stream
-
-Control connection socket stream
-
 <a name='P-FluentFTP-FtpClient-ActivePorts'></a>
 ### ActivePorts
 
