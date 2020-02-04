@@ -4,6 +4,10 @@
 - [FtpDataType](https://github.com/robinrodricks/FluentFTP/wiki/Enum-FtpDataType)
 - [FtpIpVersion](https://github.com/robinrodricks/FluentFTP/wiki/Enum-FtpIpVersion)
 
+### FTP Command results
+
+- [FtpResponseType](https://github.com/robinrodricks/FluentFTP/wiki/Enum-FtpResponseType)
+
 ### Server information
 
 - [FtpServer](https://github.com/robinrodricks/FluentFTP/wiki/Enum-FtpServer)
@@ -33,7 +37,6 @@
 
 - [FtpFileSystemObjectSubType](https://github.com/robinrodricks/FluentFTP/wiki/Enum-FtpFileSystemObjectSubType)
 - [FtpFileSystemObjectType](https://github.com/robinrodricks/FluentFTP/wiki/Enum-FtpFileSystemObjectType)
-- [FtpResponseType](https://github.com/robinrodricks/FluentFTP/wiki/Enum-FtpResponseType)
 
 ### Rule options
 
