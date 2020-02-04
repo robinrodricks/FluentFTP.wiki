@@ -1,20 +1,40 @@
-- [FtpCapability](https://github.com/robinrodricks/FluentFTP/wiki/Enum-FtpCapability)
+### FTP Connection settings
+
 - [FtpDataConnectionType](https://github.com/robinrodricks/FluentFTP/wiki/Enum-FtpDataConnectionType)
 - [FtpDataType](https://github.com/robinrodricks/FluentFTP/wiki/Enum-FtpDataType)
+- [FtpIpVersion](https://github.com/robinrodricks/FluentFTP/wiki/Enum-FtpIpVersion)
+
+### Server information
+
+- [FtpServer](https://github.com/robinrodricks/FluentFTP/wiki/Enum-FtpServer)
+- [FtpOperatingSystem](https://github.com/robinrodricks/FluentFTP/wiki/Enum-FtpOperatingSystem)
+- [FtpCapability](https://github.com/robinrodricks/FluentFTP/wiki/Enum-FtpCapability)
+
+### File information
+
+- [FtpPermission](https://github.com/robinrodricks/FluentFTP/wiki/Enum-FtpPermission)
+
+### File transfer options
+
 - [FtpDate](https://github.com/robinrodricks/FluentFTP/wiki/Enum-FtpDate)
 - [FtpError](https://github.com/robinrodricks/FluentFTP/wiki/Enum-FtpError)
 - [FtpExists](https://github.com/robinrodricks/FluentFTP/wiki/Enum-FtpExists)
+- [FtpHashAlgorithm](https://github.com/robinrodricks/FluentFTP/wiki/Enum-FtpHashAlgorithm)
+- [FtpLocalExists](https://github.com/robinrodricks/FluentFTP/wiki/Enum-FtpLocalExists)
+- [FtpRemoteExists](https://github.com/robinrodricks/FluentFTP/wiki/Enum-FtpRemoteExists)
+- [FtpFolderSyncMode](https://github.com/robinrodricks/FluentFTP/wiki/Enum-FtpFolderSyncMode)
+
+### Directory listing options
+
+- [FtpListOption](https://github.com/robinrodricks/FluentFTP/wiki/Enum-FtpListOption)
+- [FtpParser](https://github.com/robinrodricks/FluentFTP/wiki/Enum-FtpParser)
+
+### Directory listing results
+
 - [FtpFileSystemObjectSubType](https://github.com/robinrodricks/FluentFTP/wiki/Enum-FtpFileSystemObjectSubType)
 - [FtpFileSystemObjectType](https://github.com/robinrodricks/FluentFTP/wiki/Enum-FtpFileSystemObjectType)
-- [FtpFolderSyncMode](https://github.com/robinrodricks/FluentFTP/wiki/Enum-FtpFolderSyncMode)
-- [FtpHashAlgorithm](https://github.com/robinrodricks/FluentFTP/wiki/Enum-FtpHashAlgorithm)
-- [FtpIpVersion](https://github.com/robinrodricks/FluentFTP/wiki/Enum-FtpIpVersion)
-- [FtpListOption](https://github.com/robinrodricks/FluentFTP/wiki/Enum-FtpListOption)
-- [FtpLocalExists](https://github.com/robinrodricks/FluentFTP/wiki/Enum-FtpLocalExists)
-- [FtpOperatingSystem](https://github.com/robinrodricks/FluentFTP/wiki/Enum-FtpOperatingSystem)
-- [FtpOperator](https://github.com/robinrodricks/FluentFTP/wiki/Enum-FtpOperator)
-- [FtpParser](https://github.com/robinrodricks/FluentFTP/wiki/Enum-FtpParser)
-- [FtpPermission](https://github.com/robinrodricks/FluentFTP/wiki/Enum-FtpPermission)
-- [FtpRemoteExists](https://github.com/robinrodricks/FluentFTP/wiki/Enum-FtpRemoteExists)
 - [FtpResponseType](https://github.com/robinrodricks/FluentFTP/wiki/Enum-FtpResponseType)
-- [FtpServer](https://github.com/robinrodricks/FluentFTP/wiki/Enum-FtpServer)
+
+### Rule options
+
+- [FtpOperator](https://github.com/robinrodricks/FluentFTP/wiki/Enum-FtpOperator)
