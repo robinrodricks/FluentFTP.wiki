@@ -52,7 +52,7 @@
 
 - [Notes](https://github.com/robinrodricks/FluentFTP/blob/master/NOTES.md) - Old notes and info
 
-## FluentFTP API Reference
+# FluentFTP API Reference
 
 - [Classes](/robinrodricks/FluentFTP/wiki/Classes) - A list of all the classes and their methods
 
