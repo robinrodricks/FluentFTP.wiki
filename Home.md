@@ -44,13 +44,17 @@
 
 - [Path Utilities](/robinrodricks/FluentFTP/wiki/Path-Utilities) - Methods to work with FTP file and folder paths
 
-### Other information
+### API Reference
+
+- [Classes](/robinrodricks/FluentFTP/wiki/Classes) - A list of all the classes and their methods
+
+- [Enums](/robinrodricks/FluentFTP/wiki/Enums) - A list of all the enums and their options
 
 - [Powershell Usage](/robinrodricks/FluentFTP/wiki/Powershell) - Using FluentFTP from Powershell scripts
 
-- [FTP Support Table](/robinrodricks/FluentFTP/wiki/FTP-Support) - The FTP commands supported by FluentFTP
+### Other information
 
-- [Classes](/robinrodricks/FluentFTP/wiki/Classes) - A list of all the classes and their methods
+- [FTP Support Table](/robinrodricks/FluentFTP/wiki/FTP-Support) - The FTP commands supported by FluentFTP
 
 - [Contributing](/robinrodricks/FluentFTP/wiki/Contributing) - FAQs on using Github and creating pull requests
 
