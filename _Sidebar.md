@@ -17,7 +17,9 @@
   - [Troubleshooting](/robinrodricks/FluentFTP/wiki/Troubleshooting)
   - [Timeouts and Sockets](/robinrodricks/FluentFTP/wiki/Timeouts-Sockets)
   - [Path Utilities](/robinrodricks/FluentFTP/wiki/Path-Utilities)
-- [Powershell Usage](/robinrodricks/FluentFTP/wiki/Powershell)
+- API
+  - [Powershell Usage](/robinrodricks/FluentFTP/wiki/Powershell)
+  - [Classes](/robinrodricks/FluentFTP/wiki/Classes)
+  - [Enums](/robinrodricks/FluentFTP/wiki/Enums)
 - [FTP Support Table](/robinrodricks/FluentFTP/wiki/FTP-Support)
-- [Classes](/robinrodricks/FluentFTP/wiki/Classes)
 - [Contributing](/robinrodricks/FluentFTP/wiki/Contributing)
