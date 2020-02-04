@@ -1,4 +1,4 @@
-- Examples
+- [Examples](/robinrodricks/FluentFTP/wiki/Examples)
   - [Quick Start Example](/robinrodricks/FluentFTP/wiki/Quick-Start-Example)
   - [Examples](https://github.com/robinrodricks/FluentFTP/tree/master/FluentFTP.Examples)
 - [Documentation](/robinrodricks/FluentFTP/wiki)
@@ -19,7 +19,7 @@
   - [Path Utilities](/robinrodricks/FluentFTP/wiki/Path-Utilities)
   - [FTP Support Table](/robinrodricks/FluentFTP/wiki/FTP-Support)
   - [Contributing](/robinrodricks/FluentFTP/wiki/Contributing)
-- API
+- [API](/robinrodricks/FluentFTP/wiki/API)
   - [Classes](/robinrodricks/FluentFTP/wiki/Classes)
   - [Enums](/robinrodricks/FluentFTP/wiki/Enums)
   - [Powershell Usage](/robinrodricks/FluentFTP/wiki/Powershell)
