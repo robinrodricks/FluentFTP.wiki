@@ -84,29 +84,6 @@
 - [FtpExtensions](https://github.com/robinrodricks/FluentFTP/wiki/Class-FtpExtensions)
 - [FtpHash](https://github.com/robinrodricks/FluentFTP/wiki/Class-FtpHash)
 
-### Enums
-
-- [FtpCapability](https://github.com/robinrodricks/FluentFTP/wiki/Enum-FtpCapability)
-- [FtpDataConnectionType](https://github.com/robinrodricks/FluentFTP/wiki/Enum-FtpDataConnectionType)
-- [FtpDataType](https://github.com/robinrodricks/FluentFTP/wiki/Enum-FtpDataType)
-- [FtpDate](https://github.com/robinrodricks/FluentFTP/wiki/Enum-FtpDate)
-- [FtpError](https://github.com/robinrodricks/FluentFTP/wiki/Enum-FtpError)
-- [FtpExists](https://github.com/robinrodricks/FluentFTP/wiki/Enum-FtpExists)
-- [FtpFileSystemObjectSubType](https://github.com/robinrodricks/FluentFTP/wiki/Enum-FtpFileSystemObjectSubType)
-- [FtpFileSystemObjectType](https://github.com/robinrodricks/FluentFTP/wiki/Enum-FtpFileSystemObjectType)
-- [FtpFolderSyncMode](https://github.com/robinrodricks/FluentFTP/wiki/Enum-FtpFolderSyncMode)
-- [FtpHashAlgorithm](https://github.com/robinrodricks/FluentFTP/wiki/Enum-FtpHashAlgorithm)
-- [FtpIpVersion](https://github.com/robinrodricks/FluentFTP/wiki/Enum-FtpIpVersion)
-- [FtpListOption](https://github.com/robinrodricks/FluentFTP/wiki/Enum-FtpListOption)
-- [FtpLocalExists](https://github.com/robinrodricks/FluentFTP/wiki/Enum-FtpLocalExists)
-- [FtpOperatingSystem](https://github.com/robinrodricks/FluentFTP/wiki/Enum-FtpOperatingSystem)
-- [FtpOperator](https://github.com/robinrodricks/FluentFTP/wiki/Enum-FtpOperator)
-- [FtpParser](https://github.com/robinrodricks/FluentFTP/wiki/Enum-FtpParser)
-- [FtpPermission](https://github.com/robinrodricks/FluentFTP/wiki/Enum-FtpPermission)
-- [FtpRemoteExists](https://github.com/robinrodricks/FluentFTP/wiki/Enum-FtpRemoteExists)
-- [FtpResponseType](https://github.com/robinrodricks/FluentFTP/wiki/Enum-FtpResponseType)
-- [FtpServer](https://github.com/robinrodricks/FluentFTP/wiki/Enum-FtpServer)
-
 ### Exceptions and errors
 
 - [FtpException](https://github.com/robinrodricks/FluentFTP/wiki/Class-FtpException)
