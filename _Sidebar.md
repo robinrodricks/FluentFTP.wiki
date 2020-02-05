@@ -9,6 +9,7 @@
   - [Server Information](/robinrodricks/FluentFTP/wiki/Server-Information)
   - [Directory Listing](/robinrodricks/FluentFTP/wiki/Directory-Listing)
   - [Directory Transfer](/robinrodricks/FluentFTP/wiki/Directory-Transfer)
+  - [Rules](/robinrodricks/FluentFTP/wiki/Rules)
   - [File Transfer](/robinrodricks/FluentFTP/wiki/File-Transfer)
   - [File Management](/robinrodricks/FluentFTP/wiki/File-Management)
   - [File Permissions](/robinrodricks/FluentFTP/wiki/File-Permissions)
