@@ -109,7 +109,7 @@ Use Upload() for uploading a `Stream` or `byte[]`.
 
 
 <a name="faq_downloadbytes"></a>
-**How can I download data without saving it to disk?**
+### How can I download data without saving it to disk?
 
 Use Download() for downloading to a `Stream` or `byte[]`.
 
