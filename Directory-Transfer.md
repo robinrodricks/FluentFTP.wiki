@@ -59,5 +59,6 @@ var rules = new List<FtpRule>{
    new FtpSizeRule(FtpOperator.LessThan, 1000000000)           // only allow files <1 GB
 };
 
-client.DownloadDirectory(@"C:\website\attachments\", @"/public_html/attachments", FtpFolderSyncMode.Update, FtpLocalExists.Skip, FtpVerify.None, rules);
+client.DownloadDirectory(@"C:\website\attachments\", @"/public_html/attachments",
+    FtpFolderSyncMode.Update, FtpLocalExists.Skip, FtpVerify.None, rules);
 ```
