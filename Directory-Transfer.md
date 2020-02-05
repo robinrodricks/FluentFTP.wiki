@@ -47,3 +47,17 @@ The rules that are supported are listed here:
 | **[FtpFileNameRule](https://github.com/robinrodricks/FluentFTP/wiki/Class-FtpFileNameRule)**  		| `names`	| Only transfer files of a certain name, or blacklist files of a certain name |
 | **[FtpFolderNameRule](https://github.com/robinrodricks/FluentFTP/wiki/Class-FtpFolderNameRule)**  	| `names`	| Only transfer folders of a certain name, or blacklist folders of a certain name |
 | **[FtpSizeRule](https://github.com/robinrodricks/FluentFTP/wiki/Class-FtpSizeRule)**  		| `ruleOperator, x, y`	| Only transfer files within a certain size, or blacklist files above/below a certain size |
+
+
+## How do I use rules to only download PDF files under 1 GB?
+
+Declare the rules and then call `DownloadDirectory` or `UploadDirectory` with those rules:
+
+```cs
+var rules = new List<FtpRule>{
+   new FtpFileExtensionRule(true, new List<string>{ "pdf" }),    // only allow PDF files
+   new FtpSizeRule(FtpOperator.LessThan, 1000000000)             // only allow files under 1 GB
+};
+
+client.DownloadDirectory(@"C:\website\attachments\", @"/public_html/attachments", FtpFolderSyncMode.Update, FtpLocalExists.Skip, FtpVerify.None, rules);
+```
