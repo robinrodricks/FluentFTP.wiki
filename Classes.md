@@ -1,13 +1,13 @@
 ## FTPClient API
 
-### Client classes
+#### Client classes
 
 - [FtpClient](https://github.com/robinrodricks/FluentFTP/wiki/Class-FtpClient)
 - [FtpClientBlueCoatProxy](https://github.com/robinrodricks/FluentFTP/wiki/Class-FtpClientBlueCoatProxy)
 - [FtpClientHttp11Proxy](https://github.com/robinrodricks/FluentFTP/wiki/Class-FtpClientHttp11Proxy)
 - [FtpClientUserAtHostProxy](https://github.com/robinrodricks/FluentFTP/wiki/Class-FtpClientUserAtHostProxy)
 
-### Connection and disconnection methods
+#### Connection and disconnection methods
 
 - [FtpClient.Authenticate\(\)](https://github.com/robinrodricks/FluentFTP/wiki/Class-FtpClient-Authenticate)
 - [FtpClient.AutoConnect\(\)](https://github.com/robinrodricks/FluentFTP/wiki/Class-FtpClient-AutoConnect)
@@ -15,7 +15,7 @@
 - [FtpClient.Connect\(\)](https://github.com/robinrodricks/FluentFTP/wiki/Class-FtpClient-Connect)
 - [FtpClient.Disconnect\(\)](https://github.com/robinrodricks/FluentFTP/wiki/Class-FtpClient-Disconnect)
 
-### Special command methods
+#### Special command methods
 
 - [FtpClient.SetDataType\(\)](https://github.com/robinrodricks/FluentFTP/wiki/Class-FtpClient-SetDataType)
 - [FtpClient.WorkingDirectory\(\)](https://github.com/robinrodricks/FluentFTP/wiki/Class-FtpClient-WorkingDirectory)
@@ -23,12 +23,12 @@
 - [FtpClient.Noop\(\)](https://github.com/robinrodricks/FluentFTP/wiki/Class-FtpClient-Noop)
 - [FtpClient.GetReply\(\)](https://github.com/robinrodricks/FluentFTP/wiki/Class-FtpClient-GetReply)
 
-### File and directory listing methods
+#### File and directory listing methods
 
 - [FtpClient.GetListing\(\)](https://github.com/robinrodricks/FluentFTP/wiki/Class-FtpClient-GetListing)
 - [FtpClient.GetNameListing\(\)](https://github.com/robinrodricks/FluentFTP/wiki/Class-FtpClient-GetNameListing)
 
-### File and directory transfer methods
+#### File and directory transfer methods
 
 - [FtpClient.Download\(\)](https://github.com/robinrodricks/FluentFTP/wiki/Class-FtpClient-Download)
 - [FtpClient.DownloadDirectory\(\)](https://github.com/robinrodricks/FluentFTP/wiki/Class-FtpClient-DownloadDirectory)
@@ -39,7 +39,7 @@
 - [FtpClient.UploadFile\(\)](https://github.com/robinrodricks/FluentFTP/wiki/Class-FtpClient-UploadFile)
 - [FtpClient.UploadFiles\(\)](https://github.com/robinrodricks/FluentFTP/wiki/Class-FtpClient-UploadFiles)
 
-### File and directory manipulation methods
+#### File and directory manipulation methods
 
 - [FtpClient.Chmod\(\)](https://github.com/robinrodricks/FluentFTP/wiki/Class-FtpClient-Chmod)
 - [FtpClient.CreateDirectory\(\)](https://github.com/robinrodricks/FluentFTP/wiki/Class-FtpClient-CreateDirectory)
@@ -58,7 +58,7 @@
 - [FtpClient.MoveFile\(\)](https://github.com/robinrodricks/FluentFTP/wiki/Class-FtpClient-MoveFile)
 - [FtpClient.Rename\(\)](https://github.com/robinrodricks/FluentFTP/wiki/Class-FtpClient-Rename)
 
-### Low level filestream methods
+#### Low level filestream methods
 
 - [FtpClient.OpenAppend\(\)](https://github.com/robinrodricks/FluentFTP/wiki/Class-FtpClient-OpenAppend)
 - [FtpClient.OpenRead\(\)](https://github.com/robinrodricks/FluentFTP/wiki/Class-FtpClient-OpenRead)
