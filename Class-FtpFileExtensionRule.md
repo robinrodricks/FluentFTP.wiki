@@ -11,8 +11,8 @@ Only accept files that have the given extension, or exclude files of a given ext
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| whitelist | [System.Boolean](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Boolean 'System.Boolean') | If true, only files of the given extension are downloaded. If false, files of the given extension are excluded. |
-| exts | [System.Collections.Generic.IList{System.String}](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Collections.Generic.IList 'System.Collections.Generic.IList{System.String}') | The extensions to match |
+| whitelist | [Boolean](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Boolean 'System.Boolean') | If true, only files of the given extension are downloaded. If false, files of the given extension are excluded. |
+| exts | [List<String>](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Collections.Generic.IList 'System.Collections.Generic.IList{System.String}') | The extensions to match |
 
 <a name='F-FluentFTP-Rules-FtpFileExtensionRule-Exts'></a>
 ### Exts
