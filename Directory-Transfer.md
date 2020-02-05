@@ -24,8 +24,26 @@
 
 ## How do I tell if some files failed to transfer?
 
-You can check the list of `FtpResult` objects returned by the method. You can filter all the objects where `result.IsSuccess = false` and then you can read the `result.Exception` property to get the exact error that caused it to fail.
+You can check the list of [`FtpResult`](https://github.com/robinrodricks/FluentFTP/wiki/Class-FtpResult) objects returned by the method. You can filter all the objects where `result.IsSuccess = false` and then you can read the `result.Exception` property to get the exact error that caused it to fail.
 
-If any files already existed in the target and they were skipped, then the result object will have `result.IsSkipped = true` and `result.IsSuccess = true`.
+- If any files already existed in the target and they were skipped, then the result object will have `result.IsSkipped = true` and `result.IsSuccess = true`.
 
-The files that were actually copied or overwritten will have `result.IsSkipped = false` and `result.IsSuccess = true`.
+- If any files did not pass the rules provided and thus were skipped for copying, then the result object will have `result.IsSkipped = true` and `result.IsSkippedByRule = true` and `result.IsSuccess = true`.
+
+- The files that were actually copied or overwritten will have `result.IsSkipped = false` and `result.IsSuccess = true`.
+
+
+## What kinds of rules are supported and how does the rule engine work?
+
+Rules allow you to declaratively specify which files and folders should be copied and which should be skipped. There are rules that let you filter on file extension (eg: upload only PDF files) or file size (eg: upload files smaller than 100 MB) and various other parameters.
+
+Only files that pass *all* the rules are copied from the source to the target. If you are using *Mirror* mode then the files that fail the rules will be also deleted from the target.
+
+The rules that are supported are listed here:
+
+| Rule Class			| Parameters				| Description                  	|
+|---------------		|-----------				|---------------------------	|
+| **[FtpFileExtensionRule](https://github.com/robinrodricks/FluentFTP/wiki/Class-FtpFileExtensionRule)**  	| `extensions`	| Only transfer files of a certain extension, or blacklist files of a certain extension.|
+| **[FtpFileNameRule](https://github.com/robinrodricks/FluentFTP/wiki/Class-FtpFileNameRule)**  		| `names`	| Only transfer files of a certain name, or blacklist files of a certain name |
+| **[FtpFolderNameRule](https://github.com/robinrodricks/FluentFTP/wiki/Class-FtpFolderNameRule)**  	| `names`	| Only transfer folders of a certain name, or blacklist folders of a certain name |
+| **[FtpSizeRule](https://github.com/robinrodricks/FluentFTP/wiki/Class-FtpSizeRule)**  		| `ruleOperator, x, y`	| Only transfer files within a certain size, or blacklist files above/below a certain size |
