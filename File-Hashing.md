@@ -31,10 +31,8 @@
 
 
 
-## FAQs
-
 <a name="faq_hashing"></a>
-### What kind of hashing commands are supported?
+## What kind of hashing commands are supported?
 
 We support XCRC, XMD5, and XSHA which are non-standard commands and contain no kind of formal specification. They are not guaranteed to work and you are strongly encouraged to check the FtpClient.Capabilities flags for the respective flag (XCRC, XMD5, XSHA1, XSHA256, XSHA512) before calling these methods.
 
@@ -45,7 +43,7 @@ Support for the HASH command has been added to FluentFTP. It supports retrieving
 
 
 <a name="faq_verifyhash"></a>
-### How do I verify the hash/checksum of a file and retry if the checksum mismatches?
+## How do I verify the hash/checksum of a file and retry if the checksum mismatches?
 
 Add the `FtpVerify` options to UploadFile() or DownloadFile() to enable automatic checksum verification.
 ```cs
