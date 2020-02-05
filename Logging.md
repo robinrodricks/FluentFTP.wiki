@@ -30,19 +30,8 @@
 
 
 
-## FAQs
-  - [How do I trace FTP commands for debugging?](#faq_trace)
-  - [How do I log all FTP commands to a file for debugging?](#faq_logfile)
-  - [How do I log only critical errors to a file?](#faq_logfile2)
-  - [How do I disable logging of function calls?](#faq_logfunc)
-  - [How do I omit sensitive information from the logs?](#faq_hidelog)
-  - [How do I use third-party logging frameworks like NLog?](#faq_log)
-
-
-
---------------------------------------------------------
 <a name="faq_trace"></a>
-**How do I trace FTP commands for debugging?**
+## How do I trace FTP commands for debugging?
 
 Do this at program startup (since its static it takes effect for all FtpClient instances.)
 
@@ -68,9 +57,9 @@ Alternatively you can hook onto `client.OnLogEvent` to get a callback every time
 
 
 
---------------------------------------------------------
+
 <a name="faq_logfile"></a>
-**How do I log all FTP commands to a file for debugging?**
+## How do I log all FTP commands to a file for debugging?
 
 Do this at program startup (since its static it takes effect for all FtpClient instances.)
 
@@ -93,9 +82,9 @@ FtpTrace.LogIP = false; 	// hide FTP server IP addresses
 ```
 
 
---------------------------------------------------------
+
 <a name="faq_logfile2"></a>
-**How do I log only critical errors to a file?**
+## How do I log only critical errors to a file?
 
 This is the recommended configuration for a production server. Only supported in .NET Framework version.
 
@@ -108,9 +97,9 @@ FtpTrace.AddListener(new TextWriterTraceListener("log_file.txt"){
 ```
 
 
---------------------------------------------------------
+
 <a name="faq_logfunc"></a>
-**How do I disable logging of function calls?**
+## How do I disable logging of function calls?
 
 Do this at program startup (since its static it takes effect for all FtpClient instances.)
 ```cs
@@ -118,9 +107,9 @@ FtpTrace.LogFunctions = false;
 ```
 
 
---------------------------------------------------------
+
 <a name="faq_hidelog"></a>
-**How do I omit sensitive information from the logs?**
+## How do I omit sensitive information from the logs?
 
 Use these settings to control what data is included in the logs:
 
@@ -129,9 +118,10 @@ Use these settings to control what data is included in the logs:
   - `FtpTrace.LogIP` - Log FTP server IP addresses?
 
 
---------------------------------------------------------
+
+
 <a name="faq_log"></a>
-**How do I use third-party logging frameworks like NLog?**
+## How do I use third-party logging frameworks like NLog?
 
 FluentFTP has a built-in [`TraceSource`](https://msdn.microsoft.com/en-us/library/system.diagnostics.tracesource(v=vs.110).aspx) named "FluentFTP" that can be used for debugging and logging purposes.  This is currently available for all .NET Framework versions except for .NET Standard.  Any implementation of [`TraceListener`](https://msdn.microsoft.com/en-us/library/system.diagnostics.tracelistener(v=vs.110).aspx) can be attached to the library either programmatically or via configuration in your app.config or web.config file.  This will allow for direct logging or forwarding to third-party logging frameworks.
 
