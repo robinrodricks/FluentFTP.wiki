@@ -47,7 +47,7 @@
 ## FAQs
 
 <a name="faq_progress"></a>
-### How can I track the progress of file transfers?*
+### How can I track the progress of file transfers?
 
 All of the [high-level methods](#highlevel) provide a `progress` argument that can be used to track upload/download progress.
 
