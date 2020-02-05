@@ -1,10 +1,10 @@
 ## API
 
-  - **new FtpClientHttp11Proxy**() - Creates a new FTP client to connect using an HTTP 1.1 proxy.
+  - **new [FtpClientHttp11Proxy](https://github.com/robinrodricks/FluentFTP/wiki/Class-FtpClientHttp11Proxy)**() - Creates a new FTP client to connect using an HTTP 1.1 proxy.
   
-  - **new FtpClientUserAtHostProxy**() - Creates a new FTP client to connect using a User@Host proxy.
+  - **new [FtpClientUserAtHostProxy](https://github.com/robinrodricks/FluentFTP/wiki/Class-FtpClientUserAtHostProxy)**() - Creates a new FTP client to connect using a User@Host proxy.
   
-  - **new FtpClientBlueCoatProxy**() - Creates a new FTP client to connect using the BlueCoat proxy.
+  - **new [FtpClientBlueCoatProxy](https://github.com/robinrodricks/FluentFTP/wiki/Class-FtpClientBlueCoatProxy)**() - Creates a new FTP client to connect using the BlueCoat proxy.
   
 ## FAQs
 
