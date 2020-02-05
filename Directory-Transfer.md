@@ -12,4 +12,8 @@
   
     - In *Update* mode, we will only download missing files and preserve any extra files on disk. This is useful when you want to simply download missing files from an FTP directory.
 
+## What is the difference between the Mirror and Update modes?
 
+*Mirror* mode is a bit more dangerous because files are deleted from the target if they are not present in the source. This is very useful when you want to create an exact backup, for example, and when you want the backup to contain only the files that are in the source and nothing more.
+
+*Update* mode is safer and simply transfers the missing files (or overwrites all the files if `FtpRemoteExists.Overwrite` is used). And *Update* mode does not delete anything from the target.
