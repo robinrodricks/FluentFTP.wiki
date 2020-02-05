@@ -47,13 +47,8 @@
 
 ## FAQs
 
-  - [How do I login with an anonymous FTP account?](#faq_loginanon)
-
-
-
---------------------------------------------------------
 <a name="faq_loginanon"></a>
-**How do I login with an anonymous FTP account? / I'm getting login errors but I can login fine in Firefox/Filezilla**
+### How do I login with an anonymous FTP account? / I'm getting login errors but I can login fine in Firefox/Filezilla
 
 Do NOT set the `Credentials` property, so we can login anonymously. Or you can manually specify the following:
 ```cs
