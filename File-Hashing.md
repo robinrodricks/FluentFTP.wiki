@@ -4,29 +4,29 @@
 
 *Standard commands supported by most servers*
 
-  - **HashAlgorithms** - Get the hash types supported by the server, if any (represented by flags).
+  - **[HashAlgorithms](https://github.com/robinrodricks/FluentFTP/wiki/Enum-FtpHashAlgorithm)** - Get the hash types supported by the server, if any (represented by flags).
   
-  - **GetHash**() - Gets the hash of an object on the server using the currently selected hash algorithm. Supported algorithms are available in the `HashAlgorithms` property. You should confirm that it's not equal to `FtpHashAlgorithm.NONE` (which means the server does not support the HASH command).
+  - **[GetHash](https://github.com/robinrodricks/FluentFTP/wiki/Class-FtpClient-GetHashAndChecksum)**() - Gets the hash of an object on the server using the currently selected hash algorithm. Supported algorithms are available in the `HashAlgorithms` property. You should confirm that it's not equal to `FtpHashAlgorithm.NONE` (which means the server does not support the HASH command).
   
-  - **GetHashAlgorithm**() - Query the server for the currently selected hash algorithm for the HASH command. 
+  - **[GetHashAlgorithm](https://github.com/robinrodricks/FluentFTP/wiki/Class-FtpClient-HashAlgorithm)**() - Query the server for the currently selected hash algorithm for the HASH command. 
   
-  - **SetHashAlgorithm**() - Selects a hash algorithm for the HASH command, and stores this selection on the server. 
+  - **[SetHashAlgorithm](https://github.com/robinrodricks/FluentFTP/wiki/Class-FtpClient-HashAlgorithm)**() - Selects a hash algorithm for the HASH command, and stores this selection on the server. 
 
 *Non-standard commands supported by certain servers only. [Learn more](#faq_hashing)*
 
-  - **GetChecksum**() - Retrieves a checksum of the given file using a checksumming method that the server supports, if any. The algorithm used goes in this order : HASH, MD5, XMD5, XSHA1, XSHA256, XSHA512, XCRC.
+  - **[GetChecksum](https://github.com/robinrodricks/FluentFTP/wiki/Class-FtpClient-GetHashAndChecksum)**() - Retrieves a checksum of the given file using a checksumming method that the server supports, if any. The algorithm used goes in this order : HASH, MD5, XMD5, XSHA1, XSHA256, XSHA512, XCRC.
   
-  - **GetMD5**() - Retrieves the MD5 checksum of the given file, if the server supports it.
+  - **[GetMD5](https://github.com/robinrodricks/FluentFTP/wiki/Class-FtpClient-GetHashAndChecksum)**() - Retrieves the MD5 checksum of the given file, if the server supports it.
   
-  - **GetXMD5**() - Retrieves the MD5 checksum of the given file, if the server supports it.
+  - **[GetXMD5](https://github.com/robinrodricks/FluentFTP/wiki/Class-FtpClient-GetHashAndChecksum)**() - Retrieves the MD5 checksum of the given file, if the server supports it.
   
-  - **GetXSHA1**() - Retrieves the SHA1 checksum of the given file, if the server supports it.
+  - **[GetXSHA1](https://github.com/robinrodricks/FluentFTP/wiki/Class-FtpClient-GetHashAndChecksum)**() - Retrieves the SHA1 checksum of the given file, if the server supports it.
   
-  - **GetXSHA256**() - Retrieves the SHA256 checksum of the given file, if the server supports it.
+  - **[GetXSHA256](https://github.com/robinrodricks/FluentFTP/wiki/Class-FtpClient-GetHashAndChecksum)**() - Retrieves the SHA256 checksum of the given file, if the server supports it.
   
-  - **GetXSHA512**() - Retrieves the SHA512 checksum of the given file, if the server supports it.
+  - **[GetXSHA512](https://github.com/robinrodricks/FluentFTP/wiki/Class-FtpClient-GetHashAndChecksum)**() - Retrieves the SHA512 checksum of the given file, if the server supports it.
   
-  - **GetXCRC**() - Retrieves the CRC32 checksum of the given file, if the server supports it.
+  - **[GetXCRC](https://github.com/robinrodricks/FluentFTP/wiki/Class-FtpClient-GetHashAndChecksum)**() - Retrieves the CRC32 checksum of the given file, if the server supports it.
 
 
 
