@@ -6,7 +6,7 @@
 	
 	- `Name` : The name of the object. (minus the path)
 
-	- `FullName` : The full file path of the object. If filenames look wrong, select the [correct encoding](#faq_utf).
+	- `FullName` : The full file path of the object. If filenames look wrong, select the [correct encoding](https://github.com/robinrodricks/FluentFTP/wiki/File-Transfer#how-can-i-uploaddownload-files-with-unicode-filenames-when-my-server-does-not-support-utf8).
 
 	- `Created` : The created date/time of the object. **Default:** `DateTime.MinValue` if not provided by server.
 
