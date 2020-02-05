@@ -18,6 +18,8 @@
 
 - [Directory Transfer](/robinrodricks/FluentFTP/wiki/Directory-Transfer) - Uploading or downloading an entire directory
 
+- [Rules](/robinrodricks/FluentFTP/wiki/Rules) - Only transfer files matching these rules, or blacklist files matching them
+
 - [File Transfer](/robinrodricks/FluentFTP/wiki/File-Transfer) - Uploading or downloading a single file
 
 - [File Management](/robinrodricks/FluentFTP/wiki/File-Management) - Creating directories, renaming/moving files, etc
