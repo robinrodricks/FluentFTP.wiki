@@ -55,8 +55,8 @@ Declare the rules and then call `DownloadDirectory` or `UploadDirectory` with th
 
 ```cs
 var rules = new List<FtpRule>{
-   new FtpFileExtensionRule(true, new List<string>{ "pdf" }),    // only allow PDF files
-   new FtpSizeRule(FtpOperator.LessThan, 1000000000)             // only allow files under 1 GB
+   new FtpFileExtensionRule(true, new List<string>{ "pdf" }),  // only allow PDF files
+   new FtpSizeRule(FtpOperator.LessThan, 1000000000)           // only allow files <1 GB
 };
 
 client.DownloadDirectory(@"C:\website\attachments\", @"/public_html/attachments", FtpFolderSyncMode.Update, FtpLocalExists.Skip, FtpVerify.None, rules);
