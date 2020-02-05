@@ -21,11 +21,6 @@
 
 
 
-## FAQs
-  - [What does `EnableThreadSafeDataConnections` do?](#faq_etsdc)
-
-
-
 
 <a name="faq_etsdc"></a>
 ## What does `EnableThreadSafeDataConnections` do?
