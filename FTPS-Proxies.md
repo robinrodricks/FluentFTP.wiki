@@ -15,10 +15,12 @@ Create a new instance of one of the proxy classes and then use any of the [avail
 
 
 ```csharp
-// create an FTP client
-FtpClient client = new FtpClient("123.123.123.123");
-
-// if you don't specify login credentials, we use the "anonymous" user account
+// create an FTP client connecting through a HTTP 1.1 Proxy
+var proxy = new ProxyInfo(){
+    Address = new Uri("http://myproxy.com/"),
+};
+FtpClient client = new FtpClientHttp11Proxy(proxy);
+client.Host = "123.123.123.123";
 client.Credentials = new NetworkCredential("david", "pass123");
 
 // begin connecting to the server
