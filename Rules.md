@@ -2,9 +2,9 @@
 
 These methods currently support the rule engine.
 
-  - **UploadDirectory**()
+  - **[UploadDirectory](https://github.com/robinrodricks/FluentFTP/wiki/Class-FtpClient-UploadDirectory)**()
 
-  - **DownloadDirectory**()
+  - **[DownloadDirectory](https://github.com/robinrodricks/FluentFTP/wiki/Class-FtpClient-DownloadDirectory)**()
 
 
 ## What kinds of rules are supported and how do rules work?
