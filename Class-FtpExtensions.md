@@ -116,48 +116,6 @@ Converts a file size in bytes to a string representation (eg. 12345 becomes 12.3
 
 Converts a file size in bytes to a string representation (eg. 12345 becomes 12.3 KB)
 
-<a name='M-FluentFTP-FtpExtensions-FromAsync``5-System-Threading-Tasks-TaskFactory,System-Func{``0,``1,``2,``3,System-AsyncCallback,System-Object,System-IAsyncResult},System-Func{System-IAsyncResult,``4},``0,``1,``2,``3,System-Object-'></a>
-### FromAsync\`\`5(factory,beginMethod,endMethod,arg1,arg2,arg3,arg4,state)
-
-This creates a [Task\`1](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Threading.Tasks.Task`1 'System.Threading.Tasks.Task`1') that represents a pair of begin and end methods
-that conform to the Asynchronous Programming Model pattern.  This extends the maximum amount of arguments from
- [](#o-System-Threading-TaskFactory-FromAsync 'System.Threading.TaskFactory.FromAsync') to 4 from a 3.
-
-##### Returns
-
-The created [Task\`1](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Threading.Tasks.Task`1 'System.Threading.Tasks.Task`1') that represents the asynchronous operation
-
-##### Parameters
-
-| Name | Type | Description |
-| ---- | ---- | ----------- |
-| factory | [System.Threading.Tasks.TaskFactory](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Threading.Tasks.TaskFactory 'System.Threading.Tasks.TaskFactory') | The [TaskFactory](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Threading.Tasks.TaskFactory 'System.Threading.Tasks.TaskFactory') used |
-| beginMethod | [System.Func{\`\`0,\`\`1,\`\`2,\`\`3,System.AsyncCallback,System.Object,System.IAsyncResult}](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Func 'System.Func{``0,``1,``2,``3,System.AsyncCallback,System.Object,System.IAsyncResult}') | The delegate that begins the asynchronous operation |
-| endMethod | [System.Func{System.IAsyncResult,\`\`4}](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Func 'System.Func{System.IAsyncResult,``4}') | The delegate that ends the asynchronous operation |
-| arg1 | [\`\`0](#T-``0 '``0') | The first argument passed to the `beginMethod` delegate |
-| arg2 | [\`\`1](#T-``1 '``1') | The second argument passed to the `beginMethod` delegate |
-| arg3 | [\`\`2](#T-``2 '``2') | The third argument passed to the `beginMethod` delegate |
-| arg4 | [\`\`3](#T-``3 '``3') | The forth argument passed to the `beginMethod` delegate |
-| state | [System.Object](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Object 'System.Object') | An object containing data to be used by the `beginMethod` delegate |
-
-##### Generic Types
-
-| Name | Description |
-| ---- | ----------- |
-| TArg1 | The type of the first argument passed to the `beginMethod` delegate |
-| TArg2 | The type of the second argument passed to the `beginMethod` delegate |
-| TArg3 | The type of the third argument passed to the `beginMethod` delegate |
-| TArg4 | The type of the forth argument passed to the `beginMethod` delegate |
-| TResult | The type of the result. |
-
-##### Exceptions
-
-| Name | Description |
-| ---- | ----------- |
-| [System.ArgumentNullException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.ArgumentNullException 'System.ArgumentNullException') | beginMethod is null
-or
-endMethod is null |
-
 <a name='M-FluentFTP-FtpExtensions-GetFtpDate-System-String,System-Globalization-DateTimeStyles-'></a>
 ### GetFtpDate(date,style)
 
