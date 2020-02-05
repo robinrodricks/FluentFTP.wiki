@@ -12,7 +12,7 @@ Only accept files that have the given name, or exclude files of a given name.
 | Name | Type | Description |
 | ---- | ---- | ----------- |
 | whitelist | [Boolean](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Boolean 'System.Boolean') | If true, only files of the given name are downloaded. If false, files of the given name are excluded. |
-| names | [List<String>](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Collections.Generic.IList 'System.Collections.Generic.IList{System.String}') | The files names to match |
+| names | [List\<String\>](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Collections.Generic.IList 'System.Collections.Generic.IList{System.String}') | The files names to match |
 
 <a name='F-FluentFTP-Rules-FtpFileNameRule-Names'></a>
 ### Names
