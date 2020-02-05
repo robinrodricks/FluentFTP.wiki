@@ -45,10 +45,8 @@
   - **AddressResolver** - Delegate used for resolving local address, used for active data connections. This can be used in case you're behind a router, but port forwarding is configured to forward the ports from your router to your internal IP. In that case, we need to send the router's IP instead of our internal IP.
   
 
-## FAQs
-
 <a name="faq_loginanon"></a>
-### How do I login with an anonymous FTP account? / I'm getting login errors but I can login fine in Firefox/Filezilla
+## How do I login with an anonymous FTP account? / I'm getting login errors but I can login fine in Firefox/Filezilla
 
 Do NOT set the `Credentials` property, so we can login anonymously. Or you can manually specify the following:
 ```cs
