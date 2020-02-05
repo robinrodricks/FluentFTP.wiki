@@ -5,10 +5,9 @@
   - **AutoConnect**() - Automatically discover working FTP connection settings and use those to connect to the server.
   
 
-## FAQs
 
 <a name="faq_autodetect"></a>
-### How do I auto-detect the correct connection settings?
+## How do I auto-detect the correct connection settings?
 
 Use this code:
 
@@ -27,7 +26,7 @@ Once you find a working connection profile, use the generated code to quickly co
 
 
 <a name="faq_autoconnect"></a>
-### How do I auto-connect to an FTP or FTPS server?
+## How do I auto-connect to an FTP or FTPS server?
 
 Use this code:
 ```cs
