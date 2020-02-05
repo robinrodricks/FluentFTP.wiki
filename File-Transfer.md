@@ -46,21 +46,8 @@
 
 ## FAQs
 
-  - [How can I track the progress of file transfers?](#faq_progress)
-  - [How can I upload data created on the fly?](#faq_uploadbytes)
-  - [How can I download data without saving it to disk?](#faq_downloadbytes)
-  - [How can I resume downloading a file?](#faq_resumedownload)
-  - [How can I resume uploading a file?](#faq_uploadmissing)
-  - [How can I throttle the speed of upload/download?](#faq_throttle)
-  - [How do I append to a file?](#faq_append)
-  - [How do I download files using the low-level API?](#faq_downloadlow)
-  - [How can I upload/download files with Unicode filenames when my server does not support UTF8?](#faq_utf)
-
-
-
---------------------------------------------------------
 <a name="faq_progress"></a>
-**How can I track the progress of file transfers?**
+### How can I track the progress of file transfers?*
 
 All of the [high-level methods](#highlevel) provide a `progress` argument that can be used to track upload/download progress.
 
@@ -113,23 +100,23 @@ client.DownloadFile(localPath, remotePath, FtpLocalExists.Overwrite, FluentFTP.F
 For .NET 2.0 users, pass an implementation of the `IProgress` class. The `Report()` method of the object you pass will be called with the progress value.
 
 
---------------------------------------------------------
+
 <a name="faq_uploadbytes"></a>
-**How can I upload data created on the fly?**
+### How can I upload data created on the fly?
 
 Use Upload() for uploading a `Stream` or `byte[]`.
 
 
---------------------------------------------------------
+
 <a name="faq_downloadbytes"></a>
 **How can I download data without saving it to disk?**
 
 Use Download() for downloading to a `Stream` or `byte[]`.
 
 
---------------------------------------------------------
+
 <a name="faq_resumedownload"></a>
-**How can I resume downloading a file?**
+### How can I resume downloading a file?
 
 Use DownloadFile() or DownloadFiles() with the `existsMode` set to `FtpLocalExists.Append`.
 
@@ -148,9 +135,9 @@ Other options are:
   - `FtpLocalExists.Append` - If the local file exists, we resume the download by checking the local file size, and append the missing data to the file.
 
 
---------------------------------------------------------
+
 <a name="faq_uploadmissing"></a>
-**How can I resume uploading a file?**
+### How can I resume uploading a file?
 
 Using the new UploadFile() API:
 ```cs
@@ -160,9 +147,9 @@ client.UploadFile("C:\bigfile.iso", "/htdocs/bigfile.iso", FtpExists.Append);
 ```
 
 
---------------------------------------------------------
+
 <a name="faq_throttle"></a>
-**How can I throttle the speed of upload/download?**
+### How can I throttle the speed of upload/download?
 
 Set the `UploadRateLimit` and `DownloadRateLimit` properties to control the speed of data transfer. Only honored by the [high-level API](#highlevel), for both the synchronous and async versions, such as:
 
@@ -172,9 +159,10 @@ Set the `UploadRateLimit` and `DownloadRateLimit` properties to control the spee
 
 See this [post](https://github.com/robinrodricks/FluentFTP/pull/446#issuecomment-528769465) for more information on the recent improvements to throttling.
 
---------------------------------------------------------
+
+
 <a name="faq_append"></a>
-**How do I append to a file?**
+### How do I append to a file?
 
 Using the UploadFile() API:
 ```cs
@@ -206,9 +194,9 @@ using (FtpClient conn = new FtpClient()) {
 ```
 
 
---------------------------------------------------------
+
 <a name="faq_downloadlow"></a>
-**How do I download files using the low-level API?**
+### How do I download files using the low-level API?
 
 Using the OpenRead() API:
 
@@ -233,9 +221,10 @@ client.GetReply();
 ```
 
 
---------------------------------------------------------
+
+
 <a name="faq_utf"></a>
-**How can I upload/download files with Unicode filenames when my server does not support UTF8?**
+### How can I upload/download files with Unicode filenames when my server does not support UTF8?
 
 Set the [connection encoding](#faq_utf) manually to ensure that special characters work properly.
 
