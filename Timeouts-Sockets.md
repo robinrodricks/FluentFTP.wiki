@@ -26,8 +26,8 @@
 
 
 
---------------------------------------------------------
+
 <a name="faq_etsdc"></a>
-**What does `EnableThreadSafeDataConnections` do?**
+## What does `EnableThreadSafeDataConnections` do?
 
 EnableThreadSafeDataConnections is an older feature built by the original author. If true, it opens a new FTP client instance (and reconnects to the server) every time you try to upload/download a file. It used to be the default setting, but it affects performance terribly so I disabled it and found many issues were solved as well as performance was restored. I believe if devs want multi-threaded uploading they should just start a new BackgroundWorker and create/use FtpClient within that thread. Try that if you want concurrent uploading, it should work fine.
