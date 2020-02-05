@@ -1,6 +1,6 @@
 ## API
 
-  - **new FtpClient**() - Creates and returns a new FTP client instance.
+  - **[new FtpClient](https://github.com/robinrodricks/FluentFTP/wiki/Class-FtpClient)**() - Creates and returns a new FTP client instance.
   
   - **Host** - The FTP server IP or hostname. Required.
   
@@ -8,9 +8,9 @@
   
   - **Credentials** - The FTP username & password to use. Must be a valid user account registered with the server. **Default:** `anonymous/anonymous`
   
-  - **Connect**() - Connects to an FTP server (uses TLS/SSL if configured).
+  - **[Connect](https://github.com/robinrodricks/FluentFTP/wiki/Class-FtpClient-Connect)**() - Connects to an FTP server (uses TLS/SSL if configured).
   
-  - **Disconnect**() - Closes the connection to the server immediately.
+  - **[Disconnect](https://github.com/robinrodricks/FluentFTP/wiki/Class-FtpClient-Disconnect)**() - Closes the connection to the server immediately.
   
   - **IsConnected** - Checks if the connection is still alive.
 
