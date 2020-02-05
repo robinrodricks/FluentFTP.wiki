@@ -5,52 +5,52 @@ A connection to a single FTP server. Interacts with any FTP/FTPS server and prov
 Debugging problems with FTP is much easier when you enable logging. See the FAQ on our Github project page for more info.
 
 <a name='M-FluentFTP-FtpClient-#ctor'></a>
-### #ctor()
+### new FtpClient()
 
 Creates a new instance of an FTP Client.
 
 <a name='M-FluentFTP-FtpClient-#ctor-System-String-'></a>
-### #ctor()
+### new FtpClient(host)
 
 Creates a new instance of an FTP Client, with the given host.
 
 <a name='M-FluentFTP-FtpClient-#ctor-System-String,System-Net-NetworkCredential-'></a>
-### #ctor()
+### new FtpClient(host, credentials)
 
 Creates a new instance of an FTP Client, with the given host and credentials.
 
 <a name='M-FluentFTP-FtpClient-#ctor-System-String,System-Int32,System-Net-NetworkCredential-'></a>
-### #ctor()
+### new FtpClient(host, port, credentials)
 
 Creates a new instance of an FTP Client, with the given host, port and credentials.
 
 <a name='M-FluentFTP-FtpClient-#ctor-System-String,System-String,System-String-'></a>
-### #ctor()
+### new FtpClient(host, username, password)
 
 Creates a new instance of an FTP Client, with the given host, username and password.
 
 <a name='M-FluentFTP-FtpClient-#ctor-System-String,System-Int32,System-String,System-String-'></a>
-### #ctor()
+### new FtpClient(host, port, username, password)
 
 Creates a new instance of an FTP Client, with the given host, port, username and password.
 
 <a name='M-FluentFTP-FtpClient-#ctor-System-Uri-'></a>
-### #ctor()
+### new FtpClient(uri)
 
 Creates a new instance of an FTP Client, with the given host.
 
 <a name='M-FluentFTP-FtpClient-#ctor-System-Uri,System-Net-NetworkCredential-'></a>
-### #ctor()
+### new FtpClient(uri, credentials)
 
 Creates a new instance of an FTP Client, with the given host and credentials.
 
 <a name='M-FluentFTP-FtpClient-#ctor-System-Uri,System-String,System-String-'></a>
-### #ctor()
+### new FtpClient(uri, username, password)
 
 Creates a new instance of an FTP Client, with the given host and credentials.
 
 <a name='M-FluentFTP-FtpClient-#ctor-System-Uri,System-Int32,System-String,System-String-'></a>
-### #ctor()
+### new FtpClient(uri, port, username, password)
 
 Creates a new instance of an FTP Client, with the given host, port and credentials.
 
