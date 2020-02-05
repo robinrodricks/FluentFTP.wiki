@@ -61,7 +61,6 @@ Ensure a string has the given prefix
 ### EscapeStringLiteral()
 
 Escape a string into a valid C# string literal.
-Implementation from StackOverflow - https://stackoverflow.com/a/14087738
 
 <a name='M-FluentFTP-FtpExtensions-FileExistsInListing-FluentFTP-FtpListItem[],System-String-'></a>
 ### FileExistsInListing(fileList,path)
