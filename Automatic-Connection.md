@@ -1,8 +1,8 @@
 ## API
 
-  - **AutoDetect**() - Automatically discover working FTP connection settings and return those connection profiles.
+  - **[AutoDetect](https://github.com/robinrodricks/FluentFTP/wiki/Class-FtpClient-AutoDetect)**() - Automatically discover working FTP connection settings and return those connection profiles.
   
-  - **AutoConnect**() - Automatically discover working FTP connection settings and use those to connect to the server.
+  - **[AutoConnect](https://github.com/robinrodricks/FluentFTP/wiki/Class-FtpClient-AutoConnect)**() - Automatically discover working FTP connection settings and use those to connect to the server.
   
 
 
