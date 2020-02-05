@@ -32,3 +32,8 @@ If combined with FtpVerify.Retry, then the throw will upon the failure of the fi
 
 The checksum of the file is verified, if supported by the server.
 If the checksum comparison fails then the method returns false and no other action is taken.
+
+<a name="faq_verifyhash"></a>
+## How do I verify the hash/checksum of a file and retry if the checksum mismatches?
+
+See this [FAQ entry](https://github.com/robinrodricks/FluentFTP/wiki/File-Hashing#faq_verifyhash).
