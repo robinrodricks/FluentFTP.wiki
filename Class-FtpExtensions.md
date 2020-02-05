@@ -2,8 +2,8 @@
 
 Extension methods related to FTP tasks
 
-<a name='M-FluentFTP-FtpExtensions-AddOnce``1-System-Collections-Generic-List{``0},``0-'></a>
-### AddOnce\`\`1()
+<a name='M-FluentFTP-FtpExtensions-AddOnce'></a>
+### AddOnce()
 
 Ensures the given item is only added once. If it was not present true is returned, else false is returned.
 
@@ -67,10 +67,6 @@ Escape a string into a valid C# string literal.
 
 Checks if the given file exists in the given file listing.
 
-##### Returns
-
-
-
 ##### Parameters
 
 | Name | Type | Description |
@@ -84,10 +80,6 @@ Checks if the given file exists in the given file listing.
 Checks if the given file exists in the given file listing.
 Supports servers that return:  1) full paths,  2) only filenames,  3) full paths without slash prefixed
 
-##### Returns
-
-
-
 ##### Parameters
 
 | Name | Type | Description |
@@ -96,21 +88,6 @@ Supports servers that return:  1) full paths,  2) only filenames,  3) full paths
 | path | [System.String](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.String 'System.String') | The full file path you want to check |
 
 <a name='M-FluentFTP-FtpExtensions-FileSizeToString-System-Int32-'></a>
-### FileSizeToString()
-
-Converts a file size in bytes to a string representation (eg. 12345 becomes 12.3 KB)
-
-<a name='M-FluentFTP-FtpExtensions-FileSizeToString-System-UInt32-'></a>
-### FileSizeToString()
-
-Converts a file size in bytes to a string representation (eg. 12345 becomes 12.3 KB)
-
-<a name='M-FluentFTP-FtpExtensions-FileSizeToString-System-UInt64-'></a>
-### FileSizeToString()
-
-Converts a file size in bytes to a string representation (eg. 12345 becomes 12.3 KB)
-
-<a name='M-FluentFTP-FtpExtensions-FileSizeToString-System-Int64-'></a>
 ### FileSizeToString()
 
 Converts a file size in bytes to a string representation (eg. 12345 becomes 12.3 KB)
@@ -202,18 +179,13 @@ Checks if the permission value has the given flag
 
 Checks if this FTP path is a top level path
 
-<a name='M-FluentFTP-FtpExtensions-IsBlank-System-String-'></a>
-### IsBlank()
+<a name='M-FluentFTP-FtpExtensions-IsBlank'></a>
+### IsBlank(string)
 
 Checks if the string is null or 0 length.
 
-<a name='M-FluentFTP-FtpExtensions-IsBlank-System-Collections-IList-'></a>
-### IsBlank()
-
-Checks if the array is null or 0 length.
-
-<a name='M-FluentFTP-FtpExtensions-IsBlank-System-Collections-IEnumerable-'></a>
-### IsBlank()
+<a name='M-FluentFTP-FtpExtensions-IsBlank'></a>
+### IsBlank(list)
 
 Checks if the array is null or 0 length.
 
@@ -221,10 +193,6 @@ Checks if the array is null or 0 length.
 ### IsFtpRootDirectory(ftppath)
 
 Checks if the given path is a root directory or working directory path
-
-##### Returns
-
-
 
 ##### Parameters
 
