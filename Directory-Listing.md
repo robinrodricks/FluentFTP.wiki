@@ -1,6 +1,6 @@
 ## API
 
-  - **GetListing**() - Get a [file listing](#faq_listings) of the given directory. Add `FtpListOption.Recursive` to [recursively list](#faq_recursivelist) all the sub-directories as well. Returns one `FtpListItem` per file or folder with all available properties set. Each item contains:
+  - **[GetListing](https://github.com/robinrodricks/FluentFTP/wiki/Class-FtpClient-GetListing)**() - Get a [file listing](#faq_listings) of the given directory. Add `FtpListOption.Recursive` to [recursively list](#faq_recursivelist) all the sub-directories as well. Returns one `FtpListItem` per file or folder with all available properties set. Each item contains:
 
 	- `Type` : The type of the object. (File, Directory or Link)
 	
@@ -32,9 +32,9 @@
 
 	- `Input` : The raw string that the server returned for this object. Helps debug if the above properties have been correctly parsed.
 	
-  - **GetNameListing**() - A simple command that only returns the list of file paths in the given directory, using the NLST command.
+  - **[GetNameListing](https://github.com/robinrodricks/FluentFTP/wiki/Class-FtpClient-GetNameListing)**() - A simple command that only returns the list of file paths in the given directory, using the NLST command.
 
-  - **GetObjectInfo()** - Get information for a single file or directory as an `FtpListItem`. It includes the type, date created, date modified, file size, permissions/chmod and link target (if any).
+  - **[GetObjectInfo](https://github.com/robinrodricks/FluentFTP/wiki/Class-FtpClient-GetObjectInfo)()** - Get information for a single file or directory as an `FtpListItem`. It includes the type, date created, date modified, file size, permissions/chmod and link target (if any).
 
 
 ## Settings
