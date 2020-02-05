@@ -62,3 +62,18 @@ var rules = new List<FtpRule>{
 client.DownloadDirectory(@"C:\website\attachments\", @"/public_html/attachments",
     FtpFolderSyncMode.Update, FtpLocalExists.Skip, FtpVerify.None, rules);
 ```
+
+## How do I use rules to skip large and unwanted directories?
+
+Declare the rules and then call `DownloadDirectory` or `UploadDirectory` with those rules:
+
+```cs
+
+// this uses the pre-defined blacklist that skips directories named `.git`, `.svn`, `node_modules` etc
+var rules = new List<FtpRule>{
+   new FtpFolderNameRule(false, FtpFolderNameRule.CommonBlacklistedFolders),
+};
+
+client.DownloadDirectory(@"C:\project\src\", @"/project/src",
+    FtpFolderSyncMode.Update, FtpLocalExists.Skip, FtpVerify.None, rules);
+```
