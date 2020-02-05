@@ -1,6 +1,6 @@
 ## API
 
-Please import `FluentFTP` to use these extension methods, or access them directly under the `[FtpExtensions](https://github.com/robinrodricks/FluentFTP/wiki/Class-FtpExtensions)` class.
+Please import `FluentFTP` to use these extension methods, or access them directly under the [FtpExtensions](https://github.com/robinrodricks/FluentFTP/wiki/Class-FtpExtensions) class.
 
   - **[GetFtpPath](https://github.com/robinrodricks/FluentFTP/wiki/Class-FtpExtensions#getftppathpath)**(path) - Converts the specified local file/directory path into a valid FTP file system path
   
