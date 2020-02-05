@@ -57,10 +57,9 @@
   
 
 
-## FAQs
 
 <a name="faq_listings"></a>
-### How does GetListing() work internally?
+## How does GetListing() work internally?
 
 1. When you call `GetListing()`, FluentFTP first attempts to use **machine listings** (MLSD command) if they are supported by the server. These are most accurate and you can expect correct file size and modification date (UTC). You may also force this mode using `client.ListingParser = FtpParser.Machine`, and disable it with the `FtpListOption.ForceList` flag. You should also include the `FtpListOption.Modify` flag for the most accurate modification dates (down to the second). 
 
@@ -81,8 +80,9 @@
 ***Note:** Some FTP servers return no answer when listing an empty folder, so the client has no socket on the other side to communicate with. These exceptions are internally caught and an empty file listing is returned. If you need to check the implementation of this, search for all instances of `FtpMissingSocketException` in the FluentFTP project.*
 
 
+
 <a name="faq_recursivelist"></a>
-### How does GetListing() return a recursive file listing?
+## How does GetListing() return a recursive file listing?
 
 In older versions of FluentFTP, we assumed that all servers supported recursive listings via the `LIST -R` command. However this caused numerous issues with various FTP servers that did not support recursive listings: The `GetListing()` call would simply return the contents of the first directory without any of the child directories included.
 
