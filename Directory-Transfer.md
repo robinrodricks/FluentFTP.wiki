@@ -33,7 +33,7 @@ You can check the list of [`FtpResult`](https://github.com/robinrodricks/FluentF
 - The files that were actually copied or overwritten will have `result.IsSkipped = false` and `result.IsSuccess = true`.
 
 
-## What kinds of rules are supported and how does the rule engine work?
+## What kinds of rules are supported and how do rules work?
 
 Rules allow you to declaratively specify which files and folders should be copied and which should be skipped. There are rules that let you filter on file extension (eg: upload only PDF files) or file size (eg: upload files smaller than 100 MB) and various other parameters.
 
