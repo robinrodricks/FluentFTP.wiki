@@ -13,12 +13,8 @@
 
 ## FAQs
 
-  - [How do I detect the type of server I'm connecting to?](#faq_servertype)
-
-
---------------------------------------------------------
 <a name="faq_servertype"></a>
-**How do I detect the type of server I'm connecting to?**
+### How do I detect the type of server I'm connecting to?
 
 You can read `ServerType` to get the exact type of FTP server software that you've connected to. We dynamically detect the FTP server software based on the welcome message it sends when you've just connected to it. We can currently detect:
 
