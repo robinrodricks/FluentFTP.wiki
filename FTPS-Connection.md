@@ -38,18 +38,8 @@
 
 ## FAQs
 
-  - [How do I connect with SSL/TLS? / How do I use FTPS?](#faq_ftps)
-  - [How do I validate the server's certificate when using FTPS?](#faq_ftps)
-  - [How do I connect to Azure using SSL/TLS?](#faq_azure)
-  - [How do I connect with FTPS and then switch back down to plaintext FTP?](#faq_ccc)
-  - [How do I connect with SFTP?](#faq_sftp)
-  - [How do I use client certificates to login with FTPS?](#faq_certs)
-  - [How do I bundle an X509 certificate from a file?](#faq_x509)
-
-
---------------------------------------------------------
 <a name="faq_ftps"></a>
-**How do I connect with SSL/TLS? / How do I use FTPS?**
+### How do I connect with SSL/TLS? / How do I use FTPS?
 
 Use this code:
 ```cs
@@ -80,9 +70,9 @@ client.SslProtocols = SslProtocols.Default | SslProtocols.Tls11 | SslProtocols.T
 If you are on Linux and failing to connect via SSL/TLS, you may be [having this issue](https://github.com/robinrodricks/FluentFTP/issues/347).
 
 
---------------------------------------------------------
+
 <a name="faq_ftps"></a>
-**How do I validate the server's certificate when using FTPS?**
+### How do I validate the server's certificate when using FTPS?
 
 *Method 1: Connect if the SSL certificate has no errors.*
 
@@ -117,9 +107,9 @@ client.ValidateCertificate += new FtpSslValidation(delegate (FtpClient c, FtpSsl
 ```
 
 
---------------------------------------------------------
+
 <a name="faq_azure"></a>
-**How do I connect to Azure using SSL/TLS?**
+### How do I connect to Azure using SSL/TLS?
 
 Assuming you are using FTP publishing service on an Azure App Service instance.
 
@@ -129,9 +119,9 @@ After changing the settings to allow insecure FTP, you can connect with FTPS usi
 
 
 
---------------------------------------------------------
+
 <a name="faq_ccc"></a>
-**How do I connect with FTPS and then switch back down to plaintext FTP?**
+### How do I connect with FTPS and then switch back down to plaintext FTP?
 
 This is useful when you have a FTP firewall that requires plaintext FTP, but your server mandates FTPS connections. We use the CCC command to instruct the server to revert back to FTP.
 
@@ -141,17 +131,17 @@ Set this option before calling Connect() or any other method on the FtpClient cl
 client.PlainTextEncryption = true;
 ```
 
---------------------------------------------------------
+
+
 <a name="faq_sftp"></a>
-**How do I connect with SFTP?**
+### How do I connect with SFTP?
 
 SFTP is not supported as it is FTP over SSH, a completely different protocol. Use [SSH.NET](https://github.com/sshnet/SSH.NET) for that.
 
 
 
---------------------------------------------------------
 <a name="faq_certs"></a>
-**How do I use client certificates to login with FTPS?**
+### How do I use client certificates to login with FTPS?
 
 Add your certificate into `ClientCertificates` and then `Connect()`.
 ```cs
@@ -173,9 +163,9 @@ And ensure that:
 
 
 
---------------------------------------------------------
+
 <a name="faq_x509"></a>
-**How do I bundle an X509 certificate from a file?**
+### How do I bundle an X509 certificate from a file?
 
 You need the certificate added into your local store, and then do something like this:
 
