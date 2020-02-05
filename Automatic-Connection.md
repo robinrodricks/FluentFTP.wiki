@@ -6,13 +6,9 @@
   
 
 ## FAQs
-  - [How do I auto-detect the correct connection settings?](#faq_autodetect)
-  - [How do I auto-connect to an FTP or FTPS server?](#faq_autoconnect)
 
-
---------------------------------------------------------
 <a name="faq_autodetect"></a>
-**How do I auto-detect the correct connection settings?**
+### How do I auto-detect the correct connection settings?
 
 Use this code:
 
@@ -30,9 +26,8 @@ if (profiles.Count > 0){
 Once you find a working connection profile, use the generated code to quickly connect to your FTP server.
 
 
---------------------------------------------------------
 <a name="faq_autoconnect"></a>
-**How do I auto-connect to an FTP or FTPS server?**
+### How do I auto-connect to an FTP or FTPS server?
 
 Use this code:
 ```cs
