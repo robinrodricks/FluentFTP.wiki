@@ -1,14 +1,6 @@
 ## FtpHash
 
-Represents a computed hash of an object
-on the FTP server. See the following link
-for more information:
-http://tools.ietf.org/html/draft-bryan-ftpext-hash-02
-
-<a name='M-FluentFTP-FtpHash-#ctor'></a>
-### #ctor()
-
-Creates an empty instance.
+Represents a computed hash of an object on the FTP server. See the [link](http://tools.ietf.org/html/draft-bryan-ftpext-hash-02) for more information.
 
 <a name='P-FluentFTP-FtpHash-Algorithm'></a>
 ### Algorithm
