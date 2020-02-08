@@ -2,11 +2,6 @@
 
 Class to report FTP file transfer progress during upload or download of files
 
-<a name='M-FluentFTP-FtpProgress-#ctor-System-Double,System-Double,System-TimeSpan-'></a>
-### #ctor()
-
-Contructor for the class
-
 <a name='P-FluentFTP-FtpProgress-ETA'></a>
 ### ETA
 
