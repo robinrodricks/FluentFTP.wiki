@@ -3,7 +3,7 @@
 A FTP client with a HTTP 1.1 proxy implementation.
 
 <a name='M-FluentFTP-Proxy-FtpClientHttp11Proxy-#ctor-FluentFTP-Proxy-ProxyInfo-'></a>
-### #ctor(proxy)
+### new FtpClientHttp11Proxy(proxy)
 
 A FTP client with a HTTP 1.1 proxy implementation
 
