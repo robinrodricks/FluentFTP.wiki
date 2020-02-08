@@ -37,16 +37,6 @@ Some VMS FTP servers do not permit a file to be deleted unless
 the filename includes the version number. Note that directories are
 never returned with the version number.
 
-<a name='F-FluentFTP-FtpListParser-client'></a>
-### client
-
-the FTP connection that owns this parser
-
-<a name='F-FluentFTP-FtpListParser-m_parserLock'></a>
-### m_parserLock
-
-Used for synchronizing access to the Parsers collection
-
 <a name='P-FluentFTP-FtpListParser-Parsers'></a>
 ### Parsers
 
