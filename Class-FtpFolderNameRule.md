@@ -3,7 +3,7 @@
 Only accept folders that have the given name, or exclude folders of a given name.
 
 <a name='M-FluentFTP-Rules-FtpFolderNameRule-#ctor-System-Boolean,System-Collections-Generic-IList{System-String}-'></a>
-### #ctor(whitelist,names)
+### new FtpFolderNameRule(whitelist,names)
 
 Only accept folders that have the given name, or exclude folders of a given name.
 
