@@ -143,8 +143,3 @@ not be accepted.
 Activates SSL on this stream using the specified protocols. Fires the ValidateCertificate event.
 If this event is not handled and there are SslPolicyErrors present, the certificate will 
 not be accepted.
-
-##### Parameters
-
-| Name | Type | Description |
-| -
