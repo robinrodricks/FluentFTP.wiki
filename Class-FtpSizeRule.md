@@ -3,7 +3,7 @@
 Only accept files that are of the given size, or within the given range of sizes.
 
 <a name='M-FluentFTP-Rules-FtpSizeRule-#ctor-FluentFTP-FtpOperator,System-Int64,System-Int64-'></a>
-### #ctor(ruleOperator,x,y)
+### new FtpSizeRule(ruleOperator,x,y)
 
 Only accept files that are of the given size, or within the given range of sizes.
 
