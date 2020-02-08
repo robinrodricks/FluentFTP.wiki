@@ -3,17 +3,6 @@
 Parses a line from a file listing using the first successful parser, or the specified parser.
 Returns an FtpListItem object representing the parsed line, or null if the line was unable to be parsed.
 
-<a name='M-FluentFTP-FtpListParser-#ctor-FluentFTP-FtpClient-'></a>
-### #ctor(client)
-
-Initializes a new instance of the [FtpListParser](#T-FluentFTP-FtpListParser 'FluentFTP.FtpListParser') class.
-
-##### Parameters
-
-| Name | Type | Description |
-| ---- | ---- | ----------- |
-| client | [FluentFTP.FtpClient](#T-FluentFTP-FtpClient 'FluentFTP.FtpClient') | An existing [FtpClient](#T-FluentFTP-FtpClient 'FluentFTP.FtpClient') object |
-
 <a name='F-FluentFTP-FtpListParser-CurrentParser'></a>
 ### CurrentParser
 
