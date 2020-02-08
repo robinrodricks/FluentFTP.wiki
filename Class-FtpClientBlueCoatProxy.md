@@ -6,7 +6,7 @@ The 'blue coat variant' forces the client to wait for a 220 FTP response code in
 the handshake phase.
 
 <a name='M-FluentFTP-Proxy-FtpClientBlueCoatProxy-#ctor-FluentFTP-Proxy-ProxyInfo-'></a>
-### #ctor(proxy)
+### new FtpClientBlueCoatProxy(proxy)
 
 A FTP client with a user@host proxy identification.
 
