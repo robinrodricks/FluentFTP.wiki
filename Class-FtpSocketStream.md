@@ -2,17 +2,6 @@
 
 Stream class used for talking. Used by FtpClient, extended by FtpDataStream
 
-<a name='F-FluentFTP-FtpSocketStream-m_lastActivity'></a>
-### m_lastActivity
-
-Used for tacking read/write activity on the socket
-to determine if Poll() should be used to test for
-socket connectivity. The socket in this class will
-not know it has been disconnected if the remote host
-closes the connection first. Using Poll() avoids 
-the exception that would be thrown when trying to
-read or write to the disconnected socket.
-
 <a name='P-FluentFTP-FtpSocketStream-BaseStream'></a>
 ### BaseStream
 
