@@ -3,7 +3,7 @@
 Only accept files that have the given name, or exclude files of a given name.
 
 <a name='M-FluentFTP-Rules-FtpFileNameRule-#ctor-System-Boolean,System-Collections-Generic-IList{System-String}-'></a>
-### #ctor(whitelist,names)
+### new FtpFileNameRule(whitelist,names)
 
 Only accept files that have the given name, or exclude files of a given name.
 
