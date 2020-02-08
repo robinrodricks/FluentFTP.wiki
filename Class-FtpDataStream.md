@@ -2,17 +2,6 @@
 
 Base class for data stream connections
 
-<a name='M-FluentFTP-FtpDataStream-#ctor-FluentFTP-FtpClient-'></a>
-### #ctor(conn)
-
-Creates a new data stream object
-
-##### Parameters
-
-| Name | Type | Description |
-| ---- | ---- | ----------- |
-| conn | [FluentFTP.FtpClient](#T-FluentFTP-FtpClient 'FluentFTP.FtpClient') | The control connection to be used for carrying out this operation |
-
 <a name='P-FluentFTP-FtpDataStream-CommandStatus'></a>
 ### CommandStatus
 
