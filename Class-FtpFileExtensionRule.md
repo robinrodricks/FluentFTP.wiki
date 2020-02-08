@@ -3,7 +3,7 @@
 Only accept files that have the given extension, or exclude files of a given extension.
 
 <a name='M-FluentFTP-Rules-FtpFileExtensionRule-#ctor-System-Boolean,System-Collections-Generic-IList{System-String}-'></a>
-### #ctor(whitelist,exts)
+### new FtpFileExtensionRule(whitelist,exts)
 
 Only accept files that have the given extension, or exclude files of a given extension.
 
