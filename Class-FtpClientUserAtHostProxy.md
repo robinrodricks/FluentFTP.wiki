@@ -3,7 +3,7 @@
 A FTP client with a user@host proxy identification.
 
 <a name='M-FluentFTP-Proxy-FtpClientUserAtHostProxy-#ctor-FluentFTP-Proxy-ProxyInfo-'></a>
-### #ctor(proxy)
+### new FtpClientUserAtHostProxy(proxy)
 
 A FTP client with a user@host proxy identification.
 
