@@ -2,20 +2,6 @@
 
 Represents a file system object on the server
 
-<a name='M-FluentFTP-FtpListItem-#ctor'></a>
-### #ctor()
-
-Blank constructor; Fill args manually.
-
-NOTE TO USER : You should not need to construct this class manually except in advanced cases. Typically constructed by GetListing().
-
-<a name='M-FluentFTP-FtpListItem-#ctor-System-String,System-String,System-Int64,System-Boolean,System-DateTime@-'></a>
-### #ctor()
-
-Constructor with mandatory args filled.
-
-NOTE TO USER : You should not need to construct this class manually except in advanced cases. Typically constructed by GetListing().
-
 <a name='F-FluentFTP-FtpListItem-Chmod'></a>
 ### Chmod
 
