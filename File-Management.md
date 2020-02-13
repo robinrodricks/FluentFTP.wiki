@@ -56,6 +56,7 @@ _Files_
 - [GetFileSize.cs](https://github.com/robinrodricks/FluentFTP/blob/master/FluentFTP.CSharpExamples/GetFileSize.cs)
 - [GetModifiedTime.cs](https://github.com/robinrodricks/FluentFTP/blob/master/FluentFTP.CSharpExamples/GetModifiedTime.cs)
 - [Rename.cs](https://github.com/robinrodricks/FluentFTP/blob/master/FluentFTP.CSharpExamples/Rename.cs)
+- [DereferenceLink.cs](https://github.com/robinrodricks/FluentFTP/blob/master/FluentFTP.CSharpExamples/DereferenceLink.cs)
 
 ### VB.NET
 
@@ -74,4 +75,5 @@ _Files_
 - [GetFileSize.vb](https://github.com/robinrodricks/FluentFTP/blob/master/FluentFTP.VBExamples/GetFileSize.vb)
 - [GetModifiedTime.vb](https://github.com/robinrodricks/FluentFTP/blob/master/FluentFTP.VBExamples/GetModifiedTime.vb)
 - [Rename.vb](https://github.com/robinrodricks/FluentFTP/blob/master/FluentFTP.VBExamples/Rename.vb)
+- [DereferenceLink.vb](https://github.com/robinrodricks/FluentFTP/blob/master/FluentFTP.VBExamples/DereferenceLink.vb)
 
