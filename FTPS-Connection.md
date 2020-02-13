@@ -38,6 +38,13 @@
 
 
 
+## Examples
+
+- [ConnectFTPS.cs](https://github.com/robinrodricks/FluentFTP/blob/master/FluentFTP.Examples/ConnectFTPS.cs)
+- [ConnectFTPSCertificate.cs](https://github.com/robinrodricks/FluentFTP/blob/master/FluentFTP.Examples/ConnectFTPSCertificate.cs)
+
+
+
 <a name="faq_ftps"></a>
 ## How do I connect with SSL/TLS? / How do I use FTPS?
 
