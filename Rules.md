@@ -17,7 +17,9 @@ These methods currently support the rule engine.
 
 
 ### VB.NET
-(https://github.com/robinrodricks/FluentFTP/blob/master/FluentFTP.VBExamples/DownloadDirectoryWithRules.vb)(https://github.com/robinrodricks/FluentFTP/blob/master/FluentFTP.VBExamples/UploadDirectoryWithRules.vb)
+
+- [DownloadDirectoryWithRules.vb](https://github.com/robinrodricks/FluentFTP/blob/master/FluentFTP.VBExamples/DownloadDirectoryWithRules.vb)
+- [UploadDirectoryWithRules.vb](https://github.com/robinrodricks/FluentFTP/blob/master/FluentFTP.VBExamples/UploadDirectoryWithRules.vb)
 
 
 
