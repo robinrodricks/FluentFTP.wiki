@@ -1,6 +1,6 @@
 ## FtpProgress
 
-Class to report FTP file transfer progress during upload or download of files. An instance of this class will automatically be created and provided to your callback every time some progress is made during file transfer. You will always get an event at the end of a transfer, even if the file was 0-bytes long. You should NOT need to create an instance of this class manually.
+Class to report FTP file transfer progress during upload or download of files. An instance of this class will automatically be created and provided to your callback every time some progress is made during file transfer. You will always get an event at the end of a transfer, even if the file was 0-bytes. You should NOT need to create an instance of this class manually.
 
 <a name='P-FluentFTP-FtpProgress-ETA'></a>
 ### ETA
