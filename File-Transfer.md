@@ -43,6 +43,14 @@
 
 
 
+## Examples 
+
+- [DownloadFile.cs](https://github.com/robinrodricks/FluentFTP/blob/master/FluentFTP.Examples/DownloadFile.cs)
+- [DownloadManyFiles.cs](https://github.com/robinrodricks/FluentFTP/blob/master/FluentFTP.Examples/DownloadManyFiles.cs)
+- [DownloadFileWithProgress.cs](https://github.com/robinrodricks/FluentFTP/blob/master/FluentFTP.Examples/DownloadFileWithProgress.cs)
+- [UploadFile.cs](https://github.com/robinrodricks/FluentFTP/blob/master/FluentFTP.Examples/UploadFile.cs)
+- [UploadManyFiles.cs](https://github.com/robinrodricks/FluentFTP/blob/master/FluentFTP.Examples/UploadManyFiles.cs)
+- [UploadFileWithProgress.cs](https://github.com/robinrodricks/FluentFTP/blob/master/FluentFTP.Examples/UploadFileWithProgress.cs)
 
 
 
