@@ -41,39 +41,38 @@
 
 ### C#
 
-_Directories_
+- _Directories_
 
-- [GetWorkingDirectory.cs](https://github.com/robinrodricks/FluentFTP/blob/master/FluentFTP.CSharpExamples/GetWorkingDirectory.cs)
-- [SetWorkingDirectory.cs](https://github.com/robinrodricks/FluentFTP/blob/master/FluentFTP.CSharpExamples/SetWorkingDirectory.cs)
-- [DirectoryExists.cs](https://github.com/robinrodricks/FluentFTP/blob/master/FluentFTP.CSharpExamples/DirectoryExists.cs)
-- [CreateDirectory.cs](https://github.com/robinrodricks/FluentFTP/blob/master/FluentFTP.CSharpExamples/CreateDirectory.cs)
-- [DeleteDirectory.cs](https://github.com/robinrodricks/FluentFTP/blob/master/FluentFTP.CSharpExamples/DeleteDirectory.cs)
+  - [GetWorkingDirectory.cs](https://github.com/robinrodricks/FluentFTP/blob/master/FluentFTP.CSharpExamples/GetWorkingDirectory.cs)
+  - [SetWorkingDirectory.cs](https://github.com/robinrodricks/FluentFTP/blob/master/FluentFTP.CSharpExamples/SetWorkingDirectory.cs)
+  - [DirectoryExists.cs](https://github.com/robinrodricks/FluentFTP/blob/master/FluentFTP.CSharpExamples/DirectoryExists.cs)
+  - [CreateDirectory.cs](https://github.com/robinrodricks/FluentFTP/blob/master/FluentFTP.CSharpExamples/CreateDirectory.cs)
+  - [DeleteDirectory.cs](https://github.com/robinrodricks/FluentFTP/blob/master/FluentFTP.CSharpExamples/DeleteDirectory.cs)
 
-_Files_
+- _Files_
 
-- [FileExists.cs](https://github.com/robinrodricks/FluentFTP/blob/master/FluentFTP.CSharpExamples/FileExists.cs)
-- [DeleteFile.cs](https://github.com/robinrodricks/FluentFTP/blob/master/FluentFTP.CSharpExamples/DeleteFile.cs)
-- [GetFileSize.cs](https://github.com/robinrodricks/FluentFTP/blob/master/FluentFTP.CSharpExamples/GetFileSize.cs)
-- [GetModifiedTime.cs](https://github.com/robinrodricks/FluentFTP/blob/master/FluentFTP.CSharpExamples/GetModifiedTime.cs)
-- [Rename.cs](https://github.com/robinrodricks/FluentFTP/blob/master/FluentFTP.CSharpExamples/Rename.cs)
-- [DereferenceLink.cs](https://github.com/robinrodricks/FluentFTP/blob/master/FluentFTP.CSharpExamples/DereferenceLink.cs)
+  - [FileExists.cs](https://github.com/robinrodricks/FluentFTP/blob/master/FluentFTP.CSharpExamples/FileExists.cs)
+  - [DeleteFile.cs](https://github.com/robinrodricks/FluentFTP/blob/master/FluentFTP.CSharpExamples/DeleteFile.cs)
+  - [GetFileSize.cs](https://github.com/robinrodricks/FluentFTP/blob/master/FluentFTP.CSharpExamples/GetFileSize.cs)
+  - [GetModifiedTime.cs](https://github.com/robinrodricks/FluentFTP/blob/master/FluentFTP.CSharpExamples/GetModifiedTime.cs)
+  - [Rename.cs](https://github.com/robinrodricks/FluentFTP/blob/master/FluentFTP.CSharpExamples/Rename.cs)
+  - [DereferenceLink.cs](https://github.com/robinrodricks/FluentFTP/blob/master/FluentFTP.CSharpExamples/DereferenceLink.cs)
 
 ### VB.NET
 
-_Directories_
+- _Directories_
 
-- [GetWorkingDirectory.vb](https://github.com/robinrodricks/FluentFTP/blob/master/FluentFTP.VBExamples/GetWorkingDirectory.vb)
-- [SetWorkingDirectory.vb](https://github.com/robinrodricks/FluentFTP/blob/master/FluentFTP.VBExamples/SetWorkingDirectory.vb)
-- [DirectoryExists.vb](https://github.com/robinrodricks/FluentFTP/blob/master/FluentFTP.VBExamples/DirectoryExists.vb)
-- [CreateDirectory.vb](https://github.com/robinrodricks/FluentFTP/blob/master/FluentFTP.VBExamples/CreateDirectory.vb)
-- [DeleteDirectory.vb](https://github.com/robinrodricks/FluentFTP/blob/master/FluentFTP.VBExamples/DeleteDirectory.vb)
+  - [GetWorkingDirectory.vb](https://github.com/robinrodricks/FluentFTP/blob/master/FluentFTP.VBExamples/GetWorkingDirectory.vb)
+  - [SetWorkingDirectory.vb](https://github.com/robinrodricks/FluentFTP/blob/master/FluentFTP.VBExamples/SetWorkingDirectory.vb)
+  - [DirectoryExists.vb](https://github.com/robinrodricks/FluentFTP/blob/master/FluentFTP.VBExamples/DirectoryExists.vb)
+  - [CreateDirectory.vb](https://github.com/robinrodricks/FluentFTP/blob/master/FluentFTP.VBExamples/CreateDirectory.vb)
+  - [DeleteDirectory.vb](https://github.com/robinrodricks/FluentFTP/blob/master/FluentFTP.VBExamples/DeleteDirectory.vb)
 
-_Files_
+- _Files_
 
-- [FileExists.vb](https://github.com/robinrodricks/FluentFTP/blob/master/FluentFTP.VBExamples/FileExists.vb)
-- [DeleteFile.vb](https://github.com/robinrodricks/FluentFTP/blob/master/FluentFTP.VBExamples/DeleteFile.vb)
-- [GetFileSize.vb](https://github.com/robinrodricks/FluentFTP/blob/master/FluentFTP.VBExamples/GetFileSize.vb)
-- [GetModifiedTime.vb](https://github.com/robinrodricks/FluentFTP/blob/master/FluentFTP.VBExamples/GetModifiedTime.vb)
-- [Rename.vb](https://github.com/robinrodricks/FluentFTP/blob/master/FluentFTP.VBExamples/Rename.vb)
-- [DereferenceLink.vb](https://github.com/robinrodricks/FluentFTP/blob/master/FluentFTP.VBExamples/DereferenceLink.vb)
-
+  - [FileExists.vb](https://github.com/robinrodricks/FluentFTP/blob/master/FluentFTP.VBExamples/FileExists.vb)
+  - [DeleteFile.vb](https://github.com/robinrodricks/FluentFTP/blob/master/FluentFTP.VBExamples/DeleteFile.vb)
+  - [GetFileSize.vb](https://github.com/robinrodricks/FluentFTP/blob/master/FluentFTP.VBExamples/GetFileSize.vb)
+  - [GetModifiedTime.vb](https://github.com/robinrodricks/FluentFTP/blob/master/FluentFTP.VBExamples/GetModifiedTime.vb)
+  - [Rename.vb](https://github.com/robinrodricks/FluentFTP/blob/master/FluentFTP.VBExamples/Rename.vb)
+  - [DereferenceLink.vb](https://github.com/robinrodricks/FluentFTP/blob/master/FluentFTP.VBExamples/DereferenceLink.vb)
