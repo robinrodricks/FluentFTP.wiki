@@ -40,8 +40,15 @@
 
 ## Examples
 
-- [ConnectFTPS.cs](https://github.com/robinrodricks/FluentFTP/blob/master/FluentFTP.Examples/ConnectFTPS.cs)
-- [ConnectFTPSCertificate.cs](https://github.com/robinrodricks/FluentFTP/blob/master/FluentFTP.Examples/ConnectFTPSCertificate.cs)
+### C#
+
+- [ConnectFTPS.cs](https://github.com/robinrodricks/FluentFTP/blob/master/FluentFTP.CSharpExamples/ConnectFTPS.cs)
+- [ConnectFTPSCertificate.cs](https://github.com/robinrodricks/FluentFTP/blob/master/FluentFTP.CSharpExamples/ConnectFTPSCertificate.cs)
+
+### VB.NET
+
+- [ConnectFTPS.vb](https://github.com/robinrodricks/FluentFTP/blob/master/FluentFTP.VBExamples/ConnectFTPS.vb)
+- [ConnectFTPSCertificate.vb](https://github.com/robinrodricks/FluentFTP/blob/master/FluentFTP.VBExamples/ConnectFTPSCertificate.vb)
 
 
 
