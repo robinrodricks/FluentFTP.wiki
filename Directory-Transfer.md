@@ -14,12 +14,28 @@
 
 
 
+## Settings
+
+All the [file transfer settings](https://github.com/robinrodricks/FluentFTP/wiki/File-Transfer#settings) are also applicable for directory transfer.
+
+
+
 ## Examples 
 
-- [DownloadDirectory.cs](https://github.com/robinrodricks/FluentFTP/blob/master/FluentFTP.Examples/DownloadDirectory.cs)
-- [DownloadDirectoryWithRules.cs](https://github.com/robinrodricks/FluentFTP/blob/master/FluentFTP.Examples/DownloadDirectoryWithRules.cs)
-- [UploadDirectory.cs](https://github.com/robinrodricks/FluentFTP/blob/master/FluentFTP.Examples/UploadDirectory.cs)
-- [UploadDirectoryWithRules.cs](https://github.com/robinrodricks/FluentFTP/blob/master/FluentFTP.Examples/UploadDirectoryWithRules.cs)
+### C#
+
+- [DownloadDirectory.cs](https://github.com/robinrodricks/FluentFTP/blob/master/FluentFTP.CSharpExamples/DownloadDirectory.cs)
+- [DownloadDirectoryWithRules.cs](https://github.com/robinrodricks/FluentFTP/blob/master/FluentFTP.CSharpExamples/DownloadDirectoryWithRules.cs)
+- [UploadDirectory.cs](https://github.com/robinrodricks/FluentFTP/blob/master/FluentFTP.CSharpExamples/UploadDirectory.cs)
+- [UploadDirectoryWithRules.cs](https://github.com/robinrodricks/FluentFTP/blob/master/FluentFTP.CSharpExamples/UploadDirectoryWithRules.cs)
+
+
+### VB.NET
+
+- [DownloadDirectory.vb](https://github.com/robinrodricks/FluentFTP/blob/master/FluentFTP.VBExamples/DownloadDirectory.vb)
+- [DownloadDirectoryWithRules.vb](https://github.com/robinrodricks/FluentFTP/blob/master/FluentFTP.VBExamples/DownloadDirectoryWithRules.vb)
+- [UploadDirectory.vb](https://github.com/robinrodricks/FluentFTP/blob/master/FluentFTP.VBExamples/UploadDirectory.vb)
+- [UploadDirectoryWithRules.vb](https://github.com/robinrodricks/FluentFTP/blob/master/FluentFTP.VBExamples/UploadDirectoryWithRules.vb)
 
 
 
