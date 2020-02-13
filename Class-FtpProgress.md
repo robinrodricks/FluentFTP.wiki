@@ -17,7 +17,7 @@ Only used when transfering multiple files or an entire directory.
 <a name='P-FluentFTP-FtpProgress-FileIndex'></a>
 ### FileIndex
 
-Stores the index of the the file in the listing.
+Stores the 0-based index of the the file in the listing.
 Only used when transfering multiple files or an entire directory.
 
 <a name='P-FluentFTP-FtpProgress-LocalPath'></a>
