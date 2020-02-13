@@ -57,6 +57,20 @@
   
 
 
+## Examples
+
+### C#
+
+- [GetListing.cs](https://github.com/robinrodricks/FluentFTP/blob/master/FluentFTP.CSharpExamples/GetListing.cs)
+- [GetListingWithLinks.cs](https://github.com/robinrodricks/FluentFTP/blob/master/FluentFTP.CSharpExamples/GetListingWithLinks.cs)
+- [GetNameListing.cs](https://github.com/robinrodricks/FluentFTP/blob/master/FluentFTP.CSharpExamples/GetNameListing.cs)
+
+### VB.NET
+
+- [GetListing.vb](https://github.com/robinrodricks/FluentFTP/blob/master/FluentFTP.VBExamples/GetListing.vb)
+- [GetListingWithLinks.vb](https://github.com/robinrodricks/FluentFTP/blob/master/FluentFTP.VBExamples/GetListingWithLinks.vb)
+- [GetNameListing.vb](https://github.com/robinrodricks/FluentFTP/blob/master/FluentFTP.VBExamples/GetNameListing.vb)
+
 
 <a name="faq_listings"></a>
 ## How does GetListing() work internally?
