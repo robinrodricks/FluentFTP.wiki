@@ -14,6 +14,15 @@
 
 
 
+## Examples 
+
+- [DownloadDirectory.cs](https://github.com/robinrodricks/FluentFTP/blob/master/FluentFTP.Examples/DownloadDirectory.cs)
+- [DownloadDirectoryWithRules.cs](https://github.com/robinrodricks/FluentFTP/blob/master/FluentFTP.Examples/DownloadDirectoryWithRules.cs)
+- [UploadDirectory.cs](https://github.com/robinrodricks/FluentFTP/blob/master/FluentFTP.Examples/UploadDirectory.cs)
+- [UploadDirectoryWithRules.cs](https://github.com/robinrodricks/FluentFTP/blob/master/FluentFTP.Examples/UploadDirectoryWithRules.cs)
+
+
+
 ## What is the difference between the Mirror and Update modes?
 
 *Mirror* mode is a bit more dangerous because files are deleted from the target if they are not present in the source. This is very useful when you want to create an exact backup, for example, and when you want the backup to contain only the files that are in the source and nothing more.
