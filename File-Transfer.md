@@ -45,12 +45,23 @@
 
 ## Examples 
 
-- [DownloadFile.cs](https://github.com/robinrodricks/FluentFTP/blob/master/FluentFTP.Examples/DownloadFile.cs)
-- [DownloadManyFiles.cs](https://github.com/robinrodricks/FluentFTP/blob/master/FluentFTP.Examples/DownloadManyFiles.cs)
-- [DownloadFileWithProgress.cs](https://github.com/robinrodricks/FluentFTP/blob/master/FluentFTP.Examples/DownloadFileWithProgress.cs)
-- [UploadFile.cs](https://github.com/robinrodricks/FluentFTP/blob/master/FluentFTP.Examples/UploadFile.cs)
-- [UploadManyFiles.cs](https://github.com/robinrodricks/FluentFTP/blob/master/FluentFTP.Examples/UploadManyFiles.cs)
-- [UploadFileWithProgress.cs](https://github.com/robinrodricks/FluentFTP/blob/master/FluentFTP.Examples/UploadFileWithProgress.cs)
+### C#
+
+- [DownloadFile.cs](https://github.com/robinrodricks/FluentFTP/blob/master/FluentFTP.CSharpExamples/DownloadFile.cs)
+- [DownloadManyFiles.cs](https://github.com/robinrodricks/FluentFTP/blob/master/FluentFTP.CSharpExamples/DownloadManyFiles.cs)
+- [DownloadFileWithProgress.cs](https://github.com/robinrodricks/FluentFTP/blob/master/FluentFTP.CSharpExamples/DownloadFileWithProgress.cs)
+- [UploadFile.cs](https://github.com/robinrodricks/FluentFTP/blob/master/FluentFTP.CSharpExamples/UploadFile.cs)
+- [UploadManyFiles.cs](https://github.com/robinrodricks/FluentFTP/blob/master/FluentFTP.CSharpExamples/UploadManyFiles.cs)
+- [UploadFileWithProgress.cs](https://github.com/robinrodricks/FluentFTP/blob/master/FluentFTP.CSharpExamples/UploadFileWithProgress.cs)
+
+### VB.NET
+
+- [DownloadFile.vb](https://github.com/robinrodricks/FluentFTP/blob/master/FluentFTP.VBExamples/DownloadFile.vb)
+- [DownloadManyFiles.vb](https://github.com/robinrodricks/FluentFTP/blob/master/FluentFTP.VBExamples/DownloadManyFiles.vb)
+- [DownloadFileWithProgress.vb](https://github.com/robinrodricks/FluentFTP/blob/master/FluentFTP.VBExamples/DownloadFileWithProgress.vb)
+- [UploadFile.vb](https://github.com/robinrodricks/FluentFTP/blob/master/FluentFTP.VBExamples/UploadFile.vb)
+- [UploadManyFiles.vb](https://github.com/robinrodricks/FluentFTP/blob/master/FluentFTP.VBExamples/UploadManyFiles.vb)
+- [UploadFileWithProgress.vb](https://github.com/robinrodricks/FluentFTP/blob/master/FluentFTP.VBExamples/UploadFileWithProgress.vb)
 
 
 
