@@ -7,6 +7,20 @@ These methods currently support the rule engine.
   - **[DownloadDirectory](https://github.com/robinrodricks/FluentFTP/wiki/Class-FtpClient-DownloadDirectory)**()
 
 
+
+## Examples 
+
+### C#
+
+- [DownloadDirectoryWithRules.cs](https://github.com/robinrodricks/FluentFTP/blob/master/FluentFTP.CSharpExamples/DownloadDirectoryWithRules.cs)
+- [UploadDirectoryWithRules.cs](https://github.com/robinrodricks/FluentFTP/blob/master/FluentFTP.CSharpExamples/UploadDirectoryWithRules.cs)
+
+
+### VB.NET
+(https://github.com/robinrodricks/FluentFTP/blob/master/FluentFTP.VBExamples/DownloadDirectoryWithRules.vb)(https://github.com/robinrodricks/FluentFTP/blob/master/FluentFTP.VBExamples/UploadDirectoryWithRules.vb)
+
+
+
 ## What kinds of rules are supported and how do rules work?
 
 Rules allow you to declaratively specify which files and folders should be copied and which should be skipped. There are rules that let you filter on file extension (eg: upload only PDF files) or file size (eg: upload files smaller than 100 MB) and various other parameters.
