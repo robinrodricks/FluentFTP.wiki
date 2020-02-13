@@ -47,6 +47,8 @@
 
 ### C#
 
+_High-level API_
+
 - [DownloadFile.cs](https://github.com/robinrodricks/FluentFTP/blob/master/FluentFTP.CSharpExamples/DownloadFile.cs)
 - [DownloadManyFiles.cs](https://github.com/robinrodricks/FluentFTP/blob/master/FluentFTP.CSharpExamples/DownloadManyFiles.cs)
 - [DownloadFileWithProgress.cs](https://github.com/robinrodricks/FluentFTP/blob/master/FluentFTP.CSharpExamples/DownloadFileWithProgress.cs)
@@ -54,7 +56,15 @@
 - [UploadManyFiles.cs](https://github.com/robinrodricks/FluentFTP/blob/master/FluentFTP.CSharpExamples/UploadManyFiles.cs)
 - [UploadFileWithProgress.cs](https://github.com/robinrodricks/FluentFTP/blob/master/FluentFTP.CSharpExamples/UploadFileWithProgress.cs)
 
+_Low-level API_
+
+- [OpenAppend.cs](https://github.com/robinrodricks/FluentFTP/blob/master/FluentFTP.CSharpExamples/OpenAppend.cs)
+- [OpenRead.cs](https://github.com/robinrodricks/FluentFTP/blob/master/FluentFTP.CSharpExamples/OpenRead.cs)
+- [OpenWrite.cs](https://github.com/robinrodricks/FluentFTP/blob/master/FluentFTP.CSharpExamples/OpenWrite.cs)
+
 ### VB.NET
+
+_High-level API_
 
 - [DownloadFile.vb](https://github.com/robinrodricks/FluentFTP/blob/master/FluentFTP.VBExamples/DownloadFile.vb)
 - [DownloadManyFiles.vb](https://github.com/robinrodricks/FluentFTP/blob/master/FluentFTP.VBExamples/DownloadManyFiles.vb)
@@ -63,6 +73,11 @@
 - [UploadManyFiles.vb](https://github.com/robinrodricks/FluentFTP/blob/master/FluentFTP.VBExamples/UploadManyFiles.vb)
 - [UploadFileWithProgress.vb](https://github.com/robinrodricks/FluentFTP/blob/master/FluentFTP.VBExamples/UploadFileWithProgress.vb)
 
+_Low-level API_
+
+- [OpenAppend.vb](https://github.com/robinrodricks/FluentFTP/blob/master/FluentFTP.VBExamples/OpenAppend.vb)
+- [OpenRead.vb](https://github.com/robinrodricks/FluentFTP/blob/master/FluentFTP.VBExamples/OpenRead.vb)
+- [OpenWrite.vb](https://github.com/robinrodricks/FluentFTP/blob/master/FluentFTP.VBExamples/OpenWrite.vb)
 
 
 <a name="faq_progress"></a>
