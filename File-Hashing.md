@@ -2,9 +2,9 @@
 
 *(Note: The [high-level file transfer API](https://github.com/robinrodricks/FluentFTP/wiki/File-Transfer#api) supports automatic hashing after upload/download).*
 
-*Standard commands supported by most servers*
-
   - **[HashAlgorithms](https://github.com/robinrodricks/FluentFTP/wiki/Enum-FtpHashAlgorithm)** - Get the hash types supported by the server, if any (represented by flags).
+  
+  - **[GetChecksum](https://github.com/robinrodricks/FluentFTP/wiki/Class-FtpClient-GetHashAndChecksum)**() - Retrieves a checksum of the given file using a checksumming method that the server supports, if any. The algorithm used goes in this order : HASH, MD5, XMD5, MMD5, XSHA1, XSHA256, XSHA512, XCRC.
   
   - **[GetHash](https://github.com/robinrodricks/FluentFTP/wiki/Class-FtpClient-GetHashAndChecksum)**() - Gets the hash of an object on the server using the currently selected hash algorithm. Supported algorithms are available in the `HashAlgorithms` property. You should confirm that it's not equal to `FtpHashAlgorithm.NONE` (which means the server does not support the HASH command).
   
@@ -12,10 +12,6 @@
   
   - **[SetHashAlgorithm](https://github.com/robinrodricks/FluentFTP/wiki/Class-FtpClient-HashAlgorithm)**() - Selects a hash algorithm for the HASH command, and stores this selection on the server. 
 
-*Non-standard commands supported by certain servers only. [Learn more](#faq_hashing)*
-
-  - **[GetChecksum](https://github.com/robinrodricks/FluentFTP/wiki/Class-FtpClient-GetHashAndChecksum)**() - Retrieves a checksum of the given file using a checksumming method that the server supports, if any. The algorithm used goes in this order : HASH, MD5, XMD5, XSHA1, XSHA256, XSHA512, XCRC.
-  
   - **[GetMD5](https://github.com/robinrodricks/FluentFTP/wiki/Class-FtpClient-GetHashAndChecksum)**() - Retrieves the MD5 checksum of the given file, if the server supports it.
   
   - **[GetXMD5](https://github.com/robinrodricks/FluentFTP/wiki/Class-FtpClient-GetHashAndChecksum)**() - Retrieves the MD5 checksum of the given file, if the server supports it.
