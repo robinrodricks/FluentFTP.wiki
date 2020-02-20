@@ -67,7 +67,10 @@ See the [Rules](https://github.com/robinrodricks/FluentFTP/wiki/Rules) page for 
 
 See this [File Transfer FAQ](https://github.com/robinrodricks/FluentFTP/wiki/File-Transfer#faq_progress) for basic information on progress tracking. In addition to the basic properties you can access these properties in the [FtpProgress](https://github.com/robinrodricks/FluentFTP/wiki/Class-FtpProgress) object to find out which file is being transferred:
 
-- progress.LocalPath
-- progress.RemotePath
-- progress.FileIndex
-- progress.FileCount
+- **LocalPath** - Stores the absolute local path of the the current file being transferred.
+
+- **RemotePath** - Stores the absolute remote path of the the current file being transferred.
+
+- **FileIndex** - Stores the 0-based index of the the file in the listing.
+
+- **FileCount** - Stores the total count of the files to be transferred. This does not include directories.
