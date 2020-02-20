@@ -1,7 +1,7 @@
 ## FtpClient.TransferFile()
 
 <a name='M-FluentFTP-FtpClient-TransferFile'></a>
-### TransferFile(sourcePath,remoteClient,remotePath,createRemoteDir,existsMode,verifyOptions,progress) `method`
+### TransferFile(sourcePath,remoteClient,remotePath,createRemoteDir,existsMode,verifyOptions,progress)
 
 Transfer the specified file from the source FTP Server to the destination FTP Server using the FXP protocol.
 High-level API that takes care of various edge cases internally.
@@ -28,7 +28,7 @@ upload & verification.  Additionally, if any verify option is set and a retry is
 
 
 <a name='M-FluentFTP-FtpClient-TransferFileAsync'></a>
-### TransferFileAsync(sourcePath,remoteClient,remotePath,createRemoteDir,existsMode,verifyOptions,progress,token) `method`
+### TransferFileAsync(sourcePath,remoteClient,remotePath,createRemoteDir,existsMode,verifyOptions,progress,token)
 
 Transfer the specified file from the source FTP Server to the destination FTP Server asynchronously using the FXP protocol.
 High-level API that takes care of various edge cases internally.
