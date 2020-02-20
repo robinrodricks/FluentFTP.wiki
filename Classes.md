@@ -33,7 +33,6 @@
   - [FtpAuthenticationException](https://github.com/robinrodricks/FluentFTP/wiki/Class-FtpAuthenticationException)
   - [FtpCommandException](https://github.com/robinrodricks/FluentFTP/wiki/Class-FtpCommandException)
   - [FtpMissingSocketException](https://github.com/robinrodricks/FluentFTP/wiki/Class-FtpMissingSocketException)
-- Exception
   - [FtpListParseException](https://github.com/robinrodricks/FluentFTP/wiki/Class-FtpListParseException)
   - [FtpSecurityNotAvailableException](https://github.com/robinrodricks/FluentFTP/wiki/Class-FtpSecurityNotAvailableException)
 
