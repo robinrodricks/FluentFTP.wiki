@@ -53,9 +53,9 @@ Auto connection attempts to find working connection settings in this order of pr
 **Data Connection Type Preference:**
 
 1. `FtpDataConnectionType.PASV` - We prefer passive as its the most reliable
-2. `FtpDataConnectionType.EPSV` - Enhanced methods are not as well supported on servers
+2. `FtpDataConnectionType.EPSV` - Enhanced passive is not as well supported on servers
 3. `FtpDataConnectionType.PORT` - PORT is an older connection type
-4. `FtpDataConnectionType.EPRT` - Enhanced PORT
+4. `FtpDataConnectionType.EPRT` - Enhanced PORT is not as well supported on servers
 5. `FtpDataConnectionType.PASVEX`
 
 **Encoding Type Preference:**
