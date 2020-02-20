@@ -6,7 +6,7 @@
 Transfer the specified directory from the source FTP Server onto the remote FTP Server using the FXP protocol.
 You will need to create a valid connection to your remote FTP Server before calling this method.
 
-In Update mode, we will only transfer missing files and preserve any extra files on the remote FTP Server. This is useful when you want to simply transfer missing files from an FTP directory.
+In _Update_ mode, we will only transfer missing files and preserve any extra files on the remote FTP Server. This is useful when you want to simply transfer missing files from an FTP directory.
 Currently Mirror mode is not implemented.
 
 Only transfers the files and folders matching all the rules provided, if any.
@@ -47,7 +47,7 @@ to propagate from this method.
 Transfer the specified directory from the source FTP Server onto the remote FTP Server asynchronously using the FXP protocol.
 You will need to create a valid connection to your remote FTP Server before calling this method.
 
-In Update mode, we will only transfer missing files and preserve any extra files on the remote FTP Server. This is useful when you want to simply transfer missing files from an FTP directory.
+In _Update_ mode, we will only transfer missing files and preserve any extra files on the remote FTP Server. This is useful when you want to simply transfer missing files from an FTP directory.
 Currently Mirror mode is not implemented.
 
 Only transfers the files and folders matching all the rules provided, if any.
