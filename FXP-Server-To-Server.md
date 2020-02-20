@@ -23,7 +23,7 @@ You need to call the API in this order:
 The order of FTP commands is as follows:
 
 1. We connect to the source server
-2. We clone the connection of the target server and reconnect to it
+2. We clone the connection of the target server (and reconnect to it)
 3. Internally, we open a passive FXP connection between the source server and target server
 4. We maintain an `FtpFxpSession` object used to track the active FXP connection between 2 servers
 5. Internally, we instruct the source server to send the file, using the `RETR` FTP command
