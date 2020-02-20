@@ -15,6 +15,7 @@
 - [File Management](/robinrodricks/FluentFTP/wiki/File-Management)
 - [File Permissions](/robinrodricks/FluentFTP/wiki/File-Permissions)
 - [File Hashing](/robinrodricks/FluentFTP/wiki/File-Hashing)
+- [FXP Server To Server](/robinrodricks/FluentFTP/wiki/FXP-Server-To-Server)
 - [Logging](/robinrodricks/FluentFTP/wiki/Logging)
 - [Troubleshooting](/robinrodricks/FluentFTP/wiki/Troubleshooting)
 - [Timeouts and Sockets](/robinrodricks/FluentFTP/wiki/Timeouts-Sockets)
