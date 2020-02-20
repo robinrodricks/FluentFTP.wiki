@@ -16,7 +16,7 @@ You need to call the API in this order:
 
 1. You need to create an `FtpClient` instance and connect to the source server
 2. You need to create an `FtpClient` instance and connect to the target server
-3. Call `source.TransferFile` or `source.TransferDirectory` on the source FTP client 
+3. Call `source.TransferFile` or `source.TransferDirectory` on the source FTP client and provide the target server's FtpClient to make an FXP connection between them
 
 ## How does FXP server to server transfer work internally?
 
