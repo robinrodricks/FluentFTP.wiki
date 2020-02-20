@@ -5,8 +5,11 @@
 ### DownloadDirectory(localFolder,remoteFolder,mode,existsMode,verifyOptions,rules,progress)
 
 Downloads the specified directory onto the local file system.
-In Mirror mode, we will download missing files, and delete any extra files from disk that are not present on the server. This is very useful when creating an exact local backup of an FTP directory.
-In Update mode, we will only download missing files and preserve any extra files on disk. This is useful when you want to simply download missing files from an FTP directory.
+
+In _Mirror_ mode, we will download missing files, and delete any extra files from disk that are not present on the server. This is very useful when creating an exact local backup of an FTP directory.
+
+In _Update_ mode, we will only download missing files and preserve any extra files on disk. This is useful when you want to simply download missing files from an FTP directory.
+
 Only downloads the files and folders matching all the rules provided, if any.
 All exceptions during downloading are caught, and the exception is stored in the related FtpResult object.
 
@@ -42,8 +45,10 @@ to propagate from this method.
 ### DownloadDirectoryAsync(localFolder,remoteFolder,mode,existsMode,verifyOptions,rules,progress,token)
 
 Downloads the specified directory onto the local file system.
-In Mirror mode, we will download missing files, and delete any extra files from disk that are not present on the server. This is very useful when creating an exact local backup of an FTP directory.
-In Update mode, we will only download missing files and preserve any extra files on disk. This is useful when you want to simply download missing files from an FTP directory.
+
+In _Mirror_ mode, we will download missing files, and delete any extra files from disk that are not present on the server. This is very useful when creating an exact local backup of an FTP directory.
+
+In _Update_ mode, we will only download missing files and preserve any extra files on disk. This is useful when you want to simply download missing files from an FTP directory.
 Only downloads the files and folders matching all the rules provided, if any.
 All exceptions during downloading are caught, and the exception is stored in the related FtpResult object.
 
