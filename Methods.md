@@ -1,4 +1,4 @@
-## FTPClient API Methods
+## FtpClient Methods
 
 #### Connection and disconnection methods
 
