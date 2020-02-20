@@ -28,8 +28,8 @@ The order of FTP commands is as follows:
 2. We clone the connection of the target server (and reconnect to it)
 3. Internally, we open a passive FXP connection between the source server and target server
 4. We maintain an `FtpFxpSession` object used to track the active FXP connection between 2 servers
-5. Internally, we instruct the source server to send the file, using the `RETR` FTP command
-6. Internally, we instruct the target server to store the file, using the `STOR` FTP command
+5. We instruct the source server to send the file, using the `RETR` FTP command
+6. We instruct the target server to store the file, using the `STOR` FTP command
 7. If the transfer is interrupted or disconnected midway, we resume transfer by instructing the source server to resume using `REST` and `RETR` FTP command and the target server to store append the file using `APPE` FTP command
 8. We can only check the file transfer progress by constantly sending the `SIZE` command on the target server to check how many bytes have transferred
 9. At the end of transferring the file we optionally verify the file using any mutually supported hash method and then call `GetChecksum()` on the source and target server and check if the hash matches
