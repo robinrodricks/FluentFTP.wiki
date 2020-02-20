@@ -8,7 +8,7 @@
 
   - **FXPDataType** - Controls if the FXP server-to-server file transfer API uses Binary or ASCII mode. **Default:** Binary.
 
-## How does FXP server to server transfer work?
+## How does FXP transfer work?
 
 FXP works by creating a data connection between two FTP servers. FluentFTP can then instruct the source server to start transferring the file and instruct the target server to receive and store it.
 
@@ -18,7 +18,7 @@ You need to call the API in this order:
 2. You need to create an `FtpClient` instance and connect to the target server
 3. Call `source.TransferFile` or `source.TransferDirectory` on the source FTP client and provide the target server's FtpClient to make an FXP connection between them
 
-## How does FXP server to server transfer work internally?
+## How is FXP implemented internally?
 
 The order of FTP commands is as follows:
 
