@@ -1,5 +1,3 @@
-## Classes
-
 ### FtpClient classes
 
 - [FtpClient](https://github.com/robinrodricks/FluentFTP/wiki/Class-FtpClient)
