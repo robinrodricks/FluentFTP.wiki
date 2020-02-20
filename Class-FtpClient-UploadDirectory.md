@@ -6,8 +6,11 @@
 ### UploadDirectory(localFolder,remoteFolder,mode,existsMode,verifyOptions,rules,progress)
 
 Uploads the specified directory onto the server.
-In Mirror mode, we will upload missing files, and delete any extra files from the server that are not present on disk. This is very useful when publishing an exact copy of a local folder onto an FTP server.
-In Update mode, we will only upload missing files and preserve any extra files on the server. This is useful when you want to simply upload missing files to a server.
+
+In _Mirror_ mode, we will upload missing files, and delete any extra files from the server that are not present on disk. This is very useful when publishing an exact copy of a local folder onto an FTP server.
+
+In _Update_ mode, we will only upload missing files and preserve any extra files on the server. This is useful when you want to simply upload missing files to a server.
+
 Only uploads the files and folders matching all the rules provided, if any.
 All exceptions during uploading are caught, and the exception is stored in the related FtpResult object.
 
@@ -43,8 +46,11 @@ to propagate from this method.
 ### UploadDirectoryAsync(localFolder,remoteFolder,mode,existsMode,verifyOptions,rules,progress,token)
 
 Uploads the specified directory onto the server.
-In Mirror mode, we will upload missing files, and delete any extra files from the server that are not present on disk. This is very useful when publishing an exact copy of a local folder onto an FTP server.
-In Update mode, we will only upload missing files and preserve any extra files on the server. This is useful when you want to simply upload missing files to a server.
+
+In _Mirror_ mode, we will upload missing files, and delete any extra files from the server that are not present on disk. This is very useful when publishing an exact copy of a local folder onto an FTP server.
+
+In _Update_ mode, we will only upload missing files and preserve any extra files on the server. This is useful when you want to simply upload missing files to a server.
+
 Only uploads the files and folders matching all the rules provided, if any.
 All exceptions during uploading are caught, and the exception is stored in the related FtpResult object.
 
