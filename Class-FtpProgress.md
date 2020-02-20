@@ -11,19 +11,19 @@ Used to track the progress of an individual file transfer.
 <a name='P-FluentFTP-FtpProgress-FileCount'></a>
 ### FileCount
 
-Stores the total count of the files to be transfered.
-Only used when transfering multiple files or an entire directory.
+Stores the total count of the files to be transferred.
+Only used when transferring multiple files or an entire directory.
 
 <a name='P-FluentFTP-FtpProgress-FileIndex'></a>
 ### FileIndex
 
 Stores the 0-based index of the the file in the listing.
-Only used when transfering multiple files or an entire directory.
+Only used when transferring multiple files or an entire directory.
 
 <a name='P-FluentFTP-FtpProgress-LocalPath'></a>
 ### LocalPath
 
-Stores the absolute local path of the the current file being transfered.
+Stores the absolute local path of the the current file being transferred.
 
 <a name='P-FluentFTP-FtpProgress-Progress'></a>
 ### Progress
@@ -34,7 +34,7 @@ Used to track the progress of an individual file transfer.
 <a name='P-FluentFTP-FtpProgress-RemotePath'></a>
 ### RemotePath
 
-Stores the absolute remote path of the the current file being transfered.
+Stores the absolute remote path of the the current file being transferred.
 
 <a name='P-FluentFTP-FtpProgress-TransferSpeed'></a>
 ### TransferSpeed
