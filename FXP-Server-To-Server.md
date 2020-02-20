@@ -38,7 +38,7 @@ The order of FTP commands is as follows:
 
 ## How do I tell if some files failed to transfer?
 
-See this [Folder Transfer FAQ](https://github.com/robinrodricks/FluentFTP/wiki/Directory-Transfer#how-do-i-tell-if-some-files-failed-to-transfer) for info on the FtpResult object.
+See this [Folder Transfer FAQ](https://github.com/robinrodricks/FluentFTP/wiki/Directory-Transfer#how-do-i-tell-if-some-files-failed-to-transfer) to learn about the FtpResult objects returned by TransferDirectory.
 
 
 ## What kinds of rules are supported and how do rules work?
