@@ -33,7 +33,7 @@ The order of FTP commands is as follows:
 7. If the transfer is interrupted or disconnected midway, we resume transfer by instructing the source server to resume using `REST` and `RETR` FTP command and the target server to store append the file using `APPE` FTP command
 8. We can only check the file transfer progress by constantly sending the `SIZE` command on the target server to check how many bytes have transferred
 9. At the end of transferring the file we optionally verify the file using any mutually supported hash method and then call `GetChecksum()` on the source and target server and check if the hash matches
-10. Finally, we disconnect from source and target servers and the `FtpFxpSession` is disposed off
+10. Finally, we disconnect from the target server and the `FtpFxpSession` is disposed off
 
 
 ## How do I tell if some files failed to transfer?
