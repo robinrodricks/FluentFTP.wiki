@@ -38,7 +38,7 @@ client.AutoConnect();
 <a name="faq_autoconnectorder"></a>
 ## In what order of preference does an auto connection follow?
 
-FluentFTP attempts to make an auto connection using the connection settings in the following order of preference:
+Auto connection attempts to find working connection settings in this order of preference:
 
 **Protocol Preference:**
 
