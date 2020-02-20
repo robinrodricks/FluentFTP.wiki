@@ -1,5 +1,5 @@
 - [Examples](/robinrodricks/FluentFTP/wiki/Examples)
-  - [Quick Start](/robinrodricks/FluentFTP/wiki/Quick-Start-Example)
+  - [C# Quick Start](/robinrodricks/FluentFTP/wiki/Quick-Start-Example)
   - [C# Examples](https://github.com/robinrodricks/FluentFTP/tree/master/FluentFTP.CSharpExamples)
   - [VB.NET Examples](https://github.com/robinrodricks/FluentFTP/tree/master/FluentFTP.VBExamples)
 - [Index](/robinrodricks/FluentFTP/wiki)
