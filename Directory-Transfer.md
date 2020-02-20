@@ -65,7 +65,7 @@ See the [Rules](https://github.com/robinrodricks/FluentFTP/wiki/Rules) page for 
 
 ## How can I track the progress of folder transfers?
 
-See this [File Transfer FAQ](https://github.com/robinrodricks/FluentFTP/wiki/File-Transfer#faq_progress) for basic information on progress tracking. In addition to the basic properties you can access these properties to find out which file is being transferred:
+See this [File Transfer FAQ](https://github.com/robinrodricks/FluentFTP/wiki/File-Transfer#faq_progress) for basic information on progress tracking. In addition to the basic properties you can access these properties in the [FtpProgress](https://github.com/robinrodricks/FluentFTP/wiki/Class-FtpProgress) object to find out which file is being transferred:
 
 - progress.LocalPath
 - progress.RemotePath
