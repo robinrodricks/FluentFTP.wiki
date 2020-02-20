@@ -40,25 +40,25 @@ client.AutoConnect();
 
 Auto connection attempts to find working connection settings in this order of preference:
 
-**Protocol Preference:**
+**Protocol Preference:** (`SslProtocols`)
 
-1. `SysSslProtocols.None` - Let the OS decide which TLS/SSL version to use
-2. `SysSslProtocols.Tls12` - TLS 1.2 (TLS 1.3 is not yet stable in .NET Framework)
-3. `SysSslProtocols.Tls11` - TLS 1.1
-4. `SysSslProtocols.Tls` - TLS 1.0
-5. `SysSslProtocols.Ssl3` - SSL 3.0 (obsolete, need to use TLS instead)
-6. `SysSslProtocols.Ssl2` - SSL 2.0 (obsolete, need to use TLS instead)
-7. `SysSslProtocols.Default` - Undefined/weird behaviour
+1. `None` - Let the OS decide which TLS/SSL version to use
+2. `Tls12` - TLS 1.2 (TLS 1.3 is not yet stable in .NET Framework)
+3. `Tls11` - TLS 1.1
+4. `Tls` - TLS 1.0
+5. `Ssl3` - SSL 3.0 (obsolete, need to use TLS instead)
+6. `Ssl2` - SSL 2.0 (obsolete, need to use TLS instead)
+7. `Default` - Undefined/weird behaviour
 
-**Data Connection Type Preference:**
+**Data Connection Type Preference:** (`FtpDataConnectionType`)
 
-1. `FtpDataConnectionType.PASV` - We prefer passive as its the most reliable
-2. `FtpDataConnectionType.EPSV` - Enhanced passive is not as well supported on servers
-3. `FtpDataConnectionType.PORT` - PORT is an older connection type
-4. `FtpDataConnectionType.EPRT` - Enhanced PORT is not as well supported on servers
-5. `FtpDataConnectionType.PASVEX`
+1. `PASV` - We prefer passive as its the most reliable
+2. `EPSV` - Enhanced passive is not as well supported on servers
+3. `PORT` - PORT is an older connection type
+4. `EPRT` - Enhanced PORT is not as well supported on servers
+5. `PASVEX`
 
-**Encoding Type Preference:**
+**Encoding Type Preference:** (`Encoding`)
 
-1. `Encoding.UTF8` - We prefer Unicode encoding as there will be no issues with file and folder names
-2. `Encoding.ASCII` - ASCII/ANSI is a fallback used for older servers
+1. `UTF8` - We prefer Unicode encoding as there will be no issues with file and folder names
+2. `ASCII` - ASCII/ANSI is a fallback used for older servers
