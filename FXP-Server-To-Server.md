@@ -56,4 +56,4 @@ See this [File Transfer FAQ](https://github.com/robinrodricks/FluentFTP/wiki/Fil
 
 - **FileIndex** - Stores the 0-based index of the the file in the list.
 
-- **FileCount** - Stores the total count of the files to be transferred in the list. This does not include directories.
+- **FileCount** - Stores the total count of the files to be transferred. This does not include directories.
