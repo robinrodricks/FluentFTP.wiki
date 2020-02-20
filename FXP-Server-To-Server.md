@@ -6,6 +6,8 @@
 
 ## Settings
 
+ - All the [file transfer settings](https://github.com/robinrodricks/FluentFTP/wiki/File-Transfer#settings) are also applicable for FXP transfers.
+
   - **FXPDataType** - Controls if the FXP server-to-server file transfer API uses Binary or ASCII mode. **Default:** Binary.
 
 ## How does FXP transfer work?
@@ -32,3 +34,23 @@ The order of FTP commands is as follows:
 8. We can only check the file transfer progress by constantly sending the `SIZE` command on the target server to check how many bytes have transferred
 9. At the end of transferring the file we optionally verify the file using any mutually supported hash method and then call `GetChecksum()` on the source and target server and check if the hash matches
 10. Finally, we disconnect from source and target servers and the `FtpFxpSession` is disposed off
+
+
+## How do I tell if some files failed to transfer?
+
+See this Folder Transfer FAQ for more info.
+
+
+## What kinds of rules are supported and how do rules work?
+
+See the [Rules](https://github.com/robinrodricks/FluentFTP/wiki/Rules) page for info and code examples. 
+
+
+## How can I track the progress of folder transfers?
+
+See this [File Transfer FAQ](https://github.com/robinrodricks/FluentFTP/wiki/File-Transfer#faq_progress) for basic information on progress tracking. In addition to the basic properties you can access these properties in the [FtpProgress](https://github.com/robinrodricks/FluentFTP/wiki/Class-FtpProgress) object to find out which file is being transferred:
+
+- progress.LocalPath
+- progress.RemotePath
+- progress.FileIndex
+- progress.FileCount
