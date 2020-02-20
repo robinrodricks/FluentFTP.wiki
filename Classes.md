@@ -39,6 +39,11 @@
 - [FtpClient.UploadFile\(\)](https://github.com/robinrodricks/FluentFTP/wiki/Class-FtpClient-UploadFile)
 - [FtpClient.UploadFiles\(\)](https://github.com/robinrodricks/FluentFTP/wiki/Class-FtpClient-UploadFiles)
 
+#### FXP server to server methods
+
+- [FtpClient.TransferFile\(\)](https://github.com/robinrodricks/FluentFTP/wiki/Class-FtpClient-TransferFile)
+- [FtpClient.TransferDirectory\(\)](https://github.com/robinrodricks/FluentFTP/wiki/Class-FtpClient-TransferDirectory)
+
 #### File and directory manipulation methods
 
 - [FtpClient.Chmod\(\)](https://github.com/robinrodricks/FluentFTP/wiki/Class-FtpClient-Chmod)
