@@ -1,8 +1,8 @@
 ## API
 
-  - **[TransferFile](https://github.com/robinrodricks/FluentFTP/wiki/Class-FtpClient-TransferFile)**()
+  - **[TransferFile](https://github.com/robinrodricks/FluentFTP/wiki/Class-FtpClient-TransferFile)**() - Transfer the specified file from the source FTP Server to the destination FTP Server using the FXP protocol. Returns [`FtpStatus`](https://github.com/robinrodricks/FluentFTP/wiki/Enum-FtpStatus) to indicate success, skipped or failed. Exceptions are thrown for critical errors. Supports very large files since it uploads data in chunks. Optionally [verifies the hash](https://github.com/robinrodricks/FluentFTP/wiki/File-Hashing#faq_verifyhash) of a file & retries transfer if hash mismatches. Provides detailed progress tracking and metrics via callbacks by sending an [`FtpProgress`](https://github.com/robinrodricks/FluentFTP/wiki/Class-FtpProgress) object.
 
-  - **[TransferDirectory](https://github.com/robinrodricks/FluentFTP/wiki/Class-FtpClient-TransferDirectory)**()
+  - **[TransferDirectory](https://github.com/robinrodricks/FluentFTP/wiki/Class-FtpClient-TransferDirectory)**() - Transfers the specified directory from the source FTP Server onto the remote FTP Server using the FXP protocol. You will need to create a valid connection to your remote FTP Server before calling this method. If any [rules](https://github.com/robinrodricks/FluentFTP/wiki/Rules#what-kinds-of-rules-are-supported-and-how-do-rules-work) are provided then we only upload the files and folders matching all the rules. Returns one [`FtpResult`](https://github.com/robinrodricks/FluentFTP/wiki/Class-FtpResult) per file or folder, containing its detailed transfer status. All exceptions during uploading are caught, and the exception is stored in the related `FtpResult` and uploading continues. Optionally [verifies the hash](https://github.com/robinrodricks/FluentFTP/wiki/File-Hashing#faq_verifyhash) of the files & retries transfer if hash mismatches. Provides detailed progress tracking and metrics via callbacks by sending an [`FtpProgress`](https://github.com/robinrodricks/FluentFTP/wiki/Class-FtpProgress) object.
 
 ## Settings
 
