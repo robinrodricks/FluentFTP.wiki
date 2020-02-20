@@ -37,12 +37,12 @@
   - [FtpListParseException](https://github.com/robinrodricks/FluentFTP/wiki/Class-FtpListParseException)
   - [FtpSecurityNotAvailableException](https://github.com/robinrodricks/FluentFTP/wiki/Class-FtpSecurityNotAvailableException)
 
-### FTP command and control streams
+### Command and control streams
 
 - [FtpSocketStream](https://github.com/robinrodricks/FluentFTP/wiki/Class-FtpSocketStream)
   - [FtpDataStream](https://github.com/robinrodricks/FluentFTP/wiki/Class-FtpDataStream)
 
-### FTP server specific logic
+### Server-specific logic
 
 - [FtpServerSpecificHandler](https://github.com/robinrodricks/FluentFTP/wiki/Class-FtpServerSpecificHandler)
 - [FtpServerStrings](https://github.com/robinrodricks/FluentFTP/wiki/Class-FtpServerStrings)
