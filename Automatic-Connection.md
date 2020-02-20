@@ -1,8 +1,8 @@
 ## API
 
-  - **[AutoDetect](https://github.com/robinrodricks/FluentFTP/wiki/Class-FtpClient-AutoDetect)**() - Automatically discover working FTP connection settings and return those connection profiles.
+  - **[AutoDetect](https://github.com/robinrodricks/FluentFTP/wiki/Class-FtpClient-AutoDetect)**() - Automatically discover working FTP connection settings and return those connection profiles. This method will try every possible connection type combination in a loop until it finds a working combination, and it will return the first found combination or all found combinations. The connection types are tried in this [order of preference](#faq_autoconnectorder).
   
-  - **[AutoConnect](https://github.com/robinrodricks/FluentFTP/wiki/Class-FtpClient-AutoConnect)**() - Automatically discover working FTP connection settings and use those to connect to the server.
+  - **[AutoConnect](https://github.com/robinrodricks/FluentFTP/wiki/Class-FtpClient-AutoConnect)**() - Automatically discover working FTP connection settings and use those to connect to the server. This method will try every possible connection type combination in a loop until it finds a working combination. The connection types are tried in this [order of preference](#faq_autoconnectorder).
   
 
 
@@ -36,7 +36,7 @@ client.AutoConnect();
 
 
 <a name="faq_autoconnectorder"></a>
-## Which connection types are preferred?
+## In what order of preference does an auto connection follow?
 
 FluentFTP attempts to make a connection with these types. Listed in order of preference. If a connection succeeds with one type, `AutoConnect()` or `AutoDetect(true)` will stop and return that type.
 
