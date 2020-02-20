@@ -8,7 +8,7 @@
 
  - All the [file transfer settings](https://github.com/robinrodricks/FluentFTP/wiki/File-Transfer#settings) are also applicable for FXP transfers.
 
-  - **FXPDataType** - Controls if the FXP  API uses Binary or ASCII mode. **Default:** Binary.
+  - **FXPDataType** - Controls if the FXP methods use Binary or ASCII mode. **Default:** Binary.
 
 ## How does FXP transfer work?
 
