@@ -28,6 +28,8 @@
 
 - [File Hashing](/robinrodricks/FluentFTP/wiki/File-Hashing) - Hashing and CRC commands performed on the server side
 
+- [FXP Server To Server](/robinrodricks/FluentFTP/wiki/FXP-Server-To-Server) - Directly transfer files from one FTP server to another
+
 ### 3. Logging and troubleshooting
 
 - [Logging](/robinrodricks/FluentFTP/wiki/Logging) - Logging for debugging or production use
