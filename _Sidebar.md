@@ -3,7 +3,7 @@
   - [C# Examples](https://github.com/robinrodricks/FluentFTP/tree/master/FluentFTP.CSharpExamples)
   - [VB.NET Examples](https://github.com/robinrodricks/FluentFTP/tree/master/FluentFTP.VBExamples)
 - [Index](/robinrodricks/FluentFTP/wiki)
-- [Automatic Connection](/robinrodricks/FluentFTP/wiki/Automatic-Connection)
+- [Auto Connection](/robinrodricks/FluentFTP/wiki/Automatic-Connection)
 - [FTP Connection](/robinrodricks/FluentFTP/wiki/FTP-Connection)
 - [FTPS Connection](/robinrodricks/FluentFTP/wiki/FTPS-Connection)
 - [FTPS Proxies](/robinrodricks/FluentFTP/wiki/FTPS-Proxies)
