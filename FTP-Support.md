@@ -1,5 +1,3 @@
-## FTP Support Table
-
 Mapping table documenting supported FTP commands and the corresponding API..
 
 *Connection commands*
