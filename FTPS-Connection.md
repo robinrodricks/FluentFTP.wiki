@@ -55,11 +55,13 @@
 <a name="faq_ftps"></a>
 ## How do I connect with SSL/TLS? / How do I use FTPS?
 
-Use this code:
+First try [Auto Detection](https://github.com/robinrodricks/FluentFTP/wiki/Automatic-Connection#faq_autodetect) to calculate the most secure and supported FTP connection settings for your server.
+
+If you want to manually specific FTPS settings:
 ```cs
 FtpClient client = new FtpClient(hostname, username, password); // or set Host & Credentials
 client.EncryptionMode = FtpEncryptionMode.Explicit;
-client.SslProtocols = SslProtocols.Tls;
+client.SslProtocols = SslProtocols.Tls12;
 client.ValidateCertificate += new FtpSslValidation(OnValidateCertificate);
 client.Connect();
 
