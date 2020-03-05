@@ -30,6 +30,7 @@
 - [FtpRemoteExists](https://github.com/robinrodricks/FluentFTP/wiki/Enum-FtpRemoteExists)
 - [FtpFolderSyncMode](https://github.com/robinrodricks/FluentFTP/wiki/Enum-FtpFolderSyncMode)
 - [FtpVerify](https://github.com/robinrodricks/FluentFTP/wiki/Enum-FtpVerify)
+- [FtpCompareOption](https://github.com/robinrodricks/FluentFTP/wiki/Enum-FtpCompareOption)
 
 ### Directory listing options
 
