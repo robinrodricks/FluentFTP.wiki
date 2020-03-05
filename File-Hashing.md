@@ -49,7 +49,7 @@ Alternatively, you can automatically perform post-download or post-upload verifi
 
 
 <a name="faq_hashing"></a>
-## What kind of hashing commands are supported?
+## What kind of hashing algorithms are supported?
 
 - We support **XCRC, XMD5, XSHA1, XSHA256, XSHA512** which are non-standard commands. You must check the `FtpClient.Capabilities` flags for the respective flag (XCRC, XMD5, XSHA1, XSHA256, XSHA512) before calling these methods.
 
@@ -62,9 +62,18 @@ Alternatively, you can automatically perform post-download or post-upload verifi
 
 
 <a name="faq_verifyhash"></a>
-## How do I verify the hash/checksum of a file and retry if the checksum mismatches?
+## How do I verify the checksum of a file and automatically retry uploading/downloading?
 
-Add the `FtpVerify` options to UploadFile() or DownloadFile() to enable automatic checksum verification.
+The following file transfer methods support automatic checksum and retry behavior. The file checksums are compared and if there is a different, the file is re-transferred again, or an exception is thrown, depending on configuration.
+
+- `UploadFile` and `DownloadFile`
+- `UploadFiles` and `DownloadFiles`
+- `UploadDirectory` and `DownloadDirectory`
+- `TransferFile`
+- `TransferDirectory`
+
+For example:
+
 ```cs
 // retry 3 times when uploading a file
 client.RetryAttempts = 3;
