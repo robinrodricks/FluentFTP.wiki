@@ -26,7 +26,7 @@
 
 - [File Permissions](/robinrodricks/FluentFTP/wiki/File-Permissions) - Get the permissions/CHMOD of a file
 
-- [File Hashing](/robinrodricks/FluentFTP/wiki/File-Hashing) - Hashing and CRC commands performed on the server side
+- [File Hashing](/robinrodricks/FluentFTP/wiki/File-Hashing) - Hashing and CRC checks to validate file transfers
 
 - [FXP Server To Server](/robinrodricks/FluentFTP/wiki/FXP-Server-To-Server) - Directly transfer files from one FTP server to another
 
