@@ -48,18 +48,6 @@ Use the `CompareFile` method to compare a local file against a file on the FTP s
 Alternatively, you can automatically perform post-download or post-upload verification by passing the `FtpVerify` flag to any download/upload method. More on that [here](#faq_verifyhash).
 
 
-<a name="faq_hashing"></a>
-## What kind of hashing algorithms are supported?
-
-- We support **XCRC, XMD5, XSHA1, XSHA256, XSHA512** which are non-standard commands. You must check the `FtpClient.Capabilities` flags for the respective flag (XCRC, XMD5, XSHA1, XSHA256, XSHA512) before calling these methods.
-
-- We support the **MD5** command as described [here](http://tools.ietf.org/html/draft-twine-ftpmd5-00#section-3.1) has also been added. Again, check for FtpFeature.MD5 before executing the command.
-
-- We support the **MMD5** command as described [here](https://tools.ietf.org/html/draft-twine-ftpmd5-00#section-3.2) has also been added. Again, check for FtpFeature.MMD5 before executing the command.
-
-- We support the **HASH** command for retrieving SHA-1, SHA-256, SHA-512, and MD5 hashes from servers that support this feature. The returned object, `FtpHash`, has the method `ftpHash.Verify()` to check the result against a given stream or local file. You can read more about HASH in [this draft](http://tools.ietf.org/html/draft-bryan-ftpext-hash-02).
-
-
 
 <a name="faq_verifyhash"></a>
 ## How do I verify the checksum of a file and automatically retry uploading/downloading?
@@ -99,3 +87,15 @@ All the possible configurations are:
   - `FtpVerify.Retry | FtpVerify.Delete | FtpVerify.Throw` - Verify checksum, retry copying X times, delete target file if still mismatching, then throw an error
 
 
+
+
+<a name="faq_hashing"></a>
+## Which hashing algorithms are supported?
+
+- We support **XCRC, XMD5, XSHA1, XSHA256, XSHA512** which are non-standard commands. You must check the `FtpClient.Capabilities` flags for the respective flag (XCRC, XMD5, XSHA1, XSHA256, XSHA512) before calling these methods.
+
+- We support the **MD5** command as described [here](http://tools.ietf.org/html/draft-twine-ftpmd5-00#section-3.1) has also been added. Again, check for FtpFeature.MD5 before executing the command.
+
+- We support the **MMD5** command as described [here](https://tools.ietf.org/html/draft-twine-ftpmd5-00#section-3.2) has also been added. Again, check for FtpFeature.MMD5 before executing the command.
+
+- We support the **HASH** command for retrieving SHA-1, SHA-256, SHA-512, and MD5 hashes from servers that support this feature. The returned object, `FtpHash`, has the method `ftpHash.Verify()` to check the result against a given stream or local file. You can read more about HASH in [this draft](http://tools.ietf.org/html/draft-bryan-ftpext-hash-02).
