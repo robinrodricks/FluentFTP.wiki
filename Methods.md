@@ -55,6 +55,7 @@
 - [FtpClient.MoveDirectory\(\)](https://github.com/robinrodricks/FluentFTP/wiki/Class-FtpClient-MoveDirectory)
 - [FtpClient.MoveFile\(\)](https://github.com/robinrodricks/FluentFTP/wiki/Class-FtpClient-MoveFile)
 - [FtpClient.Rename\(\)](https://github.com/robinrodricks/FluentFTP/wiki/Class-FtpClient-Rename)
+- [FtpClient.CompareFile\(\)](https://github.com/robinrodricks/FluentFTP/wiki/Class-FtpClient-CompareFile)
 
 #### Low level filestream methods
 
