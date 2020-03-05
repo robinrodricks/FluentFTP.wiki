@@ -8,6 +8,7 @@
 
 - [FtpStatus](https://github.com/robinrodricks/FluentFTP/wiki/Enum-FtpStatus)
 - [FtpResponseType](https://github.com/robinrodricks/FluentFTP/wiki/Enum-FtpResponseType)
+- [FtpCompareResult](https://github.com/robinrodricks/FluentFTP/wiki/Enum-FtpCompareResult)
 
 ### Server information
 
