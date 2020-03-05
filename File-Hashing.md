@@ -4,6 +4,8 @@
 
 *High level API*
 
+  - **CompareFile**() - High level method that compares a local file against a remote file on the FTP server using various kinds of quick equality checks. Configurable to compare any combination of: file size, checksum, date modified. Comparing the checksum of a file is a quick way to check if the contents of the files are exactly equal without downloading the file.
+
   - **[GetChecksum](https://github.com/robinrodricks/FluentFTP/wiki/Class-FtpClient-GetHashAndChecksum)**() - Retrieves a checksum of the given file using a checksumming method that the server supports, if any. The algorithm used goes in this order : HASH, MD5, XMD5, MMD5, XSHA1, XSHA256, XSHA512, XCRC.
   
   - **[HashAlgorithms](https://github.com/robinrodricks/FluentFTP/wiki/Enum-FtpHashAlgorithm)** - Get the hash types supported by the server, if any (represented by flags).
