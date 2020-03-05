@@ -1,9 +1,9 @@
-## FtpClient.DereferenceLink()
+﻿## FtpClient.DereferenceLink()
 
 <a name='M-FluentFTP-FtpClient-BeginDereferenceLink-FluentFTP-FtpListItem,System-Int32,System-AsyncCallback,System-Object-'></a>
 ### BeginDereferenceLink(item,recMax,callback,state)
 
-Begins an asynchronous operation to dereference a [FtpListItem](#T-FluentFTP-FtpListItem 'FluentFTP.FtpListItem') object
+Begins an asynchronous operation to dereference a [FtpListItem](https://github.com/robinrodricks/FluentFTP/wiki/Class-FtpListItem) object
 
 ##### Returns
 
@@ -13,10 +13,10 @@ IAsyncResult
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| item | [FluentFTP.FtpListItem](#T-FluentFTP-FtpListItem 'FluentFTP.FtpListItem') | The item to dereference |
-| recMax | [System.Int32](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Int32 'System.Int32') | Maximum recursive calls |
-| callback | [System.AsyncCallback](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.AsyncCallback 'System.AsyncCallback') | AsyncCallback |
-| state | [System.Object](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Object 'System.Object') | State Object |
+| item | [FluentFTP.FtpListItem](https://github.com/robinrodricks/FluentFTP/wiki/Class-FtpListItem) | The item to dereference |
+| recMax | [Int32](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Int32 'System.Int32') | Maximum recursive calls |
+| callback | [AsyncCallback](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.AsyncCallback 'System.AsyncCallback') | AsyncCallback |
+| state | [Object](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Object 'System.Object') | State Object |
 
 
 
@@ -24,7 +24,7 @@ IAsyncResult
 <a name='M-FluentFTP-FtpClient-BeginDereferenceLink-FluentFTP-FtpListItem,System-AsyncCallback,System-Object-'></a>
 ### BeginDereferenceLink(item,callback,state)
 
-Begins an asynchronous operation to dereference a [FtpListItem](#T-FluentFTP-FtpListItem 'FluentFTP.FtpListItem') object. See the
+Begins an asynchronous operation to dereference a [FtpListItem](https://github.com/robinrodricks/FluentFTP/wiki/Class-FtpListItem) object. See the
 [MaximumDereferenceCount](#P-FluentFTP-FtpClient-MaximumDereferenceCount 'FluentFTP.FtpClient.MaximumDereferenceCount') property for controlling
 how deep this method will recurse before giving up.
 
@@ -36,9 +36,9 @@ IAsyncResult
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| item | [FluentFTP.FtpListItem](#T-FluentFTP-FtpListItem 'FluentFTP.FtpListItem') | The item to dereference |
-| callback | [System.AsyncCallback](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.AsyncCallback 'System.AsyncCallback') | AsyncCallback |
-| state | [System.Object](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Object 'System.Object') | State Object |
+| item | [FluentFTP.FtpListItem](https://github.com/robinrodricks/FluentFTP/wiki/Class-FtpListItem) | The item to dereference |
+| callback | [AsyncCallback](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.AsyncCallback 'System.AsyncCallback') | AsyncCallback |
+| state | [Object](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Object 'System.Object') | State Object |
 
 
 
@@ -51,13 +51,13 @@ Ends a call to [](#o-BeginDereferenceLink 'BeginDereferenceLink')
 
 ##### Returns
 
-A [FtpListItem](#T-FluentFTP-FtpListItem 'FluentFTP.FtpListItem'), or null if the link can't be dereferenced
+A [FtpListItem](https://github.com/robinrodricks/FluentFTP/wiki/Class-FtpListItem), or null if the link can't be dereferenced
 
 ##### Parameters
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| ar | [System.IAsyncResult](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.IAsyncResult 'System.IAsyncResult') | IAsyncResult |
+| ar | [IAsyncResult](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.IAsyncResult 'System.IAsyncResult') | IAsyncResult |
 
 
 
@@ -78,7 +78,7 @@ FtpListItem, null if the link can't be dereferenced
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| item | [FluentFTP.FtpListItem](#T-FluentFTP-FtpListItem 'FluentFTP.FtpListItem') | The symbolic link |
+| item | [FluentFTP.FtpListItem](https://github.com/robinrodricks/FluentFTP/wiki/Class-FtpListItem) | The symbolic link |
 
 
 
@@ -96,8 +96,8 @@ FtpListItem, null if the link can't be dereferenced
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| item | [FluentFTP.FtpListItem](#T-FluentFTP-FtpListItem 'FluentFTP.FtpListItem') | The symbolic link |
-| recMax | [System.Int32](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Int32 'System.Int32') | The maximum depth of recursion that can be performed before giving up. |
+| item | [FluentFTP.FtpListItem](https://github.com/robinrodricks/FluentFTP/wiki/Class-FtpListItem) | The symbolic link |
+| recMax | [Int32](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Int32 'System.Int32') | The maximum depth of recursion that can be performed before giving up. |
 
 
 
@@ -115,9 +115,9 @@ FtpListItem, null if the link can't be dereferenced
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| item | [FluentFTP.FtpListItem](#T-FluentFTP-FtpListItem 'FluentFTP.FtpListItem') | The item to dereference |
-| recMax | [System.Int32](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Int32 'System.Int32') | Maximum recursive calls |
-| count | [System.Int32@](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Int32@ 'System.Int32@') | Counter |
+| item | [FluentFTP.FtpListItem](https://github.com/robinrodricks/FluentFTP/wiki/Class-FtpListItem) | The item to dereference |
+| recMax | [Int32](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Int32 'System.Int32') | Maximum recursive calls |
+| count | [Int32@](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Int32@ 'System.Int32@') | Counter |
 
 
 
@@ -135,10 +135,10 @@ FtpListItem, null if the link can't be dereferenced
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| item | [FluentFTP.FtpListItem](#T-FluentFTP-FtpListItem 'FluentFTP.FtpListItem') | The item to dereference |
-| recMax | [System.Int32](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Int32 'System.Int32') | Maximum recursive calls |
+| item | [FluentFTP.FtpListItem](https://github.com/robinrodricks/FluentFTP/wiki/Class-FtpListItem) | The item to dereference |
+| recMax | [Int32](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Int32 'System.Int32') | Maximum recursive calls |
 | count | [FluentFTP.IntRef](#T-FluentFTP-IntRef 'FluentFTP.IntRef') | Counter |
-| token | [System.Threading.CancellationToken](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Threading.CancellationToken 'System.Threading.CancellationToken') | Cancellation Token |
+| token | [CancellationToken](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:CancellationToken 'CancellationToken') | Cancellation Token |
 
 
 
@@ -146,7 +146,7 @@ FtpListItem, null if the link can't be dereferenced
 <a name='M-FluentFTP-FtpClient-DereferenceLinkAsync-FluentFTP-FtpListItem,System-Int32,System-Threading-CancellationToken-'></a>
 ### DereferenceLinkAsync(item,recMax,token)
 
-Dereference a [FtpListItem](#T-FluentFTP-FtpListItem 'FluentFTP.FtpListItem') object asynchronously
+Dereference a [FtpListItem](https://github.com/robinrodricks/FluentFTP/wiki/Class-FtpListItem) object asynchronously
 
 ##### Returns
 
@@ -156,9 +156,9 @@ FtpListItem, null if the link can't be dereferenced
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| item | [FluentFTP.FtpListItem](#T-FluentFTP-FtpListItem 'FluentFTP.FtpListItem') | The item to dereference |
-| recMax | [System.Int32](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Int32 'System.Int32') | Maximum recursive calls |
-| token | [System.Threading.CancellationToken](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Threading.CancellationToken 'System.Threading.CancellationToken') | Cancellation Token |
+| item | [FluentFTP.FtpListItem](https://github.com/robinrodricks/FluentFTP/wiki/Class-FtpListItem) | The item to dereference |
+| recMax | [Int32](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Int32 'System.Int32') | Maximum recursive calls |
+| token | [CancellationToken](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:CancellationToken 'CancellationToken') | Cancellation Token |
 
 
 
@@ -166,7 +166,7 @@ FtpListItem, null if the link can't be dereferenced
 <a name='M-FluentFTP-FtpClient-DereferenceLinkAsync-FluentFTP-FtpListItem,System-Threading-CancellationToken-'></a>
 ### DereferenceLinkAsync(item,token)
 
-Dereference a [FtpListItem](#T-FluentFTP-FtpListItem 'FluentFTP.FtpListItem') object asynchronously
+Dereference a [FtpListItem](https://github.com/robinrodricks/FluentFTP/wiki/Class-FtpListItem) object asynchronously
 
 ##### Returns
 
@@ -176,5 +176,5 @@ FtpListItem, null if the link can't be dereferenced
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| item | [FluentFTP.FtpListItem](#T-FluentFTP-FtpListItem 'FluentFTP.FtpListItem') | The item to dereference |
-| token | [System.Threading.CancellationToken](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Threading.CancellationToken 'System.Threading.CancellationToken') | Cancellation Token |
+| item | [FluentFTP.FtpListItem](https://github.com/robinrodricks/FluentFTP/wiki/Class-FtpListItem) | The item to dereference |
+| token | [CancellationToken](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:CancellationToken 'CancellationToken') | Cancellation Token |

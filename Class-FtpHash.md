@@ -1,4 +1,4 @@
-## FtpHash
+﻿## FtpHash
 
 Represents a computed hash of an object on the FTP server. See the [link](http://tools.ietf.org/html/draft-bryan-ftpext-hash-02) for more information.
 
@@ -36,13 +36,13 @@ True if the computed hash matches what's stored in this object.
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| file | [System.String](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.String 'System.String') | The file to compute the hash for |
+| file | [String](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.String 'System.String') | The file to compute the hash for |
 
 ##### Exceptions
 
 | Name | Description |
 | ---- | ----------- |
-| [System.NotImplementedException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.NotImplementedException 'System.NotImplementedException') | Thrown if called on a CRC Hash |
+| [NotImplementedException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.NotImplementedException 'System.NotImplementedException') | Thrown if called on a CRC Hash |
 
 <a name='M-FluentFTP-FtpHash-Verify-System-IO-Stream-'></a>
 ### Verify(istream)
@@ -62,10 +62,10 @@ True if the computed hash matches what's stored in this object.
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| istream | [System.IO.Stream](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.IO.Stream 'System.IO.Stream') | The stream to compute the hash for |
+| istream | [IO.Stream](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.IO.Stream 'System.IO.Stream') | The stream to compute the hash for |
 
 ##### Exceptions
 
 | Name | Description |
 | ---- | ----------- |
-| [System.NotImplementedException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.NotImplementedException 'System.NotImplementedException') | Thrown if called on a CRC Hash |
+| [NotImplementedException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.NotImplementedException 'System.NotImplementedException') | Thrown if called on a CRC Hash |

@@ -1,4 +1,4 @@
-## FtpSocketStream
+﻿## FtpSocketStream
 
 Stream class used for talking. Used by FtpClient, extended by FtpDataStream
 
@@ -121,7 +121,7 @@ not be accepted.
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| targethost | [System.String](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.String 'System.String') | The host to authenticate the certificate against |
+| targethost | [String](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.String 'System.String') | The host to authenticate the certificate against |
 
 <a name='M-FluentFTP-FtpSocketStream-ActivateEncryption-System-String,System-Security-Cryptography-X509Certificates-X509CertificateCollection-'></a>
 ### ActivateEncryption(targethost,clientCerts)
@@ -134,8 +134,8 @@ not be accepted.
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| targethost | [System.String](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.String 'System.String') | The host to authenticate the certificate against |
-| clientCerts | [System.Security.Cryptography.X509Certificates.X509CertificateCollection](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Security.Cryptography.X509Certificates.X509CertificateCollection 'System.Security.Cryptography.X509Certificates.X509CertificateCollection') | A collection of client certificates to use when authenticating the SSL stream |
+| targethost | [String](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.String 'System.String') | The host to authenticate the certificate against |
+| clientCerts | [Security.Cryptography.X509Certificates.X509CertificateCollection](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Security.Cryptography.X509Certificates.X509CertificateCollection 'System.Security.Cryptography.X509Certificates.X509CertificateCollection') | A collection of client certificates to use when authenticating the SSL stream |
 
 <a name='M-FluentFTP-FtpSocketStream-ActivateEncryption-System-String,System-Security-Cryptography-X509Certificates-X509CertificateCollection,System-Security-Authentication-SslProtocols-'></a>
 ### ActivateEncryption(targethost,clientCerts,sslProtocols)

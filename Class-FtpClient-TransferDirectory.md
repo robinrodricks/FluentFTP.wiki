@@ -1,4 +1,4 @@
-## FtpClient.TransferDirectory()
+﻿## FtpClient.TransferDirectory()
 
 <a name='M-FluentFTP-FtpClient-TransferDirectory'></a>
 ### TransferDirectory(sourceFolder,remoteClient,remoteFolder,mode,existsMode,verifyOptions,rules,progress)
@@ -22,7 +22,7 @@ Returns a blank list if nothing was transfered. Never returns null.
 | Name | Type | Description |
 | ---- | ---- | ----------- |
 | sourceFolder | [String](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.String 'System.String') | The full or relative path to the folder on the source FTP Server. If it does not exist, an empty result list is returned. |
-| remoteClient | [FluentFTP.FtpClient](#T-FluentFTP-FtpClient 'FluentFTP.FtpClient') | Valid FTP connection to the destination FTP Server |
+| remoteClient | [FluentFTP.FtpClient](https://github.com/robinrodricks/FluentFTP/wiki/Class-FtpClient) | Valid FTP connection to the destination FTP Server |
 | remoteFolder | [String](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.String 'System.String') | The full or relative path to destination folder on the remote FTP Server |
 | mode | [FluentFTP.FtpFolderSyncMode](#T-FluentFTP-FtpFolderSyncMode 'FluentFTP.FtpFolderSyncMode') | Only Update mode is currently implemented |
 | existsMode | [FluentFTP.FtpRemoteExists](#T-FluentFTP-FtpRemoteExists 'FluentFTP.FtpRemoteExists') | If the file exists on disk, should we skip it, resume the download or restart the download? |
@@ -63,7 +63,7 @@ Returns a blank list if nothing was transfered. Never returns null.
 | Name | Type | Description |
 | ---- | ---- | ----------- |
 | sourceFolder | [String](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.String 'System.String') | The full or relative path to the folder on the source FTP Server. If it does not exist, an empty result list is returned. |
-| remoteClient | [FluentFTP.FtpClient](#T-FluentFTP-FtpClient 'FluentFTP.FtpClient') | Valid FTP connection to the destination FTP Server |
+| remoteClient | [FluentFTP.FtpClient](https://github.com/robinrodricks/FluentFTP/wiki/Class-FtpClient) | Valid FTP connection to the destination FTP Server |
 | remoteFolder | [String](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.String 'System.String') | The full or relative path to destination folder on the remote FTP Server |
 | mode | [FluentFTP.FtpFolderSyncMode](#T-FluentFTP-FtpFolderSyncMode 'FluentFTP.FtpFolderSyncMode') | Only Update mode is currently implemented |
 | existsMode | [FluentFTP.FtpRemoteExists](#T-FluentFTP-FtpRemoteExists 'FluentFTP.FtpRemoteExists') | If the file exists on disk, should we skip it, resume the download or restart the download? |

@@ -1,4 +1,4 @@
-## FtpClient.WorkingDirectory
+﻿## FtpClient.WorkingDirectory
 
 <a name='M-FluentFTP-FtpClient-BeginGetWorkingDirectory-System-AsyncCallback,System-Object-'></a>
 ### BeginGetWorkingDirectory(callback,state)
@@ -13,8 +13,8 @@ IAsyncResult
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| callback | [System.AsyncCallback](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.AsyncCallback 'System.AsyncCallback') | Async callback |
-| state | [System.Object](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Object 'System.Object') | State object |
+| callback | [AsyncCallback](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.AsyncCallback 'System.AsyncCallback') | Async callback |
+| state | [Object](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Object 'System.Object') | State object |
 
 
 
@@ -34,7 +34,7 @@ The current working directory
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| ar | [System.IAsyncResult](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.IAsyncResult 'System.IAsyncResult') | IAsyncResult returned from [BeginGetWorkingDirectory](#M-FluentFTP-FtpClient-BeginGetWorkingDirectory-System-AsyncCallback,System-Object- 'FluentFTP.FtpClient.BeginGetWorkingDirectory(System.AsyncCallback,System.Object)') |
+| ar | [IAsyncResult](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.IAsyncResult 'System.IAsyncResult') | IAsyncResult returned from [BeginGetWorkingDirectory](#M-FluentFTP-FtpClient-BeginGetWorkingDirectory-System-AsyncCallback,System-Object- 'FluentFTP.FtpClient.BeginGetWorkingDirectory(System.AsyncCallback,System.Object)') |
 
 
 
@@ -52,9 +52,9 @@ IAsyncResult
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| path | [System.String](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.String 'System.String') | The directory to change to |
-| callback | [System.AsyncCallback](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.AsyncCallback 'System.AsyncCallback') | Async Callback |
-| state | [System.Object](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Object 'System.Object') | State object |
+| path | [String](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.String 'System.String') | The directory to change to |
+| callback | [AsyncCallback](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.AsyncCallback 'System.AsyncCallback') | Async Callback |
+| state | [Object](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Object 'System.Object') | State object |
 
 
 
@@ -70,7 +70,7 @@ Ends a call to [BeginSetWorkingDirectory](#M-FluentFTP-FtpClient-BeginSetWorking
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| ar | [System.IAsyncResult](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.IAsyncResult 'System.IAsyncResult') | IAsyncResult returned from [BeginSetWorkingDirectory](#M-FluentFTP-FtpClient-BeginSetWorkingDirectory-System-String,System-AsyncCallback,System-Object- 'FluentFTP.FtpClient.BeginSetWorkingDirectory(System.String,System.AsyncCallback,System.Object)') |
+| ar | [IAsyncResult](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.IAsyncResult 'System.IAsyncResult') | IAsyncResult returned from [BeginSetWorkingDirectory](#M-FluentFTP-FtpClient-BeginSetWorkingDirectory-System-String,System-AsyncCallback,System-Object- 'FluentFTP.FtpClient.BeginSetWorkingDirectory(System.String,System.AsyncCallback,System.Object)') |
 
 
 
@@ -111,7 +111,7 @@ Sets the work directory on the server
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| path | [System.String](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.String 'System.String') | The path of the directory to change to |
+| path | [String](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.String 'System.String') | The path of the directory to change to |
 
 
 
@@ -125,7 +125,7 @@ Sets the working directory on the server asynchronously
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| path | [System.String](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.String 'System.String') | The directory to change to |
-| token | [System.Threading.CancellationToken](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Threading.CancellationToken 'System.Threading.CancellationToken') | Cancellation Token |
+| path | [String](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.String 'System.String') | The directory to change to |
+| token | [CancellationToken](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:CancellationToken 'CancellationToken') | Cancellation Token |
 
 

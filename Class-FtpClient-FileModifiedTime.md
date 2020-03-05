@@ -1,4 +1,4 @@
-## FtpClient.FileModifiedTime
+﻿## FtpClient.FileModifiedTime
 
 <a name='M-FluentFTP-FtpClient-BeginGetModifiedTime-System-String,FluentFTP-FtpDate,System-AsyncCallback,System-Object-'></a>
 ### BeginGetModifiedTime(path,type,callback,state)
@@ -13,10 +13,10 @@ IAsyncResult
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| path | [System.String](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.String 'System.String') | The full path to the file |
+| path | [String](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.String 'System.String') | The full path to the file |
 | type | [FluentFTP.FtpDate](#T-FluentFTP-FtpDate 'FluentFTP.FtpDate') | Return the date in local timezone or UTC?  Use FtpDate.Original to disable timezone conversion. |
-| callback | [System.AsyncCallback](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.AsyncCallback 'System.AsyncCallback') | Async callback |
-| state | [System.Object](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Object 'System.Object') | State object |
+| callback | [AsyncCallback](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.AsyncCallback 'System.AsyncCallback') | Async callback |
+| state | [Object](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Object 'System.Object') | State object |
 
 
 
@@ -34,7 +34,7 @@ The modified time, or [MinValue](http://msdn.microsoft.com/query/dev14.query?app
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| ar | [System.IAsyncResult](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.IAsyncResult 'System.IAsyncResult') | IAsyncResult returned from [BeginGetModifiedTime](#M-FluentFTP-FtpClient-BeginGetModifiedTime-System-String,FluentFTP-FtpDate,System-AsyncCallback,System-Object- 'FluentFTP.FtpClient.BeginGetModifiedTime(System.String,FluentFTP.FtpDate,System.AsyncCallback,System.Object)') |
+| ar | [IAsyncResult](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.IAsyncResult 'System.IAsyncResult') | IAsyncResult returned from [BeginGetModifiedTime](#M-FluentFTP-FtpClient-BeginGetModifiedTime-System-String,FluentFTP-FtpDate,System-AsyncCallback,System-Object- 'FluentFTP.FtpClient.BeginGetModifiedTime(System.String,FluentFTP.FtpDate,System.AsyncCallback,System.Object)') |
 
 
 
@@ -52,11 +52,11 @@ IAsyncResult
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| path | [System.String](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.String 'System.String') | The full path to the file |
-| date | [System.DateTime](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.DateTime 'System.DateTime') | The new modified date/time value |
+| path | [String](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.String 'System.String') | The full path to the file |
+| date | [DateTime](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.DateTime 'System.DateTime') | The new modified date/time value |
 | type | [FluentFTP.FtpDate](#T-FluentFTP-FtpDate 'FluentFTP.FtpDate') | Is the date provided in local timezone or UTC? Use FtpDate.Original to disable timezone conversion. |
-| callback | [System.AsyncCallback](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.AsyncCallback 'System.AsyncCallback') | Async callback |
-| state | [System.Object](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Object 'System.Object') | State object |
+| callback | [AsyncCallback](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.AsyncCallback 'System.AsyncCallback') | Async callback |
+| state | [Object](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Object 'System.Object') | State object |
 
 
 
@@ -74,7 +74,7 @@ The modified time, or [MinValue](http://msdn.microsoft.com/query/dev14.query?app
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| ar | [System.IAsyncResult](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.IAsyncResult 'System.IAsyncResult') | IAsyncResult returned from [BeginSetModifiedTime](#M-FluentFTP-FtpClient-BeginSetModifiedTime-System-String,System-DateTime,FluentFTP-FtpDate,System-AsyncCallback,System-Object- 'FluentFTP.FtpClient.BeginSetModifiedTime(System.String,System.DateTime,FluentFTP.FtpDate,System.AsyncCallback,System.Object)') |
+| ar | [IAsyncResult](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.IAsyncResult 'System.IAsyncResult') | IAsyncResult returned from [BeginSetModifiedTime](#M-FluentFTP-FtpClient-BeginSetModifiedTime-System-String,System-DateTime,FluentFTP-FtpDate,System-AsyncCallback,System-Object- 'FluentFTP.FtpClient.BeginSetModifiedTime(System.String,System.DateTime,FluentFTP.FtpDate,System.AsyncCallback,System.Object)') |
 
 
 
@@ -94,7 +94,7 @@ The modified time, or [MinValue](http://msdn.microsoft.com/query/dev14.query?app
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| path | [System.String](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.String 'System.String') | The full path to the file |
+| path | [String](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.String 'System.String') | The full path to the file |
 | type | [FluentFTP.FtpDate](#T-FluentFTP-FtpDate 'FluentFTP.FtpDate') | Return the date in local timezone or UTC?  Use FtpDate.Original to disable timezone conversion. |
 
 
@@ -113,9 +113,9 @@ The modified time, or [MinValue](http://msdn.microsoft.com/query/dev14.query?app
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| path | [System.String](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.String 'System.String') | The full path to the file |
+| path | [String](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.String 'System.String') | The full path to the file |
 | type | [FluentFTP.FtpDate](#T-FluentFTP-FtpDate 'FluentFTP.FtpDate') | Return the date in local timezone or UTC?  Use FtpDate.Original to disable timezone conversion. |
-| token | [System.Threading.CancellationToken](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Threading.CancellationToken 'System.Threading.CancellationToken') | Cancellation Token |
+| token | [CancellationToken](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:CancellationToken 'CancellationToken') | Cancellation Token |
 
 
 
@@ -130,8 +130,8 @@ Changes the modified time of a remote file
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| path | [System.String](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.String 'System.String') | The full path to the file |
-| date | [System.DateTime](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.DateTime 'System.DateTime') | The new modified date/time value |
+| path | [String](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.String 'System.String') | The full path to the file |
+| date | [DateTime](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.DateTime 'System.DateTime') | The new modified date/time value |
 | type | [FluentFTP.FtpDate](#T-FluentFTP-FtpDate 'FluentFTP.FtpDate') | Is the date provided in local timezone or UTC? Use FtpDate.Original to disable timezone conversion. |
 
 
@@ -146,8 +146,8 @@ Gets the modified time of a remote file asynchronously
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| path | [System.String](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.String 'System.String') | The full path to the file |
-| date | [System.DateTime](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.DateTime 'System.DateTime') | The new modified date/time value |
+| path | [String](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.String 'System.String') | The full path to the file |
+| date | [DateTime](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.DateTime 'System.DateTime') | The new modified date/time value |
 | type | [FluentFTP.FtpDate](#T-FluentFTP-FtpDate 'FluentFTP.FtpDate') | Is the date provided in local timezone or UTC? Use FtpDate.Original to disable timezone conversion. |
-| token | [System.Threading.CancellationToken](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Threading.CancellationToken 'System.Threading.CancellationToken') | Cancellation Token |
+| token | [CancellationToken](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:CancellationToken 'CancellationToken') | Cancellation Token |
 

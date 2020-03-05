@@ -1,4 +1,4 @@
-## FtpHashAlgorithms
+﻿## FtpHashAlgorithms
 
 Helper class to convert FtpHashAlgorithm
 
@@ -15,7 +15,7 @@ The FtpHashAlgorithm
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| ftpHashAlgorithm | [System.String](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.String 'System.String') | Name of the hash algorithm |
+| ftpHashAlgorithm | [String](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.String 'System.String') | Name of the hash algorithm |
 
 <a name='M-FluentFTP-Helpers-FtpHashAlgorithms-ToString-FluentFTP-FtpHashAlgorithm-'></a>
 ### ToString(ftpHashAlgorithm)

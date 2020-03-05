@@ -1,4 +1,4 @@
-## FtpClient.Authenticate()
+﻿## FtpClient.Authenticate()
 
 <a name='M-FluentFTP-FtpClient-Authenticate'></a>
 ### Authenticate()
@@ -18,7 +18,7 @@ a FTP proxy.
 
 | Name | Description |
 | ---- | ----------- |
-| [FluentFTP.FtpAuthenticationException](#T-FluentFTP-FtpAuthenticationException 'FluentFTP.FtpAuthenticationException') | On authentication failures |
+| [FluentFTP.FtpAuthenticationException](https://github.com/robinrodricks/FluentFTP/wiki/Class-FtpAuthenticationException) | On authentication failures |
 
 ##### Remarks
 
@@ -42,7 +42,7 @@ a FTP proxy.
 
 | Name | Description |
 | ---- | ----------- |
-| [FluentFTP.FtpAuthenticationException](#T-FluentFTP-FtpAuthenticationException 'FluentFTP.FtpAuthenticationException') | On authentication failures |
+| [FluentFTP.FtpAuthenticationException](https://github.com/robinrodricks/FluentFTP/wiki/Class-FtpAuthenticationException) | On authentication failures |
 
 ##### Remarks
 

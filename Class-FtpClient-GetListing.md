@@ -1,10 +1,10 @@
-## FtpClient.GetListing()
+﻿## FtpClient.GetListing()
 
 <a name='M-FluentFTP-FtpClient-BeginGetListing-System-AsyncCallback,System-Object-'></a>
 ### BeginGetListing(callback,state)
 
 Begins an asynchronous operation to get a file listing from the server. 
-Each [FtpListItem](#T-FluentFTP-FtpListItem 'FluentFTP.FtpListItem') object returned contains information about the file that was able to be retrieved.
+Each [FtpListItem](https://github.com/robinrodricks/FluentFTP/wiki/Class-FtpListItem) object returned contains information about the file that was able to be retrieved.
 
 ##### Returns
 
@@ -14,8 +14,8 @@ IAsyncResult
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| callback | [System.AsyncCallback](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.AsyncCallback 'System.AsyncCallback') | AsyncCallback method |
-| state | [System.Object](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Object 'System.Object') | State object |
+| callback | [AsyncCallback](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.AsyncCallback 'System.AsyncCallback') | AsyncCallback method |
+| state | [Object](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Object 'System.Object') | State object |
 
 ##### Remarks
 
@@ -32,7 +32,7 @@ be retrieved.
 ### BeginGetListing(path,callback,state)
 
 Begins an asynchronous operation to get a file listing from the server. 
-Each [FtpListItem](#T-FluentFTP-FtpListItem 'FluentFTP.FtpListItem') object returned contains information about the file that was able to be retrieved.
+Each [FtpListItem](https://github.com/robinrodricks/FluentFTP/wiki/Class-FtpListItem) object returned contains information about the file that was able to be retrieved.
 
 ##### Returns
 
@@ -42,9 +42,9 @@ IAsyncResult
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| path | [System.String](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.String 'System.String') | The path to list |
-| callback | [System.AsyncCallback](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.AsyncCallback 'System.AsyncCallback') | AsyncCallback method |
-| state | [System.Object](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Object 'System.Object') | State object |
+| path | [String](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.String 'System.String') | The path to list |
+| callback | [AsyncCallback](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.AsyncCallback 'System.AsyncCallback') | AsyncCallback method |
+| state | [Object](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Object 'System.Object') | State object |
 
 ##### Remarks
 
@@ -70,10 +70,10 @@ IAsyncResult
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| path | [System.String](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.String 'System.String') | The path to list |
+| path | [String](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.String 'System.String') | The path to list |
 | options | [FluentFTP.FtpListOption](https://github.com/robinrodricks/FluentFTP/wiki/Enum-FtpListOption) | Options that dictate how the list operation is performed |
-| callback | [System.AsyncCallback](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.AsyncCallback 'System.AsyncCallback') | AsyncCallback method |
-| state | [System.Object](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Object 'System.Object') | State object |
+| callback | [AsyncCallback](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.AsyncCallback 'System.AsyncCallback') | AsyncCallback method |
+| state | [Object](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Object 'System.Object') | State object |
 
 
 
@@ -91,7 +91,7 @@ An array of items retrieved in the listing
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| ar | [System.IAsyncResult](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.IAsyncResult 'System.IAsyncResult') | IAsyncResult return from [](#o-BeginGetListing 'BeginGetListing') |
+| ar | [IAsyncResult](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.IAsyncResult 'System.IAsyncResult') | IAsyncResult return from [](#o-BeginGetListing 'BeginGetListing') |
 
 
 
@@ -103,7 +103,7 @@ An array of items retrieved in the listing
 <a name='M-FluentFTP-FtpClient-GetListing'></a>
 ### GetListing()
 
-Gets a file listing from the server from the current working directory. Each [FtpListItem](#T-FluentFTP-FtpListItem 'FluentFTP.FtpListItem') object returned
+Gets a file listing from the server from the current working directory. Each [FtpListItem](https://github.com/robinrodricks/FluentFTP/wiki/Class-FtpListItem) object returned
 contains information about the file that was able to be retrieved.
 
 ##### Returns
@@ -122,7 +122,7 @@ be retrieved.
 <a name='M-FluentFTP-FtpClient-GetListing-System-String-'></a>
 ### GetListing(path)
 
-Gets a file listing from the server. Each [FtpListItem](#T-FluentFTP-FtpListItem 'FluentFTP.FtpListItem') object returned
+Gets a file listing from the server. Each [FtpListItem](https://github.com/robinrodricks/FluentFTP/wiki/Class-FtpListItem) object returned
 contains information about the file that was able to be retrieved.
 
 ##### Returns
@@ -133,7 +133,7 @@ An array of FtpListItem objects
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| path | [System.String](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.String 'System.String') | The path of the directory to list |
+| path | [String](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.String 'System.String') | The path of the directory to list |
 
 ##### Remarks
 
@@ -147,7 +147,7 @@ be retrieved.
 <a name='M-FluentFTP-FtpClient-GetListing-System-String,FluentFTP-FtpListOption-'></a>
 ### GetListing(path,options)
 
-Gets a file listing from the server. Each [FtpListItem](#T-FluentFTP-FtpListItem 'FluentFTP.FtpListItem') object returned
+Gets a file listing from the server. Each [FtpListItem](https://github.com/robinrodricks/FluentFTP/wiki/Class-FtpListItem) object returned
 contains information about the file that was able to be retrieved.
 
 ##### Returns
@@ -158,7 +158,7 @@ An array of FtpListItem objects
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| path | [System.String](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.String 'System.String') | The path of the directory to list |
+| path | [String](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.String 'System.String') | The path of the directory to list |
 | options | [FluentFTP.FtpListOption](https://github.com/robinrodricks/FluentFTP/wiki/Enum-FtpListOption) | Options that dictate how a list is performed and what information is gathered. |
 
 ##### Remarks
@@ -173,7 +173,7 @@ be retrieved.
 <a name='M-FluentFTP-FtpClient-GetListingAsync-System-String,FluentFTP-FtpListOption,System-Threading-CancellationToken-'></a>
 ### GetListingAsync(path,options,token)
 
-Gets a file listing from the server asynchronously. Each [FtpListItem](#T-FluentFTP-FtpListItem 'FluentFTP.FtpListItem') object returned
+Gets a file listing from the server asynchronously. Each [FtpListItem](https://github.com/robinrodricks/FluentFTP/wiki/Class-FtpListItem) object returned
 contains information about the file that was able to be retrieved.
 
 ##### Returns
@@ -184,9 +184,9 @@ An array of items retrieved in the listing
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| path | [System.String](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.String 'System.String') | The path to list |
+| path | [String](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.String 'System.String') | The path to list |
 | options | [FluentFTP.FtpListOption](https://github.com/robinrodricks/FluentFTP/wiki/Enum-FtpListOption) | Options that dictate how the list operation is performed |
-| token | [System.Threading.CancellationToken](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Threading.CancellationToken 'System.Threading.CancellationToken') | Cancellation Token |
+| token | [CancellationToken](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:CancellationToken 'CancellationToken') | Cancellation Token |
 
 ##### Remarks
 
@@ -200,7 +200,7 @@ be retrieved.
 <a name='M-FluentFTP-FtpClient-GetListingAsync-System-String,System-Threading-CancellationToken-'></a>
 ### GetListingAsync(path,token)
 
-Gets a file listing from the server asynchronously. Each [FtpListItem](#T-FluentFTP-FtpListItem 'FluentFTP.FtpListItem') object returned
+Gets a file listing from the server asynchronously. Each [FtpListItem](https://github.com/robinrodricks/FluentFTP/wiki/Class-FtpListItem) object returned
 contains information about the file that was able to be retrieved.
 
 ##### Returns
@@ -211,8 +211,8 @@ An array of items retrieved in the listing
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| path | [System.String](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.String 'System.String') | The path to list |
-| token | [System.Threading.CancellationToken](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Threading.CancellationToken 'System.Threading.CancellationToken') | Cancellation Token |
+| path | [String](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.String 'System.String') | The path to list |
+| token | [CancellationToken](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:CancellationToken 'CancellationToken') | Cancellation Token |
 
 ##### Remarks
 
@@ -226,7 +226,7 @@ be retrieved.
 <a name='M-FluentFTP-FtpClient-GetListingAsync-System-Threading-CancellationToken-'></a>
 ### GetListingAsync()
 
-Gets a file listing from the server asynchronously. Each [FtpListItem](#T-FluentFTP-FtpListItem 'FluentFTP.FtpListItem') object returned
+Gets a file listing from the server asynchronously. Each [FtpListItem](https://github.com/robinrodricks/FluentFTP/wiki/Class-FtpListItem) object returned
 contains information about the file that was able to be retrieved.
 
 ##### Returns

@@ -1,4 +1,4 @@
-## FtpClient.HashAlgorithm
+﻿## FtpClient.HashAlgorithm
 
 <a name='M-FluentFTP-FtpClient-BeginGetHashAlgorithm-System-AsyncCallback,System-Object-'></a>
 ### BeginGetHashAlgorithm(callback,state)
@@ -13,8 +13,8 @@ IAsyncResult
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| callback | [System.AsyncCallback](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.AsyncCallback 'System.AsyncCallback') | Async callback |
-| state | [System.Object](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Object 'System.Object') | State object |
+| callback | [AsyncCallback](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.AsyncCallback 'System.AsyncCallback') | Async callback |
+| state | [Object](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Object 'System.Object') | State object |
 
 ##### Remarks
 
@@ -33,7 +33,7 @@ Ends an asynchronous call to [BeginSetHashAlgorithm](#M-FluentFTP-FtpClient-Begi
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| ar | [System.IAsyncResult](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.IAsyncResult 'System.IAsyncResult') | IAsyncResult returned from [BeginSetHashAlgorithm](#M-FluentFTP-FtpClient-BeginSetHashAlgorithm-FluentFTP-FtpHashAlgorithm,System-AsyncCallback,System-Object- 'FluentFTP.FtpClient.BeginSetHashAlgorithm(FluentFTP.FtpHashAlgorithm,System.AsyncCallback,System.Object)') |
+| ar | [IAsyncResult](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.IAsyncResult 'System.IAsyncResult') | IAsyncResult returned from [BeginSetHashAlgorithm](#M-FluentFTP-FtpClient-BeginSetHashAlgorithm-FluentFTP-FtpHashAlgorithm,System-AsyncCallback,System-Object- 'FluentFTP.FtpClient.BeginSetHashAlgorithm(FluentFTP.FtpHashAlgorithm,System.AsyncCallback,System.Object)') |
 
 
 
@@ -51,7 +51,7 @@ The [FtpHashAlgorithm](#T-FluentFTP-FtpHashAlgorithm 'FluentFTP.FtpHashAlgorithm
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| ar | [System.IAsyncResult](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.IAsyncResult 'System.IAsyncResult') | IAsyncResult returned from [BeginGetHashAlgorithm](#M-FluentFTP-FtpClient-BeginGetHashAlgorithm-System-AsyncCallback,System-Object- 'FluentFTP.FtpClient.BeginGetHashAlgorithm(System.AsyncCallback,System.Object)') |
+| ar | [IAsyncResult](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.IAsyncResult 'System.IAsyncResult') | IAsyncResult returned from [BeginGetHashAlgorithm](#M-FluentFTP-FtpClient-BeginGetHashAlgorithm-System-AsyncCallback,System-Object- 'FluentFTP.FtpClient.BeginGetHashAlgorithm(System.AsyncCallback,System.Object)') |
 
 
 
@@ -71,8 +71,8 @@ IAsyncResult
 | Name | Type | Description |
 | ---- | ---- | ----------- |
 | type | [FluentFTP.FtpHashAlgorithm](#T-FluentFTP-FtpHashAlgorithm 'FluentFTP.FtpHashAlgorithm') | Hash algorithm to use |
-| callback | [System.AsyncCallback](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.AsyncCallback 'System.AsyncCallback') | Async Callback |
-| state | [System.Object](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Object 'System.Object') | State object |
+| callback | [AsyncCallback](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.AsyncCallback 'System.AsyncCallback') | Async Callback |
+| state | [Object](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Object 'System.Object') | State object |
 
 ##### Remarks
 
@@ -138,7 +138,7 @@ Sets the hash algorithm on the server to use for the HASH command.
 
 | Name | Description |
 | ---- | ----------- |
-| [System.NotImplementedException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.NotImplementedException 'System.NotImplementedException') | Thrown if the selected algorithm is not available on the server |
+| [NotImplementedException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.NotImplementedException 'System.NotImplementedException') | Thrown if the selected algorithm is not available on the server |
 
 ##### Remarks
 
@@ -168,4 +168,4 @@ Sets the hash algorithm on the server to be used with the HASH command asynchron
 
 | Name | Description |
 | ---- | ----------- |
-| [System.NotImplementedException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.NotImplementedException 'System.NotImplementedException') | Thrown if the selected algorithm is not available on the server |
+| [NotImplementedException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.NotImplementedException 'System.NotImplementedException') | Thrown if the selected algorithm is not available on the server |

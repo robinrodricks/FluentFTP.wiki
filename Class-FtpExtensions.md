@@ -1,4 +1,4 @@
-## FtpExtensions
+﻿## FtpExtensions
 
 Extension methods related to FTP tasks
 
@@ -72,7 +72,7 @@ Checks if the given file exists in the given file listing.
 | Name | Type | Description |
 | ---- | ---- | ----------- |
 | fileList | [FluentFTP.FtpListItem[]](#T-FluentFTP-FtpListItem[] 'FluentFTP.FtpListItem[]') | The listing returned by GetListing |
-| path | [System.String](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.String 'System.String') | The full file path you want to check |
+| path | [String](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.String 'System.String') | The full file path you want to check |
 
 <a name='M-FluentFTP-FtpExtensions-FileExistsInNameListing-System-String[],System-String-'></a>
 ### FileExistsInNameListing(fileList,path)
@@ -84,8 +84,8 @@ Supports servers that return:  1) full paths,  2) only filenames,  3) full paths
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| fileList | [System.String[]](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.String[] 'System.String[]') | The listing returned by GetNameListing |
-| path | [System.String](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.String 'System.String') | The full file path you want to check |
+| fileList | [String[]](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.String[] 'System.String[]') | The listing returned by GetNameListing |
+| path | [String](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.String 'System.String') | The full file path you want to check |
 
 <a name='M-FluentFTP-FtpExtensions-FileSizeToString-System-Int32-'></a>
 ### FileSizeToString()
@@ -105,8 +105,8 @@ A [DateTime](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-U
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| date | [System.String](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.String 'System.String') | The date |
-| style | [System.Globalization.DateTimeStyles](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Globalization.DateTimeStyles 'System.Globalization.DateTimeStyles') | UTC/Local Time |
+| date | [String](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.String 'System.String') | The date |
+| style | [Globalization.DateTimeStyles](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Globalization.DateTimeStyles 'System.Globalization.DateTimeStyles') | UTC/Local Time |
 
 <a name='M-FluentFTP-FtpExtensions-GetFtpDirectoryName-System-String-'></a>
 ### GetFtpDirectoryName(path)
@@ -121,7 +121,7 @@ The parent directory path
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| path | [System.String](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.String 'System.String') | The path |
+| path | [String](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.String 'System.String') | The path |
 
 <a name='M-FluentFTP-FtpExtensions-GetFtpFileName-System-String-'></a>
 ### GetFtpFileName(path)
@@ -136,7 +136,7 @@ The file name
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| path | [System.String](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.String 'System.String') | The full path to the file |
+| path | [String](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.String 'System.String') | The full path to the file |
 
 <a name='M-FluentFTP-FtpExtensions-GetFtpPath-System-String-'></a>
 ### GetFtpPath(path)
@@ -151,7 +151,7 @@ A path formatted for FTP
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| path | [System.String](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.String 'System.String') | The file system path |
+| path | [String](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.String 'System.String') | The file system path |
 
 <a name='M-FluentFTP-FtpExtensions-GetFtpPath-System-String,System-String[]-'></a>
 ### GetFtpPath(path,segments)
@@ -166,8 +166,8 @@ A valid FTP path
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| path | [System.String](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.String 'System.String') | This string |
-| segments | [System.String[]](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.String[] 'System.String[]') | The path segments to append |
+| path | [String](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.String 'System.String') | This string |
+| segments | [String[]](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.String[] 'System.String[]') | The path segments to append |
 
 <a name='M-FluentFTP-FtpExtensions-HasPermission-FluentFTP-FtpPermission,FluentFTP-FtpPermission-'></a>
 ### HasPermission()
@@ -198,7 +198,7 @@ Checks if the given path is a root directory or working directory path
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| ftppath | [System.String](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.String 'System.String') |  |
+| ftppath | [String](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.String 'System.String') |  |
 
 <a name='M-FluentFTP-FtpExtensions-IsKnownError-System-String,System-String[]-'></a>
 ### IsKnownError()
@@ -259,4 +259,4 @@ Ensures that the URI points to a server, and not a directory or invalid path.
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| uri | [System.Uri](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Uri 'System.Uri') |  |
+| uri | [Uri](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Uri 'System.Uri') |  |

@@ -1,4 +1,4 @@
-## FtpClient.Connect()
+﻿## FtpClient.Connect()
 
 <a name='M-FluentFTP-FtpClient-BeginConnect-System-AsyncCallback,System-Object-'></a>
 ### BeginConnect(callback,state)
@@ -13,8 +13,8 @@ IAsyncResult
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| callback | [System.AsyncCallback](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.AsyncCallback 'System.AsyncCallback') | AsyncCallback method |
-| state | [System.Object](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Object 'System.Object') | State object |
+| callback | [AsyncCallback](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.AsyncCallback 'System.AsyncCallback') | AsyncCallback method |
+| state | [Object](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Object 'System.Object') | State object |
 
 
 
@@ -29,7 +29,7 @@ Ends an asynchronous connection attempt to the server from [BeginConnect](#M-Flu
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| ar | [System.IAsyncResult](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.IAsyncResult 'System.IAsyncResult') | [IAsyncResult](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.IAsyncResult 'System.IAsyncResult') returned from [BeginConnect](#M-FluentFTP-FtpClient-BeginConnect-System-AsyncCallback,System-Object- 'FluentFTP.FtpClient.BeginConnect(System.AsyncCallback,System.Object)') |
+| ar | [IAsyncResult](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.IAsyncResult 'System.IAsyncResult') | [IAsyncResult](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.IAsyncResult 'System.IAsyncResult') returned from [BeginConnect](#M-FluentFTP-FtpClient-BeginConnect-System-AsyncCallback,System-Object- 'FluentFTP.FtpClient.BeginConnect(System.AsyncCallback,System.Object)') |
 
 
 
@@ -45,7 +45,7 @@ Connect to the server
 
 | Name | Description |
 | ---- | ----------- |
-| [System.ObjectDisposedException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.ObjectDisposedException 'System.ObjectDisposedException') | Thrown if this object has been disposed. |
+| [ObjectDisposedException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.ObjectDisposedException 'System.ObjectDisposedException') | Thrown if this object has been disposed. |
 
 
 
@@ -59,7 +59,7 @@ Connect to the FTP server. Overwritten in proxy classes.
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| stream | [FluentFTP.FtpSocketStream](#T-FluentFTP-FtpSocketStream 'FluentFTP.FtpSocketStream') |  |
+| stream | [FluentFTP.FtpSocketStream](https://github.com/robinrodricks/FluentFTP/wiki/Class-FtpSocketStream) |  |
 
 
 
@@ -94,8 +94,8 @@ FtpClient object
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| uri | [System.Uri](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Uri 'System.Uri') | The URI to parse |
-| checkcertificate | [System.Boolean](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Boolean 'System.Boolean') | Indicates if a ssl certificate should be validated when using FTPS schemes |
+| uri | [Uri](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Uri 'System.Uri') | The URI to parse |
+| checkcertificate | [Boolean](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Boolean 'System.Boolean') | Indicates if a ssl certificate should be validated when using FTPS schemes |
 
 
 
@@ -114,7 +114,7 @@ FtpClient object
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| uri | [System.Uri](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Uri 'System.Uri') | The URI to parse |
+| uri | [Uri](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Uri 'System.Uri') | The URI to parse |
 
 
 
@@ -127,7 +127,7 @@ Connect to the server
 
 | Name | Description |
 | ---- | ----------- |
-| [System.ObjectDisposedException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.ObjectDisposedException 'System.ObjectDisposedException') | Thrown if this object has been disposed. |
+| [ObjectDisposedException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.ObjectDisposedException 'System.ObjectDisposedException') | Thrown if this object has been disposed. |
 
 
 
@@ -141,8 +141,8 @@ Connect to the FTP server. Overwritten in proxy classes.
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| stream | [FluentFTP.FtpSocketStream](#T-FluentFTP-FtpSocketStream 'FluentFTP.FtpSocketStream') |  |
-| token | [System.Threading.CancellationToken](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Threading.CancellationToken 'System.Threading.CancellationToken') |  |
+| stream | [FluentFTP.FtpSocketStream](https://github.com/robinrodricks/FluentFTP/wiki/Class-FtpSocketStream) |  |
+| token | [CancellationToken](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:CancellationToken 'CancellationToken') |  |
 
 
 

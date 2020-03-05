@@ -1,4 +1,4 @@
-## FtpClient.GetHash() and GetChecksum()
+﻿## FtpClient.GetHash() and GetChecksum()
 
 <a name='M-FluentFTP-FtpClient-BeginGetChecksum-System-String,System-AsyncCallback,System-Object-'></a>
 ### BeginGetChecksum(path,callback,state)
@@ -13,9 +13,9 @@ IAsyncResult
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| path | [System.String](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.String 'System.String') | Full or relative path to remote file |
-| callback | [System.AsyncCallback](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.AsyncCallback 'System.AsyncCallback') | AsyncCallback |
-| state | [System.Object](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Object 'System.Object') | State Object |
+| path | [String](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.String 'System.String') | Full or relative path to remote file |
+| callback | [AsyncCallback](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.AsyncCallback 'System.AsyncCallback') | AsyncCallback |
+| state | [Object](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Object 'System.Object') | State Object |
 
 ##### Remarks
 
@@ -38,15 +38,15 @@ Ends an asynchronous call to [BeginGetChecksum](#M-FluentFTP-FtpClient-BeginGetC
 
 ##### Returns
 
-[FtpHash](#T-FluentFTP-FtpHash 'FluentFTP.FtpHash') object containing the value and algorithm. Use the [IsValid](#P-FluentFTP-FtpHash-IsValid 'FluentFTP.FtpHash.IsValid') property to
-determine if this command was successful. [FtpCommandException](#T-FluentFTP-FtpCommandException 'FluentFTP.FtpCommandException')s can be thrown from
+[FtpHash](https://github.com/robinrodricks/FluentFTP/wiki/Class-FtpHash) object containing the value and algorithm. Use the [IsValid](#P-FluentFTP-FtpHash-IsValid 'FluentFTP.FtpHash.IsValid') property to
+determine if this command was successful. [FtpCommandException](https://github.com/robinrodricks/FluentFTP/wiki/Class-FtpCommandException)s can be thrown from
 the underlying calls.
 
 ##### Parameters
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| ar | [System.IAsyncResult](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.IAsyncResult 'System.IAsyncResult') | IAsyncResult returned from [BeginGetChecksum](#M-FluentFTP-FtpClient-BeginGetChecksum-System-String,System-AsyncCallback,System-Object- 'FluentFTP.FtpClient.BeginGetChecksum(System.String,System.AsyncCallback,System.Object)') |
+| ar | [IAsyncResult](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.IAsyncResult 'System.IAsyncResult') | IAsyncResult returned from [BeginGetChecksum](#M-FluentFTP-FtpClient-BeginGetChecksum-System-String,System-AsyncCallback,System-Object- 'FluentFTP.FtpClient.BeginGetChecksum(System.String,System.AsyncCallback,System.Object)') |
 
 
 
@@ -65,16 +65,16 @@ IAsyncResult
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| path | [System.String](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.String 'System.String') | The file you want the server to compute the hash for |
-| callback | [System.AsyncCallback](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.AsyncCallback 'System.AsyncCallback') | AsyncCallback |
-| state | [System.Object](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Object 'System.Object') | State object |
+| path | [String](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.String 'System.String') | The file you want the server to compute the hash for |
+| callback | [AsyncCallback](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.AsyncCallback 'System.AsyncCallback') | AsyncCallback |
+| state | [Object](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Object 'System.Object') | State object |
 
 ##### Remarks
 
 Supported algorithms, if any, are available in the [HashAlgorithms](#P-FluentFTP-FtpClient-HashAlgorithms 'FluentFTP.FtpClient.HashAlgorithms')
 property. You should confirm that it's not equal
 to [NONE](#F-FluentFTP-FtpHashAlgorithm-NONE 'FluentFTP.FtpHashAlgorithm.NONE') before calling this method
-otherwise the server trigger a [FtpCommandException](#T-FluentFTP-FtpCommandException 'FluentFTP.FtpCommandException')
+otherwise the server trigger a [FtpCommandException](https://github.com/robinrodricks/FluentFTP/wiki/Class-FtpCommandException)
 due to a lack of support for the HASH command. You can
 set the algorithm using the [SetHashAlgorithm](#M-FluentFTP-FtpClient-SetHashAlgorithm-FluentFTP-FtpHashAlgorithm- 'FluentFTP.FtpClient.SetHashAlgorithm(FluentFTP.FtpHashAlgorithm)') method and
 you can query the server for the current hash algorithm
@@ -95,7 +95,7 @@ Ends an asynchronous call to [BeginGetHash](#M-FluentFTP-FtpClient-BeginGetHash-
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| ar | [System.IAsyncResult](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.IAsyncResult 'System.IAsyncResult') | IAsyncResult returned from [BeginGetHash](#M-FluentFTP-FtpClient-BeginGetHash-System-String,System-AsyncCallback,System-Object- 'FluentFTP.FtpClient.BeginGetHash(System.String,System.AsyncCallback,System.Object)') |
+| ar | [IAsyncResult](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.IAsyncResult 'System.IAsyncResult') | IAsyncResult returned from [BeginGetHash](#M-FluentFTP-FtpClient-BeginGetHash-System-String,System-AsyncCallback,System-Object- 'FluentFTP.FtpClient.BeginGetHash(System.String,System.AsyncCallback,System.Object)') |
 
 
 
@@ -115,9 +115,9 @@ IAsyncResult
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| path | [System.String](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.String 'System.String') | Full or relative path to remote file |
-| callback | [System.AsyncCallback](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.AsyncCallback 'System.AsyncCallback') | AsyncCallback |
-| state | [System.Object](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Object 'System.Object') | State Object |
+| path | [String](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.String 'System.String') | Full or relative path to remote file |
+| callback | [AsyncCallback](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.AsyncCallback 'System.AsyncCallback') | AsyncCallback |
+| state | [Object](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Object 'System.Object') | State Object |
 
 
 
@@ -136,7 +136,7 @@ The MD5 hash of the specified file.
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| ar | [System.IAsyncResult](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.IAsyncResult 'System.IAsyncResult') | IAsyncResult returned from [BeginGetMD5](#M-FluentFTP-FtpClient-BeginGetMD5-System-String,System-AsyncCallback,System-Object- 'FluentFTP.FtpClient.BeginGetMD5(System.String,System.AsyncCallback,System.Object)') |
+| ar | [IAsyncResult](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.IAsyncResult 'System.IAsyncResult') | IAsyncResult returned from [BeginGetMD5](#M-FluentFTP-FtpClient-BeginGetMD5-System-String,System-AsyncCallback,System-Object- 'FluentFTP.FtpClient.BeginGetMD5(System.String,System.AsyncCallback,System.Object)') |
 
 
 
@@ -155,9 +155,9 @@ IAsyncResult
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| path | [System.String](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.String 'System.String') | Full or relative path to remote file |
-| callback | [System.AsyncCallback](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.AsyncCallback 'System.AsyncCallback') | AsyncCallback |
-| state | [System.Object](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Object 'System.Object') | State Object |
+| path | [String](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.String 'System.String') | Full or relative path to remote file |
+| callback | [AsyncCallback](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.AsyncCallback 'System.AsyncCallback') | AsyncCallback |
+| state | [Object](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Object 'System.Object') | State Object |
 
 
 
@@ -175,9 +175,9 @@ IAsyncResult
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| path | [System.String](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.String 'System.String') | Full or relative path to remote file |
-| callback | [System.AsyncCallback](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.AsyncCallback 'System.AsyncCallback') | AsyncCallback |
-| state | [System.Object](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Object 'System.Object') | State Object |
+| path | [String](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.String 'System.String') | Full or relative path to remote file |
+| callback | [AsyncCallback](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.AsyncCallback 'System.AsyncCallback') | AsyncCallback |
+| state | [Object](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Object 'System.Object') | State Object |
 
 
 
@@ -195,9 +195,9 @@ IAsyncResult
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| path | [System.String](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.String 'System.String') | Full or relative path to remote file |
-| callback | [System.AsyncCallback](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.AsyncCallback 'System.AsyncCallback') | AsyncCallback |
-| state | [System.Object](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Object 'System.Object') | State Object |
+| path | [String](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.String 'System.String') | Full or relative path to remote file |
+| callback | [AsyncCallback](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.AsyncCallback 'System.AsyncCallback') | AsyncCallback |
+| state | [Object](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Object 'System.Object') | State Object |
 
 
 
@@ -215,9 +215,9 @@ IAsyncResult
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| path | [System.String](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.String 'System.String') | Full or relative path to remote file |
-| callback | [System.AsyncCallback](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.AsyncCallback 'System.AsyncCallback') | AsyncCallback |
-| state | [System.Object](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Object 'System.Object') | State Object |
+| path | [String](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.String 'System.String') | Full or relative path to remote file |
+| callback | [AsyncCallback](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.AsyncCallback 'System.AsyncCallback') | AsyncCallback |
+| state | [Object](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Object 'System.Object') | State Object |
 
 <a name='M-FluentFTP-FtpClient-BeginGetXSHA512-System-String,System-AsyncCallback,System-Object-'></a>
 ### BeginGetXSHA512(path,callback,state)
@@ -233,9 +233,9 @@ IAsyncResult
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| path | [System.String](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.String 'System.String') | Full or relative path to remote file |
-| callback | [System.AsyncCallback](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.AsyncCallback 'System.AsyncCallback') | AsyncCallback |
-| state | [System.Object](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Object 'System.Object') | State Object |
+| path | [String](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.String 'System.String') | Full or relative path to remote file |
+| callback | [AsyncCallback](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.AsyncCallback 'System.AsyncCallback') | AsyncCallback |
+| state | [Object](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Object 'System.Object') | State Object |
 
 
 
@@ -256,7 +256,7 @@ The CRC hash of the specified file.
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| ar | [System.IAsyncResult](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.IAsyncResult 'System.IAsyncResult') | IAsyncResult returned from [BeginGetXCRC](#M-FluentFTP-FtpClient-BeginGetXCRC-System-String,System-AsyncCallback,System-Object- 'FluentFTP.FtpClient.BeginGetXCRC(System.String,System.AsyncCallback,System.Object)') |
+| ar | [IAsyncResult](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.IAsyncResult 'System.IAsyncResult') | IAsyncResult returned from [BeginGetXCRC](#M-FluentFTP-FtpClient-BeginGetXCRC-System-String,System-AsyncCallback,System-Object- 'FluentFTP.FtpClient.BeginGetXCRC(System.String,System.AsyncCallback,System.Object)') |
 
 
 
@@ -274,7 +274,7 @@ The MD5 hash of the specified file.
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| ar | [System.IAsyncResult](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.IAsyncResult 'System.IAsyncResult') | IAsyncResult returned from [BeginGetXMD5](#M-FluentFTP-FtpClient-BeginGetXMD5-System-String,System-AsyncCallback,System-Object- 'FluentFTP.FtpClient.BeginGetXMD5(System.String,System.AsyncCallback,System.Object)') |
+| ar | [IAsyncResult](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.IAsyncResult 'System.IAsyncResult') | IAsyncResult returned from [BeginGetXMD5](#M-FluentFTP-FtpClient-BeginGetXMD5-System-String,System-AsyncCallback,System-Object- 'FluentFTP.FtpClient.BeginGetXMD5(System.String,System.AsyncCallback,System.Object)') |
 
 
 
@@ -292,7 +292,7 @@ The SHA-1 hash of the specified file.
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| ar | [System.IAsyncResult](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.IAsyncResult 'System.IAsyncResult') | IAsyncResult returned from [BeginGetXSHA1](#M-FluentFTP-FtpClient-BeginGetXSHA1-System-String,System-AsyncCallback,System-Object- 'FluentFTP.FtpClient.BeginGetXSHA1(System.String,System.AsyncCallback,System.Object)') |
+| ar | [IAsyncResult](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.IAsyncResult 'System.IAsyncResult') | IAsyncResult returned from [BeginGetXSHA1](#M-FluentFTP-FtpClient-BeginGetXSHA1-System-String,System-AsyncCallback,System-Object- 'FluentFTP.FtpClient.BeginGetXSHA1(System.String,System.AsyncCallback,System.Object)') |
 
 
 
@@ -310,7 +310,7 @@ The SHA-256 hash of the specified file.
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| ar | [System.IAsyncResult](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.IAsyncResult 'System.IAsyncResult') | IAsyncResult returned from [BeginGetXSHA256](#M-FluentFTP-FtpClient-BeginGetXSHA256-System-String,System-AsyncCallback,System-Object- 'FluentFTP.FtpClient.BeginGetXSHA256(System.String,System.AsyncCallback,System.Object)') |
+| ar | [IAsyncResult](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.IAsyncResult 'System.IAsyncResult') | IAsyncResult returned from [BeginGetXSHA256](#M-FluentFTP-FtpClient-BeginGetXSHA256-System-String,System-AsyncCallback,System-Object- 'FluentFTP.FtpClient.BeginGetXSHA256(System.String,System.AsyncCallback,System.Object)') |
 
 
 
@@ -328,7 +328,7 @@ The SHA-512 hash of the specified file.
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| ar | [System.IAsyncResult](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.IAsyncResult 'System.IAsyncResult') | IAsyncResult returned from [BeginGetXSHA512](#M-FluentFTP-FtpClient-BeginGetXSHA512-System-String,System-AsyncCallback,System-Object- 'FluentFTP.FtpClient.BeginGetXSHA512(System.String,System.AsyncCallback,System.Object)') |
+| ar | [IAsyncResult](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.IAsyncResult 'System.IAsyncResult') | IAsyncResult returned from [BeginGetXSHA512](#M-FluentFTP-FtpClient-BeginGetXSHA512-System-String,System-AsyncCallback,System-Object- 'FluentFTP.FtpClient.BeginGetXSHA512(System.String,System.AsyncCallback,System.Object)') |
 
 
 
@@ -342,21 +342,21 @@ Retrieves a checksum of the given file using a checksum method that the server s
 
 ##### Returns
 
-[FtpHash](#T-FluentFTP-FtpHash 'FluentFTP.FtpHash') object containing the value and algorithm. Use the [IsValid](#P-FluentFTP-FtpHash-IsValid 'FluentFTP.FtpHash.IsValid') property to
-determine if this command was successful. [FtpCommandException](#T-FluentFTP-FtpCommandException 'FluentFTP.FtpCommandException')s can be thrown from
+[FtpHash](https://github.com/robinrodricks/FluentFTP/wiki/Class-FtpHash) object containing the value and algorithm. Use the [IsValid](#P-FluentFTP-FtpHash-IsValid 'FluentFTP.FtpHash.IsValid') property to
+determine if this command was successful. [FtpCommandException](https://github.com/robinrodricks/FluentFTP/wiki/Class-FtpCommandException)s can be thrown from
 the underlying calls.
 
 ##### Parameters
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| path | [System.String](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.String 'System.String') | Full or relative path of the file to checksum |
+| path | [String](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.String 'System.String') | Full or relative path of the file to checksum |
 
 ##### Exceptions
 
 | Name | Description |
 | ---- | ----------- |
-| [FluentFTP.FtpCommandException](#T-FluentFTP-FtpCommandException 'FluentFTP.FtpCommandException') | The command fails |
+| [FluentFTP.FtpCommandException](https://github.com/robinrodricks/FluentFTP/wiki/Class-FtpCommandException) | The command fails |
 
 ##### Remarks
 
@@ -378,22 +378,22 @@ Retrieves a checksum of the given file using a checksum method that the server s
 
 ##### Returns
 
-[FtpHash](#T-FluentFTP-FtpHash 'FluentFTP.FtpHash') object containing the value and algorithm. Use the [IsValid](#P-FluentFTP-FtpHash-IsValid 'FluentFTP.FtpHash.IsValid') property to
-determine if this command was successful. [FtpCommandException](#T-FluentFTP-FtpCommandException 'FluentFTP.FtpCommandException')s can be thrown from
+[FtpHash](https://github.com/robinrodricks/FluentFTP/wiki/Class-FtpHash) object containing the value and algorithm. Use the [IsValid](#P-FluentFTP-FtpHash-IsValid 'FluentFTP.FtpHash.IsValid') property to
+determine if this command was successful. [FtpCommandException](https://github.com/robinrodricks/FluentFTP/wiki/Class-FtpCommandException)s can be thrown from
 the underlying calls.
 
 ##### Parameters
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| path | [System.String](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.String 'System.String') | Full or relative path of the file to checksum |
-| token | [System.Threading.CancellationToken](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Threading.CancellationToken 'System.Threading.CancellationToken') | Cancellation Token |
+| path | [String](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.String 'System.String') | Full or relative path of the file to checksum |
+| token | [CancellationToken](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:CancellationToken 'CancellationToken') | Cancellation Token |
 
 ##### Exceptions
 
 | Name | Description |
 | ---- | ----------- |
-| [FluentFTP.FtpCommandException](#T-FluentFTP-FtpCommandException 'FluentFTP.FtpCommandException') | The command fails |
+| [FluentFTP.FtpCommandException](https://github.com/robinrodricks/FluentFTP/wiki/Class-FtpCommandException) | The command fails |
 
 ##### Remarks
 
@@ -423,23 +423,23 @@ The hash of the file.
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| path | [System.String](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.String 'System.String') | Full or relative path of the object to compute the hash for. |
+| path | [String](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.String 'System.String') | Full or relative path of the object to compute the hash for. |
 
 ##### Exceptions
 
 | Name | Description |
 | ---- | ----------- |
-| [FluentFTP.FtpCommandException](#T-FluentFTP-FtpCommandException 'FluentFTP.FtpCommandException') | Thrown if the [HashAlgorithms](#P-FluentFTP-FtpClient-HashAlgorithms 'FluentFTP.FtpClient.HashAlgorithms') property is [NONE](#F-FluentFTP-FtpHashAlgorithm-NONE 'FluentFTP.FtpHashAlgorithm.NONE'), 
+| [FluentFTP.FtpCommandException](https://github.com/robinrodricks/FluentFTP/wiki/Class-FtpCommandException) | Thrown if the [HashAlgorithms](#P-FluentFTP-FtpClient-HashAlgorithms 'FluentFTP.FtpClient.HashAlgorithms') property is [NONE](#F-FluentFTP-FtpHashAlgorithm-NONE 'FluentFTP.FtpHashAlgorithm.NONE'), 
 the remote path does not exist, or the command cannot be executed. |
-| [System.ArgumentException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.ArgumentException 'System.ArgumentException') | Path argument is null |
-| [System.NotImplementedException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.NotImplementedException 'System.NotImplementedException') | Thrown when an unknown hash algorithm type is returned by the server |
+| [ArgumentException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.ArgumentException 'System.ArgumentException') | Path argument is null |
+| [NotImplementedException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.NotImplementedException 'System.NotImplementedException') | Thrown when an unknown hash algorithm type is returned by the server |
 
 ##### Remarks
 
 Supported algorithms, if any, are available in the [HashAlgorithms](#P-FluentFTP-FtpClient-HashAlgorithms 'FluentFTP.FtpClient.HashAlgorithms')
 property. You should confirm that it's not equal
 to [NONE](#F-FluentFTP-FtpHashAlgorithm-NONE 'FluentFTP.FtpHashAlgorithm.NONE') before calling this method
-otherwise the server trigger a [FtpCommandException](#T-FluentFTP-FtpCommandException 'FluentFTP.FtpCommandException')
+otherwise the server trigger a [FtpCommandException](https://github.com/robinrodricks/FluentFTP/wiki/Class-FtpCommandException)
 due to a lack of support for the HASH command. You can
 set the algorithm using the [SetHashAlgorithm](#M-FluentFTP-FtpClient-SetHashAlgorithm-FluentFTP-FtpHashAlgorithm- 'FluentFTP.FtpClient.SetHashAlgorithm(FluentFTP.FtpHashAlgorithm)') method and
 you can query the server for the current hash algorithm
@@ -467,24 +467,24 @@ The hash of the file.
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| path | [System.String](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.String 'System.String') | The file you want the server to compute the hash for |
-| token | [System.Threading.CancellationToken](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Threading.CancellationToken 'System.Threading.CancellationToken') | Cancellation Token |
+| path | [String](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.String 'System.String') | The file you want the server to compute the hash for |
+| token | [CancellationToken](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:CancellationToken 'CancellationToken') | Cancellation Token |
 
 ##### Exceptions
 
 | Name | Description |
 | ---- | ----------- |
-| [FluentFTP.FtpCommandException](#T-FluentFTP-FtpCommandException 'FluentFTP.FtpCommandException') | Thrown if the [HashAlgorithms](#P-FluentFTP-FtpClient-HashAlgorithms 'FluentFTP.FtpClient.HashAlgorithms') property is [NONE](#F-FluentFTP-FtpHashAlgorithm-NONE 'FluentFTP.FtpHashAlgorithm.NONE'), 
+| [FluentFTP.FtpCommandException](https://github.com/robinrodricks/FluentFTP/wiki/Class-FtpCommandException) | Thrown if the [HashAlgorithms](#P-FluentFTP-FtpClient-HashAlgorithms 'FluentFTP.FtpClient.HashAlgorithms') property is [NONE](#F-FluentFTP-FtpHashAlgorithm-NONE 'FluentFTP.FtpHashAlgorithm.NONE'), 
 the remote path does not exist, or the command cannot be executed. |
-| [System.ArgumentException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.ArgumentException 'System.ArgumentException') | Path argument is null |
-| [System.NotImplementedException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.NotImplementedException 'System.NotImplementedException') | Thrown when an unknown hash algorithm type is returned by the server |
+| [ArgumentException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.ArgumentException 'System.ArgumentException') | Path argument is null |
+| [NotImplementedException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.NotImplementedException 'System.NotImplementedException') | Thrown when an unknown hash algorithm type is returned by the server |
 
 ##### Remarks
 
 Supported algorithms, if any, are available in the [HashAlgorithms](#P-FluentFTP-FtpClient-HashAlgorithms 'FluentFTP.FtpClient.HashAlgorithms')
 property. You should confirm that it's not equal
 to [NONE](#F-FluentFTP-FtpHashAlgorithm-NONE 'FluentFTP.FtpHashAlgorithm.NONE') before calling this method
-otherwise the server trigger a [FtpCommandException](#T-FluentFTP-FtpCommandException 'FluentFTP.FtpCommandException')
+otherwise the server trigger a [FtpCommandException](https://github.com/robinrodricks/FluentFTP/wiki/Class-FtpCommandException)
 due to a lack of support for the HASH command. You can
 set the algorithm using the [SetHashAlgorithm](#M-FluentFTP-FtpClient-SetHashAlgorithm-FluentFTP-FtpHashAlgorithm- 'FluentFTP.FtpClient.SetHashAlgorithm(FluentFTP.FtpHashAlgorithm)') method and
 you can query the server for the current hash algorithm
@@ -512,13 +512,13 @@ Server response, presumably the MD5 hash.
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| path | [System.String](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.String 'System.String') | Full or relative path to remote file |
+| path | [String](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.String 'System.String') | Full or relative path to remote file |
 
 ##### Exceptions
 
 | Name | Description |
 | ---- | ----------- |
-| [FluentFTP.FtpCommandException](#T-FluentFTP-FtpCommandException 'FluentFTP.FtpCommandException') | The command fails |
+| [FluentFTP.FtpCommandException](https://github.com/robinrodricks/FluentFTP/wiki/Class-FtpCommandException) | The command fails |
 
 
 
@@ -537,14 +537,14 @@ Server response, presumably the MD5 hash.
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| path | [System.String](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.String 'System.String') | Full or relative path to remote file |
-| token | [System.Threading.CancellationToken](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Threading.CancellationToken 'System.Threading.CancellationToken') | Cancellation Token |
+| path | [String](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.String 'System.String') | Full or relative path to remote file |
+| token | [CancellationToken](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:CancellationToken 'CancellationToken') | Cancellation Token |
 
 ##### Exceptions
 
 | Name | Description |
 | ---- | ----------- |
-| [FluentFTP.FtpCommandException](#T-FluentFTP-FtpCommandException 'FluentFTP.FtpCommandException') | The command fails |
+| [FluentFTP.FtpCommandException](https://github.com/robinrodricks/FluentFTP/wiki/Class-FtpCommandException) | The command fails |
 
 
 
@@ -566,13 +566,13 @@ The response from the server, typically the XCRC value. FtpCommandException thro
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| path | [System.String](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.String 'System.String') | The path of the file you'd like the server to compute the CRC value for. |
+| path | [String](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.String 'System.String') | The path of the file you'd like the server to compute the CRC value for. |
 
 ##### Exceptions
 
 | Name | Description |
 | ---- | ----------- |
-| [FluentFTP.FtpCommandException](#T-FluentFTP-FtpCommandException 'FluentFTP.FtpCommandException') | The command fails |
+| [FluentFTP.FtpCommandException](https://github.com/robinrodricks/FluentFTP/wiki/Class-FtpCommandException) | The command fails |
 
 
 
@@ -592,14 +592,14 @@ Server response, presumably the CRC hash.
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| path | [System.String](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.String 'System.String') | Full or relative path to remote file |
-| token | [System.Threading.CancellationToken](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Threading.CancellationToken 'System.Threading.CancellationToken') | Cancellation Token |
+| path | [String](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.String 'System.String') | Full or relative path to remote file |
+| token | [CancellationToken](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:CancellationToken 'CancellationToken') | Cancellation Token |
 
 ##### Exceptions
 
 | Name | Description |
 | ---- | ----------- |
-| [FluentFTP.FtpCommandException](#T-FluentFTP-FtpCommandException 'FluentFTP.FtpCommandException') | The command fails |
+| [FluentFTP.FtpCommandException](https://github.com/robinrodricks/FluentFTP/wiki/Class-FtpCommandException) | The command fails |
 
 
 
@@ -619,13 +619,13 @@ Server response, presumably the MD5 hash.
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| path | [System.String](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.String 'System.String') | Full or relative path to remote file |
+| path | [String](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.String 'System.String') | Full or relative path to remote file |
 
 ##### Exceptions
 
 | Name | Description |
 | ---- | ----------- |
-| [FluentFTP.FtpCommandException](#T-FluentFTP-FtpCommandException 'FluentFTP.FtpCommandException') | The command fails |
+| [FluentFTP.FtpCommandException](https://github.com/robinrodricks/FluentFTP/wiki/Class-FtpCommandException) | The command fails |
 
 
 
@@ -645,14 +645,14 @@ Server response, presumably the MD5 hash.
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| path | [System.String](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.String 'System.String') | Full or relative path to remote file |
-| token | [System.Threading.CancellationToken](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Threading.CancellationToken 'System.Threading.CancellationToken') | Cancellation Token |
+| path | [String](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.String 'System.String') | Full or relative path to remote file |
+| token | [CancellationToken](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:CancellationToken 'CancellationToken') | Cancellation Token |
 
 ##### Exceptions
 
 | Name | Description |
 | ---- | ----------- |
-| [FluentFTP.FtpCommandException](#T-FluentFTP-FtpCommandException 'FluentFTP.FtpCommandException') | The command fails |
+| [FluentFTP.FtpCommandException](https://github.com/robinrodricks/FluentFTP/wiki/Class-FtpCommandException) | The command fails |
 
 
 
@@ -672,13 +672,13 @@ Server response, presumably the SHA-1 hash.
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| path | [System.String](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.String 'System.String') | Full or relative path to remote file |
+| path | [String](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.String 'System.String') | Full or relative path to remote file |
 
 ##### Exceptions
 
 | Name | Description |
 | ---- | ----------- |
-| [FluentFTP.FtpCommandException](#T-FluentFTP-FtpCommandException 'FluentFTP.FtpCommandException') | The command fails |
+| [FluentFTP.FtpCommandException](https://github.com/robinrodricks/FluentFTP/wiki/Class-FtpCommandException) | The command fails |
 
 
 
@@ -698,14 +698,14 @@ Server response, presumably the SHA-1 hash.
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| path | [System.String](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.String 'System.String') | Full or relative path to remote file |
-| token | [System.Threading.CancellationToken](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Threading.CancellationToken 'System.Threading.CancellationToken') | Cancellation Token |
+| path | [String](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.String 'System.String') | Full or relative path to remote file |
+| token | [CancellationToken](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:CancellationToken 'CancellationToken') | Cancellation Token |
 
 ##### Exceptions
 
 | Name | Description |
 | ---- | ----------- |
-| [FluentFTP.FtpCommandException](#T-FluentFTP-FtpCommandException 'FluentFTP.FtpCommandException') | The command fails |
+| [FluentFTP.FtpCommandException](https://github.com/robinrodricks/FluentFTP/wiki/Class-FtpCommandException) | The command fails |
 
 
 
@@ -725,13 +725,13 @@ Server response, presumably the SHA-256 hash.
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| path | [System.String](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.String 'System.String') | Full or relative path to remote file |
+| path | [String](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.String 'System.String') | Full or relative path to remote file |
 
 ##### Exceptions
 
 | Name | Description |
 | ---- | ----------- |
-| [FluentFTP.FtpCommandException](#T-FluentFTP-FtpCommandException 'FluentFTP.FtpCommandException') | The command fails |
+| [FluentFTP.FtpCommandException](https://github.com/robinrodricks/FluentFTP/wiki/Class-FtpCommandException) | The command fails |
 
 
 
@@ -751,14 +751,14 @@ Server response, presumably the SHA-256 hash.
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| path | [System.String](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.String 'System.String') | Full or relative path to remote file |
-| token | [System.Threading.CancellationToken](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Threading.CancellationToken 'System.Threading.CancellationToken') | Cancellation Token |
+| path | [String](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.String 'System.String') | Full or relative path to remote file |
+| token | [CancellationToken](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:CancellationToken 'CancellationToken') | Cancellation Token |
 
 ##### Exceptions
 
 | Name | Description |
 | ---- | ----------- |
-| [FluentFTP.FtpCommandException](#T-FluentFTP-FtpCommandException 'FluentFTP.FtpCommandException') | The command fails |
+| [FluentFTP.FtpCommandException](https://github.com/robinrodricks/FluentFTP/wiki/Class-FtpCommandException) | The command fails |
 
 
 
@@ -778,13 +778,13 @@ Server response, presumably the SHA-512 hash.
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| path | [System.String](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.String 'System.String') | Full or relative path to remote file |
+| path | [String](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.String 'System.String') | Full or relative path to remote file |
 
 ##### Exceptions
 
 | Name | Description |
 | ---- | ----------- |
-| [FluentFTP.FtpCommandException](#T-FluentFTP-FtpCommandException 'FluentFTP.FtpCommandException') | The command fails |
+| [FluentFTP.FtpCommandException](https://github.com/robinrodricks/FluentFTP/wiki/Class-FtpCommandException) | The command fails |
 
 
 
@@ -804,12 +804,12 @@ Server response, presumably the SHA-512 hash.
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| path | [System.String](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.String 'System.String') | Full or relative path to remote file |
-| token | [System.Threading.CancellationToken](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Threading.CancellationToken 'System.Threading.CancellationToken') | Cancellation Token |
+| path | [String](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.String 'System.String') | Full or relative path to remote file |
+| token | [CancellationToken](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:CancellationToken 'CancellationToken') | Cancellation Token |
 
 ##### Exceptions
 
 | Name | Description |
 | ---- | ----------- |
-| [FluentFTP.FtpCommandException](#T-FluentFTP-FtpCommandException 'FluentFTP.FtpCommandException') | The command fails |
+| [FluentFTP.FtpCommandException](https://github.com/robinrodricks/FluentFTP/wiki/Class-FtpCommandException) | The command fails |
 

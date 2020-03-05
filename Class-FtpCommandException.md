@@ -1,4 +1,4 @@
-## FtpCommandException
+﻿## FtpCommandException
 
 Exception triggered on command failures
 
@@ -11,8 +11,8 @@ Initializes a new instance of a FtpResponseException
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| code | [System.String](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.String 'System.String') | Status code |
-| message | [System.String](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.String 'System.String') | Associated message |
+| code | [String](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.String 'System.String') | Status code |
+| message | [String](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.String 'System.String') | Associated message |
 
 <a name='M-FluentFTP-FtpCommandException-#ctor-FluentFTP-FtpReply-'></a>
 ### #ctor(reply)
@@ -23,7 +23,7 @@ Initializes a new instance of a FtpResponseException
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| reply | [FluentFTP.FtpReply](#T-FluentFTP-FtpReply 'FluentFTP.FtpReply') | The FtpReply to build the exception from |
+| reply | [FluentFTP.FtpReply](https://github.com/robinrodricks/FluentFTP/wiki/Class-FtpReply) | The FtpReply to build the exception from |
 
 <a name='M-FluentFTP-FtpCommandException-#ctor-System-Runtime-Serialization-SerializationInfo,System-Runtime-Serialization-StreamingContext-'></a>
 ### #ctor()

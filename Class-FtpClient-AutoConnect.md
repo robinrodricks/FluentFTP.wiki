@@ -1,4 +1,4 @@
-## FtpClient.AutoConnect()
+﻿## FtpClient.AutoConnect()
 
 <a name='M-FluentFTP-FtpClient-AutoConnect'></a>
 ### AutoConnect()

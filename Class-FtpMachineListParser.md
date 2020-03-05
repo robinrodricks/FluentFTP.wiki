@@ -1,4 +1,4 @@
-## FtpMachineListParser
+﻿## FtpMachineListParser
 
 <a name='M-FluentFTP-Helpers-Parsers-FtpMachineListParser-Parse-System-String,System-Collections-Generic-List{FluentFTP-FtpCapability},FluentFTP-FtpClient-'></a>
 ### Parse(record,capabilities,client)
@@ -13,9 +13,9 @@ FtpListItem if the item is able to be parsed
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| record | [System.String](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.String 'System.String') | A line from the listing |
-| capabilities | [System.Collections.Generic.List{FluentFTP.FtpCapability}](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Collections.Generic.List 'System.Collections.Generic.List{FluentFTP.FtpCapability}') | Server capabilities |
-| client | [FluentFTP.FtpClient](#T-FluentFTP-FtpClient 'FluentFTP.FtpClient') | The FTP client |
+| record | [String](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.String 'System.String') | A line from the listing |
+| capabilities | [List{FluentFTP.FtpCapability}](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:List 'List{FluentFTP.FtpCapability}') | Server capabilities |
+| client | [FluentFTP.FtpClient](https://github.com/robinrodricks/FluentFTP/wiki/Class-FtpClient) | The FTP client |
 
 <a name='M-FluentFTP-Helpers-Parsers-FtpMachineListParser-ParseDateTime-System-String,FluentFTP-FtpListItem,FluentFTP-FtpClient-'></a>
 ### ParseDateTime()

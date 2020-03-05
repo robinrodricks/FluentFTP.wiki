@@ -1,4 +1,4 @@
-## FtpClient.AutoDetect()
+﻿## FtpClient.AutoDetect()
 
 <a name='M-FluentFTP-FtpClient-AutoDetect-System-Boolean-'></a>
 ### AutoDetect(firstOnly)
@@ -15,4 +15,4 @@ If no successful profiles are found, a blank list is returned.
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| firstOnly | [System.Boolean](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Boolean 'System.Boolean') | Find all successful profiles (false) or stop after finding the first successful profile (true)? |
+| firstOnly | [Boolean](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Boolean 'System.Boolean') | Find all successful profiles (false) or stop after finding the first successful profile (true)? |

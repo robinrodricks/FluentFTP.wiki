@@ -1,4 +1,4 @@
-## FtpClient.GetReply()
+﻿## FtpClient.GetReply()
 
 
 

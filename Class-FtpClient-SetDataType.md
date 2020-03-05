@@ -1,4 +1,4 @@
-## FtpClient.SetDataType()
+﻿## FtpClient.SetDataType()
 
 <a name='M-FluentFTP-FtpClient-BeginSetDataType-FluentFTP-FtpDataType,System-AsyncCallback,System-Object-'></a>
 ### BeginSetDataType(type,callback,state)
@@ -14,8 +14,8 @@ IAsyncResult
 | Name | Type | Description |
 | ---- | ---- | ----------- |
 | type | [FluentFTP.FtpDataType](#T-FluentFTP-FtpDataType 'FluentFTP.FtpDataType') | ASCII/Binary |
-| callback | [System.AsyncCallback](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.AsyncCallback 'System.AsyncCallback') | Async callback |
-| state | [System.Object](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Object 'System.Object') | State object |
+| callback | [AsyncCallback](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.AsyncCallback 'System.AsyncCallback') | Async callback |
+| state | [Object](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Object 'System.Object') | State object |
 
 
 
@@ -30,7 +30,7 @@ Ends a call to [BeginSetDataType](#M-FluentFTP-FtpClient-BeginSetDataType-Fluent
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| ar | [System.IAsyncResult](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.IAsyncResult 'System.IAsyncResult') | IAsyncResult returned from [BeginSetDataType](#M-FluentFTP-FtpClient-BeginSetDataType-FluentFTP-FtpDataType,System-AsyncCallback,System-Object- 'FluentFTP.FtpClient.BeginSetDataType(FluentFTP.FtpDataType,System.AsyncCallback,System.Object)') |
+| ar | [IAsyncResult](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.IAsyncResult 'System.IAsyncResult') | IAsyncResult returned from [BeginSetDataType](#M-FluentFTP-FtpClient-BeginSetDataType-FluentFTP-FtpDataType,System-AsyncCallback,System-Object- 'FluentFTP.FtpClient.BeginSetDataType(FluentFTP.FtpDataType,System.AsyncCallback,System.Object)') |
 
 
 
@@ -60,7 +60,7 @@ Sets the data type of information sent over the data stream asynchronously
 | Name | Type | Description |
 | ---- | ---- | ----------- |
 | type | [FluentFTP.FtpDataType](#T-FluentFTP-FtpDataType 'FluentFTP.FtpDataType') | ASCII/Binary |
-| token | [System.Threading.CancellationToken](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Threading.CancellationToken 'System.Threading.CancellationToken') | Cancellation Token |
+| token | [CancellationToken](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:CancellationToken 'CancellationToken') | Cancellation Token |
 
 
 
@@ -80,8 +80,8 @@ Internal method that handles actually setting the data type.
 
 | Name | Description |
 | ---- | ----------- |
-| [FluentFTP.FtpCommandException](#T-FluentFTP-FtpCommandException 'FluentFTP.FtpCommandException') | Thrown when a FTP Command error condition occurs. |
-| [FluentFTP.FtpException](#T-FluentFTP-FtpException 'FluentFTP.FtpException') | Thrown when a FTP error condition occurs. |
+| [FluentFTP.FtpCommandException](https://github.com/robinrodricks/FluentFTP/wiki/Class-FtpCommandException) | Thrown when a FTP Command error condition occurs. |
+| [FluentFTP.FtpException](https://github.com/robinrodricks/FluentFTP/wiki/Class-FtpException) | Thrown when a FTP error condition occurs. |
 
 ##### Remarks
 
@@ -100,4 +100,4 @@ Sets the data type of information sent over the data stream asynchronously
 | Name | Type | Description |
 | ---- | ---- | ----------- |
 | type | [FluentFTP.FtpDataType](#T-FluentFTP-FtpDataType 'FluentFTP.FtpDataType') | ASCII/Binary |
-| token | [System.Threading.CancellationToken](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Threading.CancellationToken 'System.Threading.CancellationToken') | Cancellation Token |
+| token | [CancellationToken](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:CancellationToken 'CancellationToken') | Cancellation Token |

@@ -1,4 +1,4 @@
-## FtpClient
+﻿## FtpClient
 
 A connection to a single FTP server. Interacts with any FTP/FTPS server and provides a high-level and low-level API to work with files and folders.
 
@@ -460,7 +460,7 @@ Disconnects a data stream
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| stream | [FluentFTP.FtpDataStream](#T-FluentFTP-FtpDataStream 'FluentFTP.FtpDataStream') | The data stream to close |
+| stream | [FluentFTP.FtpDataStream](https://github.com/robinrodricks/FluentFTP/wiki/Class-FtpDataStream) | The data stream to close |
 
 
 
@@ -511,7 +511,7 @@ attached to this object for validating SSL certificates
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| stream | [FluentFTP.FtpSocketStream](#T-FluentFTP-FtpSocketStream 'FluentFTP.FtpSocketStream') | The stream that fired the event |
+| stream | [FluentFTP.FtpSocketStream](https://github.com/robinrodricks/FluentFTP/wiki/Class-FtpSocketStream) | The stream that fired the event |
 | e | [FluentFTP.FtpSslValidationEventArgs](#T-FluentFTP-FtpSslValidationEventArgs 'FluentFTP.FtpSslValidationEventArgs') | The event args used to validate the certificate |
 
 
@@ -540,7 +540,7 @@ The delegate that generated the specified IAsyncResult
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| ar | [System.IAsyncResult](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.IAsyncResult 'System.IAsyncResult') | The IAsyncResult to retrieve the delegate for |
+| ar | [IAsyncResult](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.IAsyncResult 'System.IAsyncResult') | The IAsyncResult to retrieve the delegate for |
 
 ##### Generic Types
 
@@ -562,7 +562,7 @@ so that new features can be supported
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| reply | [FluentFTP.FtpReply](#T-FluentFTP-FtpReply 'FluentFTP.FtpReply') | The reply object from the FEAT command. The InfoMessages property will
+| reply | [FluentFTP.FtpReply](https://github.com/robinrodricks/FluentFTP/wiki/Class-FtpReply) | The reply object from the FEAT command. The InfoMessages property will
 contain a list of the features the server supported delimited by a new line '\n' character. |
 
 
@@ -580,7 +580,7 @@ Returns the ip address to be sent to the server for the active connection
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| ip | [System.Net.IPAddress](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Net.IPAddress 'System.Net.IPAddress') |  |
+| ip | [Net.IPAddress](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Net.IPAddress 'System.Net.IPAddress') |  |
 
 
 
@@ -661,9 +661,9 @@ whatever is there and close the connection (optional).
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| closeStream | [System.Boolean](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Boolean 'System.Boolean') | close the connection? |
-| evenEncrypted | [System.Boolean](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Boolean 'System.Boolean') | even read encrypted data? |
-| traceData | [System.Boolean](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Boolean 'System.Boolean') | trace data to logs? |
+| closeStream | [Boolean](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Boolean 'System.Boolean') | close the connection? |
+| evenEncrypted | [Boolean](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Boolean 'System.Boolean') | even read encrypted data? |
+| traceData | [Boolean](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Boolean 'System.Boolean') | trace data to logs? |
 
 
 
@@ -679,10 +679,10 @@ whatever is there and close the connection (optional).
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| closeStream | [System.Boolean](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Boolean 'System.Boolean') | close the connection? |
-| evenEncrypted | [System.Boolean](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Boolean 'System.Boolean') | even read encrypted data? |
-| traceData | [System.Boolean](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Boolean 'System.Boolean') | trace data to logs? |
-| token | [System.Threading.CancellationToken](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Threading.CancellationToken 'System.Threading.CancellationToken') | Cancellation Token |
+| closeStream | [Boolean](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Boolean 'System.Boolean') | close the connection? |
+| evenEncrypted | [Boolean](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Boolean 'System.Boolean') | even read encrypted data? |
+| traceData | [Boolean](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Boolean 'System.Boolean') | trace data to logs? |
+| token | [CancellationToken](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:CancellationToken 'CancellationToken') | Cancellation Token |
 
 
 
@@ -697,7 +697,7 @@ Open a local port on the given ActivePort or a random port.
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| stream | [FluentFTP.FtpDataStream](#T-FluentFTP-FtpDataStream 'FluentFTP.FtpDataStream') |  |
+| stream | [FluentFTP.FtpDataStream](https://github.com/robinrodricks/FluentFTP/wiki/Class-FtpDataStream) |  |
 
 
 
@@ -711,6 +711,6 @@ Check if the host parameter is valid
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| host | [System.Uri](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Uri 'System.Uri') |  |
+| host | [Uri](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Uri 'System.Uri') |  |
 
 

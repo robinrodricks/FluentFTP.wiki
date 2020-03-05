@@ -1,4 +1,4 @@
-## FtpListParser
+﻿## FtpListParser
 
 Parses a line from a file listing using the first successful parser, or the specified parser.
 Returns an FtpListItem object representing the parsed line, or null if the line was unable to be parsed.
@@ -95,9 +95,9 @@ to the public static Parsers collection of FtpListItem.
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| path | [System.String](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.String 'System.String') | The source path of the file listing |
-| buf | [System.String](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.String 'System.String') | A line from the file listing |
-| capabilities | [System.Collections.Generic.List{FluentFTP.FtpCapability}](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Collections.Generic.List 'System.Collections.Generic.List{FluentFTP.FtpCapability}') | Server capabilities |
+| path | [String](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.String 'System.String') | The source path of the file listing |
+| buf | [String](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.String 'System.String') | A line from the file listing |
+| capabilities | [List{FluentFTP.FtpCapability}](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:List 'List{FluentFTP.FtpCapability}') | Server capabilities |
 
 <a name='M-FluentFTP-FtpListParser-ParseSingleLine-System-String,System-String,System-Collections-Generic-List{FluentFTP-FtpCapability},System-Boolean-'></a>
 ### ParseSingleLine()

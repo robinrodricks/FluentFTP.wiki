@@ -1,4 +1,4 @@
-## FtpClient.CompareFile()
+﻿## FtpClient.CompareFile()
 
 
 <a name='M-FluentFTP-FtpClient-CompareFile'></a>

@@ -1,4 +1,4 @@
-## FtpSizeRule
+﻿## FtpSizeRule
 
 Only accept files that are of the given size, or within the given range of sizes.
 
@@ -12,8 +12,8 @@ Only accept files that are of the given size, or within the given range of sizes
 | Name | Type | Description |
 | ---- | ---- | ----------- |
 | ruleOperator | [FtpOperator](https://github.com/robinrodricks/FluentFTP/wiki/Enum-FtpOperator) | Which operator to use |
-| x | [System.Int64](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Int64 'System.Int64') | The first value, required for all operators |
-| y | [System.Int64](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Int64 'System.Int64') | The second value, only required for BetweenRange and OutsideRange operators. |
+| x | [Int64](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Int64 'System.Int64') | The first value, required for all operators |
+| y | [Int64](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Int64 'System.Int64') | The second value, only required for BetweenRange and OutsideRange operators. |
 
 <a name='F-FluentFTP-Rules-FtpSizeRule-Operator'></a>
 ### Operator
