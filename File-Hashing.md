@@ -33,6 +33,21 @@
 
 
 
+## How do I verify if a file has uploaded/downloaded correctly?
+
+Use the `CompareFile` method to compare a local file against a file on the FTP server. It will tell you if they are exactly the same or if they are different in any way. It supports the following options that can be combined in any way:
+
+- `FtpCompareOption.Auto` - Compares the file size and checksum of the file.
+
+- `FtpCompareOption.Size` - Compares the file size.
+
+- `FtpCompareOption.DateModified` - Compares the file size.
+
+- `FtpCompareOption.Checksum` - Compares the checksum/hash of the file using any algorithm supported by the server, such as CRC, MD5 or SHA.
+
+Alternatively, you can automatically perform post-download or post-upload verification by passing the `FtpVerify` flag to any download/upload method. More on that [here](#faq_verifyhash).
+
+
 <a name="faq_hashing"></a>
 ## What kind of hashing commands are supported?
 
