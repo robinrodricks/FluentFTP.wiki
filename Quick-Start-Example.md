@@ -39,6 +39,9 @@ client.Rename("/htdocs/MyVideo.mp4", "/htdocs/MyVideo_2.mp4");
 // download the file again
 client.DownloadFile(@"C:\MyVideo_2.mp4", "/htdocs/MyVideo_2.mp4");
 
+// compare the downloaded file with the server
+if (client.CompareFile(@"C:\MyVideo_2.mp4", "/htdocs/MyVideo_2.mp4") == FtpCompareResult.Equal){  }
+
 // delete the file
 client.DeleteFile("/htdocs/MyVideo_2.mp4");
 
@@ -111,6 +114,9 @@ await client.RenameAsync("/htdocs/MyVideo.mp4", "/htdocs/MyVideo_2.mp4");
 
 // download the file again
 await client.DownloadFileAsync(@"C:\MyVideo_2.mp4", "/htdocs/MyVideo_2.mp4");
+
+// compare the downloaded file with the server
+if (await client.CompareFileAsync(@"C:\MyVideo_2.mp4", "/htdocs/MyVideo_2.mp4") == FtpCompareResult.Equal){  }
 
 // delete the file
 await client.DeleteFileAsync("/htdocs/MyVideo_2.mp4");
