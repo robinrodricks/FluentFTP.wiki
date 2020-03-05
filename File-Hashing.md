@@ -58,9 +58,12 @@ All the major file transfer methods support automatic checksum verification. Aft
 
 The following methods support automatic checksum verification:
 
-- `UploadFile` and `DownloadFile`
-- `UploadFiles` and `DownloadFiles`
-- `UploadDirectory` and `DownloadDirectory`
+- `UploadFile`
+- `DownloadFile`
+- `UploadFiles`
+- `DownloadFiles`
+- `UploadDirectory`
+- `DownloadDirectory`
 - `TransferFile`
 - `TransferDirectory`
 
