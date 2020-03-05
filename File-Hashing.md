@@ -64,7 +64,9 @@ Alternatively, you can automatically perform post-download or post-upload verifi
 <a name="faq_verifyhash"></a>
 ## How do I verify the checksum of a file and automatically retry uploading/downloading?
 
-The following file transfer methods support automatic checksum verification. After the transfer has completed, the files are checksummed/hashed and the hashes are compared. If there is a mismatch in hashes, the file is re-transferred, or an exception is thrown, depending on configuration.
+All the major file transfer methods support automatic checksum verification. After the transfer has completed, the files are checksummed/hashed and the hashes are compared. If there is a mismatch in hashes, the file is re-transferred, or an exception is thrown, depending on configuration.
+
+The following methods support automatic checksum verification:
 
 - `UploadFile` and `DownloadFile`
 - `UploadFiles` and `DownloadFiles`
