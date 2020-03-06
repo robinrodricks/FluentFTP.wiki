@@ -8,7 +8,6 @@
 
 - [FtpStatus](https://github.com/robinrodricks/FluentFTP/wiki/Enum-FtpStatus)
 - [FtpResponseType](https://github.com/robinrodricks/FluentFTP/wiki/Enum-FtpResponseType)
-- [FtpCompareResult](https://github.com/robinrodricks/FluentFTP/wiki/Enum-FtpCompareResult)
 
 ### Server information
 
@@ -20,8 +19,10 @@
 
 - [FtpPermission](https://github.com/robinrodricks/FluentFTP/wiki/Enum-FtpPermission)
 
-### File transfer options
+### File manipulation options
 
+- [FtpListOption](https://github.com/robinrodricks/FluentFTP/wiki/Enum-FtpListOption)
+- [FtpParser](https://github.com/robinrodricks/FluentFTP/wiki/Enum-FtpParser)
 - [FtpDate](https://github.com/robinrodricks/FluentFTP/wiki/Enum-FtpDate)
 - [FtpError](https://github.com/robinrodricks/FluentFTP/wiki/Enum-FtpError)
 - [FtpExists](https://github.com/robinrodricks/FluentFTP/wiki/Enum-FtpExists)
@@ -32,15 +33,11 @@
 - [FtpVerify](https://github.com/robinrodricks/FluentFTP/wiki/Enum-FtpVerify)
 - [FtpCompareOption](https://github.com/robinrodricks/FluentFTP/wiki/Enum-FtpCompareOption)
 
-### Directory listing options
-
-- [FtpListOption](https://github.com/robinrodricks/FluentFTP/wiki/Enum-FtpListOption)
-- [FtpParser](https://github.com/robinrodricks/FluentFTP/wiki/Enum-FtpParser)
-
-### Directory listing results
+### File manipulation results
 
 - [FtpFileSystemObjectSubType](https://github.com/robinrodricks/FluentFTP/wiki/Enum-FtpFileSystemObjectSubType)
 - [FtpFileSystemObjectType](https://github.com/robinrodricks/FluentFTP/wiki/Enum-FtpFileSystemObjectType)
+- [FtpCompareResult](https://github.com/robinrodricks/FluentFTP/wiki/Enum-FtpCompareResult)
 
 ### Rule options
 
