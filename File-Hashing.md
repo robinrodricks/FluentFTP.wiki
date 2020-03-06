@@ -1,6 +1,6 @@
 ## API
 
-*(Note: The [high-level file transfer API](https://github.com/robinrodricks/FluentFTP/wiki/File-Transfer#api) supports automatic hashing after upload/download).*
+*(Note: The [high-level file transfer API](#faq_verifyhash) supports automatic hashing after upload/download).*
 
 *High level API*
 
