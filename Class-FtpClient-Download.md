@@ -20,7 +20,7 @@ If true then the file was downloaded, false otherwise.
 | outStream | [IO.Stream](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.IO.Stream 'System.IO.Stream') | The stream that the file will be written to. Provide a new MemoryStream if you only want to read the file into memory. |
 | remotePath | [String](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.String 'System.String') | The full or relative path to the file on the server |
 | restartPosition | [Int64](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Int64 'System.Int64') | The size of the existing file in bytes, or 0 if unknown. The download restarts from this byte index. |
-| progress | [Action{FluentFTP.FtpProgress}](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Action 'System.Action{FluentFTP.FtpProgress}') | Provide a callback to track download progress. |
+| progress | [Action<FtpProgress](https://github.com/robinrodricks/FluentFTP/wiki/Class-FtpProgress) | Provide a callback to track download progress. |
 
 
 
@@ -43,7 +43,7 @@ If true then the file was downloaded, false otherwise.
 | outBytes | [Byte[]@](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Byte[]@ 'System.Byte[]@') | The variable that will receive the bytes. |
 | remotePath | [String](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.String 'System.String') | The full or relative path to the file on the server |
 | restartPosition | [Int64](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Int64 'System.Int64') | The size of the existing file in bytes, or 0 if unknown. The download restarts from this byte index. |
-| progress | [Action{FluentFTP.FtpProgress}](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Action 'System.Action{FluentFTP.FtpProgress}') | Provide a callback to track download progress. |
+| progress | [Action<FtpProgress](https://github.com/robinrodricks/FluentFTP/wiki/Class-FtpProgress) | Provide a callback to track download progress. |
 
 
 
@@ -66,7 +66,7 @@ If true then the file was downloaded, false otherwise.
 | outStream | [IO.Stream](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.IO.Stream 'System.IO.Stream') | The stream that the file will be written to. Provide a new MemoryStream if you only want to read the file into memory. |
 | remotePath | [String](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.String 'System.String') | The full or relative path to the file on the server |
 | restartPosition | [Int64](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Int64 'System.Int64') | The size of the existing file in bytes, or 0 if unknown. The download restarts from this byte index. |
-| token | [IProgress{FluentFTP.FtpProgress}](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.IProgress 'System.IProgress{FluentFTP.FtpProgress}') | The token to monitor cancellation requests |
+| token | [IProgress<FtpProgress](https://github.com/robinrodricks/FluentFTP/wiki/Class-FtpProgress) | The token to monitor cancellation requests |
 | progress | [CancellationToken](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:CancellationToken 'CancellationToken') | Provide an implementation of IProgress to track download progress. |
 
 
@@ -89,7 +89,7 @@ A byte array containing the contents of the downloaded file if successful, other
 | ---- | ---- | ----------- |
 | remotePath | [String](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.String 'System.String') | The full or relative path to the file on the server |
 | restartPosition | [Int64](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Int64 'System.Int64') | The size of the existing file in bytes, or 0 if unknown. The download restarts from this byte index. |
-| token | [IProgress{FluentFTP.FtpProgress}](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.IProgress 'System.IProgress{FluentFTP.FtpProgress}') | The token to monitor cancellation requests |
+| token | [IProgress<FtpProgress](https://github.com/robinrodricks/FluentFTP/wiki/Class-FtpProgress) | The token to monitor cancellation requests |
 | progress | [CancellationToken](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:CancellationToken 'CancellationToken') | Provide an implementation of IProgress to track download progress. |
 
 
