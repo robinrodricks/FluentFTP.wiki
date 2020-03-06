@@ -1,10 +1,10 @@
-### FTP Connection settings
+### Connection settings
 
 - [FtpDataConnectionType](https://github.com/robinrodricks/FluentFTP/wiki/Enum-FtpDataConnectionType)
 - [FtpDataType](https://github.com/robinrodricks/FluentFTP/wiki/Enum-FtpDataType)
 - [FtpIpVersion](https://github.com/robinrodricks/FluentFTP/wiki/Enum-FtpIpVersion)
 
-### FTP Command results
+### Command results
 
 - [FtpStatus](https://github.com/robinrodricks/FluentFTP/wiki/Enum-FtpStatus)
 - [FtpResponseType](https://github.com/robinrodricks/FluentFTP/wiki/Enum-FtpResponseType)
