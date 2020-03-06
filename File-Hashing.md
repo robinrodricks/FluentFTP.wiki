@@ -42,9 +42,9 @@ Use the `CompareFile` method to compare a local file against a file on the FTP s
 
 - `FtpCompareOption.Size` - Compares the file size.
 
-- `FtpCompareOption.DateModified` - Compares the file size.
+- `FtpCompareOption.DateModified` - Compares the last modified date of both files using UTC timestamp.
 
-- `FtpCompareOption.Checksum` - Compares the checksum/hash of the file using any algorithm supported by the server, such as CRC, MD5 or SHA.
+- `FtpCompareOption.Checksum` - Compares the checksum/hash of the file using any algorithm supported by the server, such as CRC32, MD5 or SHA.
 
 - You can combine the `Size`, `DateModified` and `Checksum` flags using the `|` operator.
 
