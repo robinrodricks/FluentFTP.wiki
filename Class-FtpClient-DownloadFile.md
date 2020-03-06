@@ -20,7 +20,7 @@ If true then the file was downloaded, false otherwise.
 | remotePath | [String](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.String 'System.String') | The full or relative path to the file on the server |
 | existsMode | [FtpLocalExists](https://github.com/robinrodricks/FluentFTP/wiki/Enum-FtpLocalExists) | If the file exists on disk, should we skip it, resume the download or restart the download? |
 | verifyOptions | [FtpVerify](https://github.com/robinrodricks/FluentFTP/wiki/Enum-FtpVerify) | Sets if checksum verification is required for a successful download and what to do if it fails verification (See Remarks) |
-| progress | [Action<FtpProgress](https://github.com/robinrodricks/FluentFTP/wiki/Class-FtpProgress) | Provide a callback to track download progress. |
+| progress | [Action{FluentFTP.FtpProgress}](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Action 'System.Action{FluentFTP.FtpProgress}') | Provide a callback to track download progress. |
 
 ##### Remarks
 
@@ -50,7 +50,7 @@ If true then the file was downloaded, false otherwise.
 | remotePath | [String](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.String 'System.String') | The full or relative path to the file on the server |
 | existsMode | [FtpLocalExists](https://github.com/robinrodricks/FluentFTP/wiki/Enum-FtpLocalExists) | Overwrite if you want the local file to be overwritten if it already exists. Append will also create a new file if it dosen't exists |
 | verifyOptions | [FtpVerify](https://github.com/robinrodricks/FluentFTP/wiki/Enum-FtpVerify) | Sets if checksum verification is required for a successful download and what to do if it fails verification (See Remarks) |
-| progress | [IProgress<FtpProgress](https://github.com/robinrodricks/FluentFTP/wiki/Class-FtpProgress) | Provide an implementation of IProgress to track download progress. |
+| progress | [IProgress{FluentFTP.FtpProgress}](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.IProgress 'System.IProgress{FluentFTP.FtpProgress}') | Provide an implementation of IProgress to track download progress. |
 | token | [CancellationToken](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:CancellationToken 'CancellationToken') | Cancellation Token |
 
 ##### Remarks

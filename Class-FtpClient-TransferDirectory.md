@@ -28,7 +28,7 @@ Returns a blank list if nothing was transfered. Never returns null.
 | existsMode | [FtpRemoteExists](https://github.com/robinrodricks/FluentFTP/wiki/Enum-FtpRemoteExists) | If the file exists on disk, should we skip it, resume the download or restart the download? |
 | verifyOptions | [FtpVerify](https://github.com/robinrodricks/FluentFTP/wiki/Enum-FtpVerify) | Sets if checksum verification is required for a successful download and what to do if it fails verification (See Remarks) |
 | rules | [List{FtpRule}](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:List 'List{FtpRule}') | Only files and folders that pass all these rules are downloaded, and the files that don't pass are skipped. In the Mirror mode, the files that fail the rules are also deleted from the local folder. |
-| progress | [Action<FtpProgress](https://github.com/robinrodricks/FluentFTP/wiki/Class-FtpProgress) | Provide a callback to track download progress. |
+| progress | [Action{FluentFTP.FtpProgress}](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Action 'System.Action{FluentFTP.FtpProgress}') | Provide a callback to track download progress. |
 
 ##### Remarks
 
@@ -69,7 +69,7 @@ Returns a blank list if nothing was transfered. Never returns null.
 | existsMode | [FtpRemoteExists](https://github.com/robinrodricks/FluentFTP/wiki/Enum-FtpRemoteExists) | If the file exists on disk, should we skip it, resume the download or restart the download? |
 | verifyOptions | [FtpVerify](https://github.com/robinrodricks/FluentFTP/wiki/Enum-FtpVerify) | Sets if checksum verification is required for a successful download and what to do if it fails verification (See Remarks) |
 | rules | [List{FtpRule}](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:List 'List{FtpRule}') | Only files and folders that pass all these rules are downloaded, and the files that don't pass are skipped. In the Mirror mode, the files that fail the rules are also deleted from the local folder. |
-| progress | [IProgress<FtpProgress](https://github.com/robinrodricks/FluentFTP/wiki/Class-FtpProgress) | Provide a callback to track download progress. |
+| progress | [IProgress{FluentFTP.FtpProgress}](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.IProgress 'System.IProgress{FluentFTP.FtpProgress}') | Provide a callback to track download progress. |
 | token | [CancellationToken](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:CancellationToken 'CancellationToken') | The token that can be used to cancel the entire process |
 
 ##### Remarks
