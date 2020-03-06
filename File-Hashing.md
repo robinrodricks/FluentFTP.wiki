@@ -33,6 +33,7 @@
 
 
 
+<a name="faq_comparefile"></a>
 ## How do I verify if a file has uploaded/downloaded correctly?
 
 Use the `CompareFile` method to compare a local file against a file on the FTP server. It will tell you if they are exactly the same or if they are different in any way. It supports the following options:
