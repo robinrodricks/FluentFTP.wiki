@@ -30,4 +30,4 @@ Name of the hash algorithm
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| ftpHashAlgorithm | [FluentFTP.FtpHashAlgorithm](#T-FluentFTP-FtpHashAlgorithm 'FluentFTP.FtpHashAlgorithm') | FtpHashAlgorithm to be converted into string |
+| ftpHashAlgorithm | [FtpHashAlgorithm](https://github.com/robinrodricks/FluentFTP/wiki/Enum-FtpHashAlgorithm) | FtpHashAlgorithm to be converted into string |

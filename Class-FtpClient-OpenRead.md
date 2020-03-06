@@ -35,7 +35,7 @@ IAsyncResult
 | Name | Type | Description |
 | ---- | ---- | ----------- |
 | path | [String](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.String 'System.String') | The full or relative path of the file |
-| type | [FluentFTP.FtpDataType](#T-FluentFTP-FtpDataType 'FluentFTP.FtpDataType') | ASCII/Binary |
+| type | [FtpDataType](https://github.com/robinrodricks/FluentFTP/wiki/Enum-FtpDataType) | ASCII/Binary |
 | callback | [AsyncCallback](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.AsyncCallback 'System.AsyncCallback') | Async Callback |
 | state | [Object](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Object 'System.Object') | State object |
 
@@ -77,7 +77,7 @@ IAsyncResult
 | Name | Type | Description |
 | ---- | ---- | ----------- |
 | path | [String](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.String 'System.String') | The full or relative path of the file |
-| type | [FluentFTP.FtpDataType](#T-FluentFTP-FtpDataType 'FluentFTP.FtpDataType') | ASCII/Binary |
+| type | [FtpDataType](https://github.com/robinrodricks/FluentFTP/wiki/Enum-FtpDataType) | ASCII/Binary |
 | restart | [Int64](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Int64 'System.Int64') | Resume location |
 | callback | [AsyncCallback](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.AsyncCallback 'System.AsyncCallback') | Async Callback |
 | state | [Object](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Object 'System.Object') | State object |
@@ -136,7 +136,7 @@ A stream for reading the file on the server
 | Name | Type | Description |
 | ---- | ---- | ----------- |
 | path | [String](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.String 'System.String') | The full or relative path of the file |
-| type | [FluentFTP.FtpDataType](#T-FluentFTP-FtpDataType 'FluentFTP.FtpDataType') | ASCII/Binary |
+| type | [FtpDataType](https://github.com/robinrodricks/FluentFTP/wiki/Enum-FtpDataType) | ASCII/Binary |
 
 
 
@@ -155,7 +155,7 @@ A stream for reading the file on the server
 | Name | Type | Description |
 | ---- | ---- | ----------- |
 | path | [String](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.String 'System.String') | The full or relative path of the file |
-| type | [FluentFTP.FtpDataType](#T-FluentFTP-FtpDataType 'FluentFTP.FtpDataType') | ASCII/Binary |
+| type | [FtpDataType](https://github.com/robinrodricks/FluentFTP/wiki/Enum-FtpDataType) | ASCII/Binary |
 | checkIfFileExists | [Boolean](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Boolean 'System.Boolean') | Only set this to false if you are SURE that the file does not exist. If true, it reads the file size and saves it into the stream length. |
 
 
@@ -175,7 +175,7 @@ A stream for reading the file on the server
 | Name | Type | Description |
 | ---- | ---- | ----------- |
 | path | [String](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.String 'System.String') | The full or relative path of the file |
-| type | [FluentFTP.FtpDataType](#T-FluentFTP-FtpDataType 'FluentFTP.FtpDataType') | ASCII/Binary |
+| type | [FtpDataType](https://github.com/robinrodricks/FluentFTP/wiki/Enum-FtpDataType) | ASCII/Binary |
 | restart | [Int64](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Int64 'System.Int64') | Resume location |
 
 
@@ -234,7 +234,7 @@ A stream for reading the file on the server
 | Name | Type | Description |
 | ---- | ---- | ----------- |
 | path | [String](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.String 'System.String') | The full or relative path of the file |
-| type | [FluentFTP.FtpDataType](#T-FluentFTP-FtpDataType 'FluentFTP.FtpDataType') | ASCII/Binary |
+| type | [FtpDataType](https://github.com/robinrodricks/FluentFTP/wiki/Enum-FtpDataType) | ASCII/Binary |
 | restart | [Int64](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Int64 'System.Int64') | Resume location |
 | checkIfFileExists | [Boolean](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Boolean 'System.Boolean') | Only set this to false if you are SURE that the file does not exist. If true, it reads the file size and saves it into the stream length. |
 
@@ -255,7 +255,7 @@ A stream for reading the file on the server
 | Name | Type | Description |
 | ---- | ---- | ----------- |
 | path | [String](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.String 'System.String') | The full or relative path of the file |
-| type | [FluentFTP.FtpDataType](#T-FluentFTP-FtpDataType 'FluentFTP.FtpDataType') | ASCII/Binary |
+| type | [FtpDataType](https://github.com/robinrodricks/FluentFTP/wiki/Enum-FtpDataType) | ASCII/Binary |
 | restart | [Int64](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Int64 'System.Int64') | Resume location |
 | checkIfFileExists | [Boolean](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Boolean 'System.Boolean') | Only set this to false if you are SURE that the file does not exist. If true, it reads the file size and saves it into the stream length. |
 | token | [CancellationToken](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:CancellationToken 'CancellationToken') | Cancellation Token |
@@ -277,7 +277,7 @@ A readable stream of the remote file
 | Name | Type | Description |
 | ---- | ---- | ----------- |
 | path | [String](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.String 'System.String') | The full or relative path of the file |
-| type | [FluentFTP.FtpDataType](#T-FluentFTP-FtpDataType 'FluentFTP.FtpDataType') | ASCII/Binary |
+| type | [FtpDataType](https://github.com/robinrodricks/FluentFTP/wiki/Enum-FtpDataType) | ASCII/Binary |
 | restart | [Int64](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Int64 'System.Int64') | Resume location |
 | token | [CancellationToken](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:CancellationToken 'CancellationToken') | Cancellation Token |
 
@@ -298,7 +298,7 @@ A readable stream of the remote file
 | Name | Type | Description |
 | ---- | ---- | ----------- |
 | path | [String](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.String 'System.String') | The full or relative path of the file |
-| type | [FluentFTP.FtpDataType](#T-FluentFTP-FtpDataType 'FluentFTP.FtpDataType') | ASCII/Binary |
+| type | [FtpDataType](https://github.com/robinrodricks/FluentFTP/wiki/Enum-FtpDataType) | ASCII/Binary |
 | token | [CancellationToken](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:CancellationToken 'CancellationToken') | Cancellation Token |
 
 

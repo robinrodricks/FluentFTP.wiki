@@ -11,7 +11,7 @@ A FTP client with a HTTP 1.1 proxy implementation
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| proxy | [FluentFTP.Proxy.ProxyInfo](#T-FluentFTP-Proxy-ProxyInfo 'FluentFTP.Proxy.ProxyInfo') | Proxy information |
+| proxy | [Proxy.ProxyInfo](#T-FluentFTP-Proxy-ProxyInfo 'FluentFTP.Proxy.ProxyInfo') | Proxy information |
 
 <a name='M-FluentFTP-Proxy-FtpClientHttp11Proxy-Connect-FluentFTP-FtpSocketStream-'></a>
 ### Connect(stream)
@@ -22,7 +22,7 @@ Connects to the server using an existing [FtpSocketStream](https://github.com/ro
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| stream | [FluentFTP.FtpSocketStream](https://github.com/robinrodricks/FluentFTP/wiki/Class-FtpSocketStream) | The existing socket stream |
+| stream | [FtpSocketStream](https://github.com/robinrodricks/FluentFTP/wiki/Class-FtpSocketStream) | The existing socket stream |
 
 <a name='M-FluentFTP-Proxy-FtpClientHttp11Proxy-Connect-FluentFTP-FtpSocketStream,System-String,System-Int32,FluentFTP-FtpIpVersion-'></a>
 ### Connect(stream,host,port,ipVersions)
@@ -33,10 +33,10 @@ Connects to the server using an existing [FtpSocketStream](https://github.com/ro
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| stream | [FluentFTP.FtpSocketStream](https://github.com/robinrodricks/FluentFTP/wiki/Class-FtpSocketStream) | The existing socket stream |
+| stream | [FtpSocketStream](https://github.com/robinrodricks/FluentFTP/wiki/Class-FtpSocketStream) | The existing socket stream |
 | host | [String](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.String 'System.String') | Host name |
 | port | [Int32](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Int32 'System.Int32') | Port number |
-| ipVersions | [FluentFTP.FtpIpVersion](#T-FluentFTP-FtpIpVersion 'FluentFTP.FtpIpVersion') | IP version to use |
+| ipVersions | [FtpIpVersion](https://github.com/robinrodricks/FluentFTP/wiki/Enum-FtpIpVersion) | IP version to use |
 
 <a name='M-FluentFTP-Proxy-FtpClientHttp11Proxy-ConnectAsync-FluentFTP-FtpSocketStream,System-Threading-CancellationToken-'></a>
 ### ConnectAsync(stream)
@@ -47,7 +47,7 @@ Connects to the server using an existing [FtpSocketStream](https://github.com/ro
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| stream | [FluentFTP.FtpSocketStream](https://github.com/robinrodricks/FluentFTP/wiki/Class-FtpSocketStream) | The existing socket stream |
+| stream | [FtpSocketStream](https://github.com/robinrodricks/FluentFTP/wiki/Class-FtpSocketStream) | The existing socket stream |
 
 <a name='M-FluentFTP-Proxy-FtpClientHttp11Proxy-ConnectAsync-FluentFTP-FtpSocketStream,System-String,System-Int32,FluentFTP-FtpIpVersion,System-Threading-CancellationToken-'></a>
 ### ConnectAsync(stream,host,port,ipVersions,token)
@@ -58,10 +58,10 @@ Connects to the server using an existing [FtpSocketStream](https://github.com/ro
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| stream | [FluentFTP.FtpSocketStream](https://github.com/robinrodricks/FluentFTP/wiki/Class-FtpSocketStream) | The existing socket stream |
+| stream | [FtpSocketStream](https://github.com/robinrodricks/FluentFTP/wiki/Class-FtpSocketStream) | The existing socket stream |
 | host | [String](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.String 'System.String') | Host name |
 | port | [Int32](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Int32 'System.Int32') | Port number |
-| ipVersions | [FluentFTP.FtpIpVersion](#T-FluentFTP-FtpIpVersion 'FluentFTP.FtpIpVersion') | IP version to use |
+| ipVersions | [FtpIpVersion](https://github.com/robinrodricks/FluentFTP/wiki/Enum-FtpIpVersion) | IP version to use |
 | token | [CancellationToken](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:CancellationToken 'CancellationToken') | IP version to use |
 
 <a name='M-FluentFTP-Proxy-FtpClientHttp11Proxy-Create'></a>
@@ -88,7 +88,7 @@ A FTP client with a HTTP 1.1 proxy implementation
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| proxy | [FluentFTP.Proxy.ProxyInfo](#T-FluentFTP-Proxy-ProxyInfo 'FluentFTP.Proxy.ProxyInfo') | Proxy information |
+| proxy | [Proxy.ProxyInfo](#T-FluentFTP-Proxy-ProxyInfo 'FluentFTP.Proxy.ProxyInfo') | Proxy information |
 
 <a name='P-FluentFTP-Proxy-FtpClientProxy-Proxy'></a>
 ### Proxy
@@ -104,7 +104,7 @@ Redefine connect for FtpClient : authentication on the Proxy
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| stream | [FluentFTP.FtpSocketStream](https://github.com/robinrodricks/FluentFTP/wiki/Class-FtpSocketStream) | The socket stream. |
+| stream | [FtpSocketStream](https://github.com/robinrodricks/FluentFTP/wiki/Class-FtpSocketStream) | The socket stream. |
 
 <a name='M-FluentFTP-Proxy-FtpClientProxy-ConnectAsync-FluentFTP-FtpSocketStream,System-Threading-CancellationToken-'></a>
 ### ConnectAsync(stream,token)
@@ -115,5 +115,5 @@ Redefine connect for FtpClient : authentication on the Proxy
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| stream | [FluentFTP.FtpSocketStream](https://github.com/robinrodricks/FluentFTP/wiki/Class-FtpSocketStream) | The socket stream. |
+| stream | [FtpSocketStream](https://github.com/robinrodricks/FluentFTP/wiki/Class-FtpSocketStream) | The socket stream. |
 | token | [CancellationToken](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:CancellationToken 'CancellationToken') | Cancellation token. |

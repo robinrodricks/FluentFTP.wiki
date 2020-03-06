@@ -1,4 +1,4 @@
-## FtpListItem
+﻿## FtpListItem
 
 Represents a file system object on the server
 

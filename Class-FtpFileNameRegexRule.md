@@ -1,4 +1,4 @@
-## FtpFileNameRegexRule
+﻿## FtpFileNameRegexRule
 
 Only accept files whose names match the given regular expression(s), or exclude files that match.
 

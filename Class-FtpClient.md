@@ -460,7 +460,7 @@ Disconnects a data stream
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| stream | [FluentFTP.FtpDataStream](https://github.com/robinrodricks/FluentFTP/wiki/Class-FtpDataStream) | The data stream to close |
+| stream | [FtpDataStream](https://github.com/robinrodricks/FluentFTP/wiki/Class-FtpDataStream) | The data stream to close |
 
 
 
@@ -511,8 +511,8 @@ attached to this object for validating SSL certificates
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| stream | [FluentFTP.FtpSocketStream](https://github.com/robinrodricks/FluentFTP/wiki/Class-FtpSocketStream) | The stream that fired the event |
-| e | [FluentFTP.FtpSslValidationEventArgs](#T-FluentFTP-FtpSslValidationEventArgs 'FluentFTP.FtpSslValidationEventArgs') | The event args used to validate the certificate |
+| stream | [FtpSocketStream](https://github.com/robinrodricks/FluentFTP/wiki/Class-FtpSocketStream) | The stream that fired the event |
+| e | [FtpSslValidationEventArgs](#T-FluentFTP-FtpSslValidationEventArgs 'FluentFTP.FtpSslValidationEventArgs') | The event args used to validate the certificate |
 
 
 <a name='M-FluentFTP-FtpClient-GetAbsolutePath-System-String-'></a>
@@ -562,7 +562,7 @@ so that new features can be supported
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| reply | [FluentFTP.FtpReply](https://github.com/robinrodricks/FluentFTP/wiki/Class-FtpReply) | The reply object from the FEAT command. The InfoMessages property will
+| reply | [FtpReply](https://github.com/robinrodricks/FluentFTP/wiki/Class-FtpReply) | The reply object from the FEAT command. The InfoMessages property will
 contain a list of the features the server supported delimited by a new line '\n' character. |
 
 
@@ -623,7 +623,7 @@ True if the feature was found, false otherwise
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| cap | [FluentFTP.FtpCapability](#T-FluentFTP-FtpCapability 'FluentFTP.FtpCapability') | The [FtpCapability](#T-FluentFTP-FtpCapability 'FluentFTP.FtpCapability') to check for |
+| cap | [FtpCapability](https://github.com/robinrodricks/FluentFTP/wiki/Enum-FtpCapability) | The [FtpCapability](https://github.com/robinrodricks/FluentFTP/wiki/Enum-FtpCapability) to check for |
 
 
 
@@ -644,7 +644,7 @@ Fires the SSL validation event
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| e | [FluentFTP.FtpSslValidationEventArgs](#T-FluentFTP-FtpSslValidationEventArgs 'FluentFTP.FtpSslValidationEventArgs') | Event Args |
+| e | [FtpSslValidationEventArgs](#T-FluentFTP-FtpSslValidationEventArgs 'FluentFTP.FtpSslValidationEventArgs') | Event Args |
 
 
 
@@ -697,7 +697,7 @@ Open a local port on the given ActivePort or a random port.
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| stream | [FluentFTP.FtpDataStream](https://github.com/robinrodricks/FluentFTP/wiki/Class-FtpDataStream) |  |
+| stream | [FtpDataStream](https://github.com/robinrodricks/FluentFTP/wiki/Class-FtpDataStream) |  |
 
 
 

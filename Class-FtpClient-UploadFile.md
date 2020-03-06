@@ -19,10 +19,10 @@ If true then the file was uploaded, false otherwise.
 | ---- | ---- | ----------- |
 | localPath | [String](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.String 'System.String') | The full or relative path to the file on the local file system |
 | remotePath | [String](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.String 'System.String') | The full or relative path to the file on the server |
-| existsMode | [FluentFTP.FtpRemoteExists](#T-FluentFTP-FtpRemoteExists 'FluentFTP.FtpRemoteExists') | What to do if the file already exists? Skip, overwrite or append? Set this to  [NoCheck](#F-FluentFTP-FtpRemoteExists-NoCheck 'FluentFTP.FtpRemoteExists.NoCheck') for fastest performance 
+| existsMode | [FtpRemoteExists](https://github.com/robinrodricks/FluentFTP/wiki/Enum-FtpRemoteExists) | What to do if the file already exists? Skip, overwrite or append? Set this to  [NoCheck](#F-FluentFTP-FtpRemoteExists-NoCheck 'FluentFTP.FtpRemoteExists.NoCheck') for fastest performance 
 but only if you are SURE that the files do not exist on the server. |
 | createRemoteDir | [Boolean](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Boolean 'System.Boolean') | Create the remote directory if it does not exist. Slows down upload due to additional checks required. |
-| verifyOptions | [FluentFTP.FtpVerify](#T-FluentFTP-FtpVerify 'FluentFTP.FtpVerify') | Sets if checksum verification is required for a successful upload and what to do if it fails verification (See Remarks) |
+| verifyOptions | [FtpVerify](https://github.com/robinrodricks/FluentFTP/wiki/Enum-FtpVerify) | Sets if checksum verification is required for a successful upload and what to do if it fails verification (See Remarks) |
 | progress | [Action{FluentFTP.FtpProgress}](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Action 'System.Action{FluentFTP.FtpProgress}') | Provide a callback to track download progress. |
 
 ##### Remarks
@@ -51,10 +51,10 @@ If true then the file was uploaded, false otherwise.
 | ---- | ---- | ----------- |
 | localPath | [String](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.String 'System.String') | The full or relative path to the file on the local file system |
 | remotePath | [String](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.String 'System.String') | The full or relative path to the file on the server |
-| existsMode | [FluentFTP.FtpRemoteExists](#T-FluentFTP-FtpRemoteExists 'FluentFTP.FtpRemoteExists') | What to do if the file already exists? Skip, overwrite or append? Set this to  [NoCheck](#F-FluentFTP-FtpRemoteExists-NoCheck 'FluentFTP.FtpRemoteExists.NoCheck') for fastest performance
+| existsMode | [FtpRemoteExists](https://github.com/robinrodricks/FluentFTP/wiki/Enum-FtpRemoteExists) | What to do if the file already exists? Skip, overwrite or append? Set this to  [NoCheck](#F-FluentFTP-FtpRemoteExists-NoCheck 'FluentFTP.FtpRemoteExists.NoCheck') for fastest performance
  but only if you are SURE that the files do not exist on the server. |
 | createRemoteDir | [Boolean](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Boolean 'System.Boolean') | Create the remote directory if it does not exist. Slows down upload due to additional checks required. |
-| verifyOptions | [FluentFTP.FtpVerify](#T-FluentFTP-FtpVerify 'FluentFTP.FtpVerify') | Sets if checksum verification is required for a successful upload and what to do if it fails verification (See Remarks) |
+| verifyOptions | [FtpVerify](https://github.com/robinrodricks/FluentFTP/wiki/Enum-FtpVerify) | Sets if checksum verification is required for a successful upload and what to do if it fails verification (See Remarks) |
 | token | [IProgress{FluentFTP.FtpProgress}](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.IProgress 'System.IProgress{FluentFTP.FtpProgress}') | The token that can be used to cancel the entire process. |
 | progress | [CancellationToken](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:CancellationToken 'CancellationToken') | Provide an implementation of IProgress to track upload progress. |
 

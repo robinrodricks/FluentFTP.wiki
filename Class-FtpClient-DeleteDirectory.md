@@ -34,7 +34,7 @@ IAsyncResult
 | Name | Type | Description |
 | ---- | ---- | ----------- |
 | path | [String](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.String 'System.String') | The full or relative path of the directory to delete |
-| options | [FluentFTP.FtpListOption](#T-FluentFTP-FtpListOption 'FluentFTP.FtpListOption') | Useful to delete hidden files or dot-files. |
+| options | [FtpListOption](https://github.com/robinrodricks/FluentFTP/wiki/Enum-FtpListOption) | Useful to delete hidden files or dot-files. |
 | callback | [AsyncCallback](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.AsyncCallback 'System.AsyncCallback') | Async callback |
 | state | [Object](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Object 'System.Object') | State object |
 
@@ -81,7 +81,7 @@ Deletes the specified directory and all its contents.
 | Name | Type | Description |
 | ---- | ---- | ----------- |
 | path | [String](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.String 'System.String') | The full or relative path of the directory to delete |
-| options | [FluentFTP.FtpListOption](#T-FluentFTP-FtpListOption 'FluentFTP.FtpListOption') | Useful to delete hidden files or dot-files. |
+| options | [FtpListOption](https://github.com/robinrodricks/FluentFTP/wiki/Enum-FtpListOption) | Useful to delete hidden files or dot-files. |
 
 
 
@@ -111,5 +111,5 @@ Asynchronously removes a directory and all its contents.
 | Name | Type | Description |
 | ---- | ---- | ----------- |
 | path | [String](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.String 'System.String') | The full or relative path of the directory to delete |
-| options | [FluentFTP.FtpListOption](#T-FluentFTP-FtpListOption 'FluentFTP.FtpListOption') | Useful to delete hidden files or dot-files. |
+| options | [FtpListOption](https://github.com/robinrodricks/FluentFTP/wiki/Enum-FtpListOption) | Useful to delete hidden files or dot-files. |
 | token | [CancellationToken](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:CancellationToken 'CancellationToken') | Cancellation Token |

@@ -1,4 +1,4 @@
-## FtpClientBlueCoatProxy
+﻿## FtpClientBlueCoatProxy
 
 A FTP client with a user@host proxy identification, that works with Blue Coat FTP Service servers.
 
@@ -14,7 +14,7 @@ A FTP client with a user@host proxy identification.
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| proxy | [FluentFTP.Proxy.ProxyInfo](#T-FluentFTP-Proxy-ProxyInfo 'FluentFTP.Proxy.ProxyInfo') | Proxy information |
+| proxy | [Proxy.ProxyInfo](#T-FluentFTP-Proxy-ProxyInfo 'FluentFTP.Proxy.ProxyInfo') | Proxy information |
 
 <a name='M-FluentFTP-Proxy-FtpClientBlueCoatProxy-Create'></a>
 ### Create()

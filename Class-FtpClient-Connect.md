@@ -59,7 +59,7 @@ Connect to the FTP server. Overwritten in proxy classes.
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| stream | [FluentFTP.FtpSocketStream](https://github.com/robinrodricks/FluentFTP/wiki/Class-FtpSocketStream) |  |
+| stream | [FtpSocketStream](https://github.com/robinrodricks/FluentFTP/wiki/Class-FtpSocketStream) |  |
 
 
 
@@ -141,7 +141,7 @@ Connect to the FTP server. Overwritten in proxy classes.
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| stream | [FluentFTP.FtpSocketStream](https://github.com/robinrodricks/FluentFTP/wiki/Class-FtpSocketStream) |  |
+| stream | [FtpSocketStream](https://github.com/robinrodricks/FluentFTP/wiki/Class-FtpSocketStream) |  |
 | token | [CancellationToken](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:CancellationToken 'CancellationToken') |  |
 
 

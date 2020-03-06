@@ -11,11 +11,11 @@ High-level API that takes care of various edge cases internally.
 | Name | Type | Description |
 | ---- | ---- | ----------- |
 | sourcePath | [String](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.String 'System.String') | The full or relative path to the file on the source FTP Server |
-| remoteClient | [FluentFTP.FtpClient](https://github.com/robinrodricks/FluentFTP/wiki/Class-FtpClient) | Valid FTP connection to the destination FTP Server |
+| remoteClient | [FtpClient](https://github.com/robinrodricks/FluentFTP/wiki/Class-FtpClient) | Valid FTP connection to the destination FTP Server |
 | remotePath | [String](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.String 'System.String') | The full or relative path to destination file on the remote FTP Server |
 | createRemoteDir | [Boolean](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Boolean 'System.Boolean') | Indicates if the folder should be created on the remote FTP Server |
-| existsMode | [FluentFTP.FtpRemoteExists](#T-FluentFTP-FtpRemoteExists 'FluentFTP.FtpRemoteExists') | If the file exists on disk, should we skip it, resume the download or restart the download? |
-| verifyOptions | [FluentFTP.FtpVerify](#T-FluentFTP-FtpVerify 'FluentFTP.FtpVerify') | Sets if checksum verification is required for a successful download and what to do if it fails verification (See Remarks) |
+| existsMode | [FtpRemoteExists](https://github.com/robinrodricks/FluentFTP/wiki/Enum-FtpRemoteExists) | If the file exists on disk, should we skip it, resume the download or restart the download? |
+| verifyOptions | [FtpVerify](https://github.com/robinrodricks/FluentFTP/wiki/Enum-FtpVerify) | Sets if checksum verification is required for a successful download and what to do if it fails verification (See Remarks) |
 | progress | [Action{FluentFTP.FtpProgress}](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Action 'System.Action{FluentFTP.FtpProgress}') | Provide a callback to track download progress. |
 
 ##### Remarks
@@ -38,13 +38,13 @@ High-level API that takes care of various edge cases internally.
 | Name | Type | Description |
 | ---- | ---- | ----------- |
 | sourcePath | [String](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.String 'System.String') | The full or relative path to the file on the source FTP Server |
-| remoteClient | [FluentFTP.FtpClient](https://github.com/robinrodricks/FluentFTP/wiki/Class-FtpClient) | Valid FTP connection to the destination FTP Server |
+| remoteClient | [FtpClient](https://github.com/robinrodricks/FluentFTP/wiki/Class-FtpClient) | Valid FTP connection to the destination FTP Server |
 | remotePath | [String](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.String 'System.String') | The full or relative path to destination file on the remote FTP Server |
 | createRemoteDir | [Boolean](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Boolean 'System.Boolean') | Indicates if the folder should be created on the remote FTP Server |
-| existsMode | [FluentFTP.FtpRemoteExists](#T-FluentFTP-FtpRemoteExists 'FluentFTP.FtpRemoteExists') | If the file exists on disk, should we skip it, resume the download or restart the download? |
-| verifyOptions | [FluentFTP.FtpVerify](#T-FluentFTP-FtpVerify 'FluentFTP.FtpVerify') | Sets if checksum verification is required for a successful download and what to do if it fails verification (See Remarks) |
+| existsMode | [FtpRemoteExists](https://github.com/robinrodricks/FluentFTP/wiki/Enum-FtpRemoteExists) | If the file exists on disk, should we skip it, resume the download or restart the download? |
+| verifyOptions | [FtpVerify](https://github.com/robinrodricks/FluentFTP/wiki/Enum-FtpVerify) | Sets if checksum verification is required for a successful download and what to do if it fails verification (See Remarks) |
 | progress | [IProgress{FluentFTP.FtpProgress}](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.IProgress 'System.IProgress{FluentFTP.FtpProgress}') | Provide a callback to track download progress. |
-| token | [FluentFTP.FtpProgress](https://github.com/robinrodricks/FluentFTP/wiki/Class-FtpProgress) | The token that can be used to cancel the entire process |
+| token | [FtpProgress](https://github.com/robinrodricks/FluentFTP/wiki/Class-FtpProgress) | The token that can be used to cancel the entire process |
 
 ##### Remarks
 

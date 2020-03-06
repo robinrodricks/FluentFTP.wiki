@@ -58,7 +58,7 @@ Adds a custom parser
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| parser | [FluentFTP.FtpListParser.Parser](#T-FluentFTP-FtpListParser-Parser 'FluentFTP.FtpListParser.Parser') | The parser delegate to add |
+| parser | [FtpListParser.Parser](#T-FluentFTP-FtpListParser-Parser 'FluentFTP.FtpListParser.Parser') | The parser delegate to add |
 
 <a name='M-FluentFTP-FtpListParser-ClearParsers'></a>
 ### ClearParsers()
@@ -113,7 +113,7 @@ Removes the specified parser
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| parser | [FluentFTP.FtpListParser.Parser](#T-FluentFTP-FtpListParser-Parser 'FluentFTP.FtpListParser.Parser') | The parser delegate to remove |
+| parser | [FtpListParser.Parser](#T-FluentFTP-FtpListParser-Parser 'FluentFTP.FtpListParser.Parser') | The parser delegate to remove |
 
 <a name='M-FluentFTP-FtpListParser-ValidateParser-System-String[]-'></a>
 ### ValidateParser()

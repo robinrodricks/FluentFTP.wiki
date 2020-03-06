@@ -71,7 +71,7 @@ IAsyncResult
 | Name | Type | Description |
 | ---- | ---- | ----------- |
 | path | [String](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.String 'System.String') | The path to list |
-| options | [FluentFTP.FtpListOption](https://github.com/robinrodricks/FluentFTP/wiki/Enum-FtpListOption) | Options that dictate how the list operation is performed |
+| options | [FtpListOption](https://github.com/robinrodricks/FluentFTP/wiki/Enum-FtpListOption) | Options that dictate how the list operation is performed |
 | callback | [AsyncCallback](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.AsyncCallback 'System.AsyncCallback') | AsyncCallback method |
 | state | [Object](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Object 'System.Object') | State object |
 
@@ -159,7 +159,7 @@ An array of FtpListItem objects
 | Name | Type | Description |
 | ---- | ---- | ----------- |
 | path | [String](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.String 'System.String') | The path of the directory to list |
-| options | [FluentFTP.FtpListOption](https://github.com/robinrodricks/FluentFTP/wiki/Enum-FtpListOption) | Options that dictate how a list is performed and what information is gathered. |
+| options | [FtpListOption](https://github.com/robinrodricks/FluentFTP/wiki/Enum-FtpListOption) | Options that dictate how a list is performed and what information is gathered. |
 
 ##### Remarks
 
@@ -185,7 +185,7 @@ An array of items retrieved in the listing
 | Name | Type | Description |
 | ---- | ---- | ----------- |
 | path | [String](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.String 'System.String') | The path to list |
-| options | [FluentFTP.FtpListOption](https://github.com/robinrodricks/FluentFTP/wiki/Enum-FtpListOption) | Options that dictate how the list operation is performed |
+| options | [FtpListOption](https://github.com/robinrodricks/FluentFTP/wiki/Enum-FtpListOption) | Options that dictate how the list operation is performed |
 | token | [CancellationToken](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:CancellationToken 'CancellationToken') | Cancellation Token |
 
 ##### Remarks

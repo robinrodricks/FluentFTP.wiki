@@ -19,9 +19,9 @@ The count of how many files were downloaded successfully. When existing files ar
 | ---- | ---- | ----------- |
 | localDir | [String](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.String 'System.String') | The full or relative path to the directory that files will be downloaded into. |
 | remotePaths | [Collections.Generic.IEnumerable{System.String}](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Collections.Generic.IEnumerable 'System.Collections.Generic.IEnumerable{System.String}') | The full or relative paths to the files on the server |
-| existsMode | [FluentFTP.FtpLocalExists](#T-FluentFTP-FtpLocalExists 'FluentFTP.FtpLocalExists') | If the file exists on disk, should we skip it, resume the download or restart the download? |
-| verifyOptions | [FluentFTP.FtpVerify](#T-FluentFTP-FtpVerify 'FluentFTP.FtpVerify') | Sets if checksum verification is required for a successful download and what to do if it fails verification (See Remarks) |
-| errorHandling | [FluentFTP.FtpError](#T-FluentFTP-FtpError 'FluentFTP.FtpError') | Used to determine how errors are handled |
+| existsMode | [FtpLocalExists](https://github.com/robinrodricks/FluentFTP/wiki/Enum-FtpLocalExists) | If the file exists on disk, should we skip it, resume the download or restart the download? |
+| verifyOptions | [FtpVerify](https://github.com/robinrodricks/FluentFTP/wiki/Enum-FtpVerify) | Sets if checksum verification is required for a successful download and what to do if it fails verification (See Remarks) |
+| errorHandling | [FtpError](https://github.com/robinrodricks/FluentFTP/wiki/Enum-FtpError) | Used to determine how errors are handled |
 
 ##### Remarks
 
@@ -52,9 +52,9 @@ The count of how many files were downloaded successfully. When existing files ar
 | ---- | ---- | ----------- |
 | localDir | [String](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.String 'System.String') | The full or relative path to the directory that files will be downloaded. |
 | remotePaths | [Collections.Generic.IEnumerable{System.String}](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Collections.Generic.IEnumerable 'System.Collections.Generic.IEnumerable{System.String}') | The full or relative paths to the files on the server |
-| existsMode | [FluentFTP.FtpLocalExists](#T-FluentFTP-FtpLocalExists 'FluentFTP.FtpLocalExists') | Overwrite if you want the local file to be overwritten if it already exists. Append will also create a new file if it dosen't exists |
-| verifyOptions | [FluentFTP.FtpVerify](#T-FluentFTP-FtpVerify 'FluentFTP.FtpVerify') | Sets if checksum verification is required for a successful download and what to do if it fails verification (See Remarks) |
-| errorHandling | [FluentFTP.FtpError](#T-FluentFTP-FtpError 'FluentFTP.FtpError') | Used to determine how errors are handled |
+| existsMode | [FtpLocalExists](https://github.com/robinrodricks/FluentFTP/wiki/Enum-FtpLocalExists) | Overwrite if you want the local file to be overwritten if it already exists. Append will also create a new file if it dosen't exists |
+| verifyOptions | [FtpVerify](https://github.com/robinrodricks/FluentFTP/wiki/Enum-FtpVerify) | Sets if checksum verification is required for a successful download and what to do if it fails verification (See Remarks) |
+| errorHandling | [FtpError](https://github.com/robinrodricks/FluentFTP/wiki/Enum-FtpError) | Used to determine how errors are handled |
 | token | [CancellationToken](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:CancellationToken 'CancellationToken') | The token that can be used to cancel the entire process |
 
 ##### Remarks

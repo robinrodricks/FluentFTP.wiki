@@ -35,7 +35,7 @@ IAsyncResult
 | Name | Type | Description |
 | ---- | ---- | ----------- |
 | path | [String](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.String 'System.String') | Full or relative path of the file |
-| type | [FluentFTP.FtpDataType](#T-FluentFTP-FtpDataType 'FluentFTP.FtpDataType') | ASCII/Binary |
+| type | [FtpDataType](https://github.com/robinrodricks/FluentFTP/wiki/Enum-FtpDataType) | ASCII/Binary |
 | callback | [AsyncCallback](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.AsyncCallback 'System.AsyncCallback') | Async callback |
 | state | [Object](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Object 'System.Object') | State object |
 
@@ -93,7 +93,7 @@ A stream for writing to the file on the server
 | Name | Type | Description |
 | ---- | ---- | ----------- |
 | path | [String](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.String 'System.String') | Full or relative path of the file |
-| type | [FluentFTP.FtpDataType](#T-FluentFTP-FtpDataType 'FluentFTP.FtpDataType') | ASCII/Binary |
+| type | [FtpDataType](https://github.com/robinrodricks/FluentFTP/wiki/Enum-FtpDataType) | ASCII/Binary |
 
 
 
@@ -112,7 +112,7 @@ A stream for writing to the file on the server
 | Name | Type | Description |
 | ---- | ---- | ----------- |
 | path | [String](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.String 'System.String') | Full or relative path of the file |
-| type | [FluentFTP.FtpDataType](#T-FluentFTP-FtpDataType 'FluentFTP.FtpDataType') | ASCII/Binary |
+| type | [FtpDataType](https://github.com/robinrodricks/FluentFTP/wiki/Enum-FtpDataType) | ASCII/Binary |
 | checkIfFileExists | [Boolean](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Boolean 'System.Boolean') | Only set this to false if you are SURE that the file does not exist. If true, it reads the file size and saves it into the stream length. |
 
 
@@ -132,7 +132,7 @@ A stream for writing to the file on the server
 | Name | Type | Description |
 | ---- | ---- | ----------- |
 | path | [String](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.String 'System.String') | Full or relative path of the file |
-| type | [FluentFTP.FtpDataType](#T-FluentFTP-FtpDataType 'FluentFTP.FtpDataType') | ASCII/Binary |
+| type | [FtpDataType](https://github.com/robinrodricks/FluentFTP/wiki/Enum-FtpDataType) | ASCII/Binary |
 | checkIfFileExists | [Boolean](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Boolean 'System.Boolean') | Only set this to false if you are SURE that the file does not exist. If true, it reads the file size and saves it into the stream length. |
 | token | [CancellationToken](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:CancellationToken 'CancellationToken') | Cancellation Token |
 
@@ -153,7 +153,7 @@ A stream for writing to the file on the server
 | Name | Type | Description |
 | ---- | ---- | ----------- |
 | path | [String](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.String 'System.String') | Full or relative path of the file |
-| type | [FluentFTP.FtpDataType](#T-FluentFTP-FtpDataType 'FluentFTP.FtpDataType') | ASCII/Binary |
+| type | [FtpDataType](https://github.com/robinrodricks/FluentFTP/wiki/Enum-FtpDataType) | ASCII/Binary |
 | token | [CancellationToken](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:CancellationToken 'CancellationToken') | Cancellation Token |
 
 

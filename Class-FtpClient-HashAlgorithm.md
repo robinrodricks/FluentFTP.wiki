@@ -45,7 +45,7 @@ Ends a call to [BeginGetHashAlgorithm](#M-FluentFTP-FtpClient-BeginGetHashAlgori
 
 ##### Returns
 
-The [FtpHashAlgorithm](#T-FluentFTP-FtpHashAlgorithm 'FluentFTP.FtpHashAlgorithm') flag or [NONE](#F-FluentFTP-FtpHashAlgorithm-NONE 'FluentFTP.FtpHashAlgorithm.NONE') if there was a problem.
+The [FtpHashAlgorithm](https://github.com/robinrodricks/FluentFTP/wiki/Enum-FtpHashAlgorithm) flag or [NONE](#F-FluentFTP-FtpHashAlgorithm-NONE 'FluentFTP.FtpHashAlgorithm.NONE') if there was a problem.
 
 ##### Parameters
 
@@ -70,7 +70,7 @@ IAsyncResult
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| type | [FluentFTP.FtpHashAlgorithm](#T-FluentFTP-FtpHashAlgorithm 'FluentFTP.FtpHashAlgorithm') | Hash algorithm to use |
+| type | [FtpHashAlgorithm](https://github.com/robinrodricks/FluentFTP/wiki/Enum-FtpHashAlgorithm) | Hash algorithm to use |
 | callback | [AsyncCallback](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.AsyncCallback 'System.AsyncCallback') | Async Callback |
 | state | [Object](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Object 'System.Object') | State object |
 
@@ -95,7 +95,7 @@ Gets the currently selected hash algorithm for the HASH command.
 
 ##### Returns
 
-The [FtpHashAlgorithm](#T-FluentFTP-FtpHashAlgorithm 'FluentFTP.FtpHashAlgorithm') flag or [NONE](#F-FluentFTP-FtpHashAlgorithm-NONE 'FluentFTP.FtpHashAlgorithm.NONE') if there was a problem.
+The [FtpHashAlgorithm](https://github.com/robinrodricks/FluentFTP/wiki/Enum-FtpHashAlgorithm) flag or [NONE](#F-FluentFTP-FtpHashAlgorithm-NONE 'FluentFTP.FtpHashAlgorithm.NONE') if there was a problem.
 
 ##### Remarks
 
@@ -111,7 +111,7 @@ Gets the currently selected hash algorithm for the HASH command asynchronously.
 
 ##### Returns
 
-The [FtpHashAlgorithm](#T-FluentFTP-FtpHashAlgorithm 'FluentFTP.FtpHashAlgorithm') flag or [NONE](#F-FluentFTP-FtpHashAlgorithm-NONE 'FluentFTP.FtpHashAlgorithm.NONE') if there was a problem.
+The [FtpHashAlgorithm](https://github.com/robinrodricks/FluentFTP/wiki/Enum-FtpHashAlgorithm) flag or [NONE](#F-FluentFTP-FtpHashAlgorithm-NONE 'FluentFTP.FtpHashAlgorithm.NONE') if there was a problem.
 
 ##### Remarks
 
@@ -132,7 +132,7 @@ Sets the hash algorithm on the server to use for the HASH command.
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| type | [FluentFTP.FtpHashAlgorithm](#T-FluentFTP-FtpHashAlgorithm 'FluentFTP.FtpHashAlgorithm') | Hash Algorithm |
+| type | [FtpHashAlgorithm](https://github.com/robinrodricks/FluentFTP/wiki/Enum-FtpHashAlgorithm) | Hash Algorithm |
 
 ##### Exceptions
 
@@ -162,7 +162,7 @@ Sets the hash algorithm on the server to be used with the HASH command asynchron
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| type | [FluentFTP.FtpHashAlgorithm](#T-FluentFTP-FtpHashAlgorithm 'FluentFTP.FtpHashAlgorithm') | Hash algorithm to use |
+| type | [FtpHashAlgorithm](https://github.com/robinrodricks/FluentFTP/wiki/Enum-FtpHashAlgorithm) | Hash algorithm to use |
 
 ##### Exceptions
 

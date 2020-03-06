@@ -70,9 +70,9 @@ Throws FtpCommandException if there is an issue.
 | Name | Type | Description |
 | ---- | ---- | ----------- |
 | path | [String](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.String 'System.String') | The full or relative path to the item |
-| owner | [FluentFTP.FtpPermission](#T-FluentFTP-FtpPermission 'FluentFTP.FtpPermission') | The owner permissions |
-| group | [FluentFTP.FtpPermission](#T-FluentFTP-FtpPermission 'FluentFTP.FtpPermission') | The group permissions |
-| other | [FluentFTP.FtpPermission](#T-FluentFTP-FtpPermission 'FluentFTP.FtpPermission') | The other permissions |
+| owner | [FtpPermission](https://github.com/robinrodricks/FluentFTP/wiki/Enum-FtpPermission) | The owner permissions |
+| group | [FtpPermission](https://github.com/robinrodricks/FluentFTP/wiki/Enum-FtpPermission) | The group permissions |
+| other | [FtpPermission](https://github.com/robinrodricks/FluentFTP/wiki/Enum-FtpPermission) | The other permissions |
 
 
 
@@ -111,7 +111,7 @@ Throws FtpCommandException if there is an issue.
 | Name | Type | Description |
 | ---- | ---- | ----------- |
 | path | [String](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.String 'System.String') | The full or relative path to the item |
-| owner | [FluentFTP.FtpPermission](#T-FluentFTP-FtpPermission 'FluentFTP.FtpPermission') | The owner permissions |
-| group | [FluentFTP.FtpPermission](#T-FluentFTP-FtpPermission 'FluentFTP.FtpPermission') | The group permissions |
-| other | [FluentFTP.FtpPermission](#T-FluentFTP-FtpPermission 'FluentFTP.FtpPermission') | The other permissions |
+| owner | [FtpPermission](https://github.com/robinrodricks/FluentFTP/wiki/Enum-FtpPermission) | The owner permissions |
+| group | [FtpPermission](https://github.com/robinrodricks/FluentFTP/wiki/Enum-FtpPermission) | The group permissions |
+| other | [FtpPermission](https://github.com/robinrodricks/FluentFTP/wiki/Enum-FtpPermission) | The other permissions |
 | token | [CancellationToken](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:CancellationToken 'CancellationToken') | Cancellation Token |

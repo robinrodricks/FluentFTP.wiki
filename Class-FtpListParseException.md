@@ -1,4 +1,4 @@
-## FtpListParseException
+﻿## FtpListParseException
 
 This exception is thrown by FtpListParser.
 

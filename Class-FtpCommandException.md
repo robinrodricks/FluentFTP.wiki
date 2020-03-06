@@ -23,7 +23,7 @@ Initializes a new instance of a FtpResponseException
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| reply | [FluentFTP.FtpReply](https://github.com/robinrodricks/FluentFTP/wiki/Class-FtpReply) | The FtpReply to build the exception from |
+| reply | [FtpReply](https://github.com/robinrodricks/FluentFTP/wiki/Class-FtpReply) | The FtpReply to build the exception from |
 
 <a name='M-FluentFTP-FtpCommandException-#ctor-System-Runtime-Serialization-SerializationInfo,System-Runtime-Serialization-StreamingContext-'></a>
 ### #ctor()

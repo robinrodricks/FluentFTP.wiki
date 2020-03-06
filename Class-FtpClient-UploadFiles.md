@@ -21,11 +21,11 @@ The count of how many files were uploaded successfully. Affected when files are 
 | ---- | ---- | ----------- |
 | localPaths | [Collections.Generic.IEnumerable{System.String}](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Collections.Generic.IEnumerable 'System.Collections.Generic.IEnumerable{System.String}') | The full or relative paths to the files on the local file system. Files can be from multiple folders. |
 | remoteDir | [String](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.String 'System.String') | The full or relative path to the directory that files will be uploaded on the server |
-| existsMode | [FluentFTP.FtpRemoteExists](#T-FluentFTP-FtpRemoteExists 'FluentFTP.FtpRemoteExists') | What to do if the file already exists? Skip, overwrite or append? Set this to [NoCheck](#F-FluentFTP-FtpRemoteExists-NoCheck 'FluentFTP.FtpRemoteExists.NoCheck') for fastest performance,
+| existsMode | [FtpRemoteExists](https://github.com/robinrodricks/FluentFTP/wiki/Enum-FtpRemoteExists) | What to do if the file already exists? Skip, overwrite or append? Set this to [NoCheck](#F-FluentFTP-FtpRemoteExists-NoCheck 'FluentFTP.FtpRemoteExists.NoCheck') for fastest performance,
  but only if you are SURE that the files do not exist on the server. |
 | createRemoteDir | [Boolean](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Boolean 'System.Boolean') | Create the remote directory if it does not exist. |
-| verifyOptions | [FluentFTP.FtpVerify](#T-FluentFTP-FtpVerify 'FluentFTP.FtpVerify') | Sets if checksum verification is required for a successful upload and what to do if it fails verification (See Remarks) |
-| errorHandling | [FluentFTP.FtpError](#T-FluentFTP-FtpError 'FluentFTP.FtpError') | Used to determine how errors are handled |
+| verifyOptions | [FtpVerify](https://github.com/robinrodricks/FluentFTP/wiki/Enum-FtpVerify) | Sets if checksum verification is required for a successful upload and what to do if it fails verification (See Remarks) |
+| errorHandling | [FtpError](https://github.com/robinrodricks/FluentFTP/wiki/Enum-FtpError) | Used to determine how errors are handled |
 
 ##### Remarks
 
@@ -57,10 +57,10 @@ The count of how many files were downloaded successfully. When existing files ar
 | ---- | ---- | ----------- |
 | localFiles | [Collections.Generic.IEnumerable{System.IO.FileInfo}](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Collections.Generic.IEnumerable 'System.Collections.Generic.IEnumerable{System.IO.FileInfo}') | Files to be uploaded |
 | remoteDir | [String](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.String 'System.String') | The full or relative path to the directory that files will be uploaded on the server |
-| existsMode | [FluentFTP.FtpRemoteExists](#T-FluentFTP-FtpRemoteExists 'FluentFTP.FtpRemoteExists') | What to do if the file already exists? Skip, overwrite or append? Set this to FtpExists.None for fastest performance but only if you are SURE that the files do not exist on the server. |
+| existsMode | [FtpRemoteExists](https://github.com/robinrodricks/FluentFTP/wiki/Enum-FtpRemoteExists) | What to do if the file already exists? Skip, overwrite or append? Set this to FtpExists.None for fastest performance but only if you are SURE that the files do not exist on the server. |
 | createRemoteDir | [Boolean](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Boolean 'System.Boolean') | Create the remote directory if it does not exist. |
-| verifyOptions | [FluentFTP.FtpVerify](#T-FluentFTP-FtpVerify 'FluentFTP.FtpVerify') | Sets if checksum verification is required for a successful upload and what to do if it fails verification (See Remarks) |
-| errorHandling | [FluentFTP.FtpError](#T-FluentFTP-FtpError 'FluentFTP.FtpError') | Used to determine how errors are handled |
+| verifyOptions | [FtpVerify](https://github.com/robinrodricks/FluentFTP/wiki/Enum-FtpVerify) | Sets if checksum verification is required for a successful upload and what to do if it fails verification (See Remarks) |
+| errorHandling | [FtpError](https://github.com/robinrodricks/FluentFTP/wiki/Enum-FtpError) | Used to determine how errors are handled |
 
 ##### Remarks
 
@@ -92,10 +92,10 @@ The count of how many files were uploaded successfully. Affected when files are 
 | ---- | ---- | ----------- |
 | localPaths | [Collections.Generic.IEnumerable{System.String}](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Collections.Generic.IEnumerable 'System.Collections.Generic.IEnumerable{System.String}') | The full or relative paths to the files on the local file system. Files can be from multiple folders. |
 | remoteDir | [String](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.String 'System.String') | The full or relative path to the directory that files will be uploaded on the server |
-| existsMode | [FluentFTP.FtpRemoteExists](#T-FluentFTP-FtpRemoteExists 'FluentFTP.FtpRemoteExists') | What to do if the file already exists? Skip, overwrite or append? Set this to FtpExists.None for fastest performance but only if you are SURE that the files do not exist on the server. |
+| existsMode | [FtpRemoteExists](https://github.com/robinrodricks/FluentFTP/wiki/Enum-FtpRemoteExists) | What to do if the file already exists? Skip, overwrite or append? Set this to FtpExists.None for fastest performance but only if you are SURE that the files do not exist on the server. |
 | createRemoteDir | [Boolean](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Boolean 'System.Boolean') | Create the remote directory if it does not exist. |
-| verifyOptions | [FluentFTP.FtpVerify](#T-FluentFTP-FtpVerify 'FluentFTP.FtpVerify') | Sets if checksum verification is required for a successful upload and what to do if it fails verification (See Remarks) |
-| errorHandling | [FluentFTP.FtpError](#T-FluentFTP-FtpError 'FluentFTP.FtpError') | Used to determine how errors are handled |
+| verifyOptions | [FtpVerify](https://github.com/robinrodricks/FluentFTP/wiki/Enum-FtpVerify) | Sets if checksum verification is required for a successful upload and what to do if it fails verification (See Remarks) |
+| errorHandling | [FtpError](https://github.com/robinrodricks/FluentFTP/wiki/Enum-FtpError) | Used to determine how errors are handled |
 | token | [CancellationToken](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:CancellationToken 'CancellationToken') | The token that can be used to cancel the entire process |
 
 ##### Remarks

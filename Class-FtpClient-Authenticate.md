@@ -18,7 +18,7 @@ a FTP proxy.
 
 | Name | Description |
 | ---- | ----------- |
-| [FluentFTP.FtpAuthenticationException](https://github.com/robinrodricks/FluentFTP/wiki/Class-FtpAuthenticationException) | On authentication failures |
+| [FtpAuthenticationException](https://github.com/robinrodricks/FluentFTP/wiki/Class-FtpAuthenticationException) | On authentication failures |
 
 ##### Remarks
 
@@ -42,7 +42,7 @@ a FTP proxy.
 
 | Name | Description |
 | ---- | ----------- |
-| [FluentFTP.FtpAuthenticationException](https://github.com/robinrodricks/FluentFTP/wiki/Class-FtpAuthenticationException) | On authentication failures |
+| [FtpAuthenticationException](https://github.com/robinrodricks/FluentFTP/wiki/Class-FtpAuthenticationException) | On authentication failures |
 
 ##### Remarks
 

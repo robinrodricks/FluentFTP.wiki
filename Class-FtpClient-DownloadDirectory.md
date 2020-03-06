@@ -24,9 +24,9 @@ Returns a blank list if nothing was transfered. Never returns null.
 | ---- | ---- | ----------- |
 | localFolder | [String](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.String 'System.String') | The full path of the local folder on disk to download into. It is created if it does not exist. |
 | remoteFolder | [String](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.String 'System.String') | The full path of the remote FTP folder that you want to download. If it does not exist, an empty result list is returned. |
-| mode | [FluentFTP.FtpFolderSyncMode](#T-FluentFTP-FtpFolderSyncMode 'FluentFTP.FtpFolderSyncMode') | Mirror or Update mode, as explained above |
-| existsMode | [FluentFTP.FtpLocalExists](#T-FluentFTP-FtpLocalExists 'FluentFTP.FtpLocalExists') | If the file exists on disk, should we skip it, resume the download or restart the download? |
-| verifyOptions | [FluentFTP.FtpVerify](#T-FluentFTP-FtpVerify 'FluentFTP.FtpVerify') | Sets if checksum verification is required for a successful download and what to do if it fails verification (See Remarks) |
+| mode | [FtpFolderSyncMode](https://github.com/robinrodricks/FluentFTP/wiki/Enum-FtpFolderSyncMode) | Mirror or Update mode, as explained above |
+| existsMode | [FtpLocalExists](https://github.com/robinrodricks/FluentFTP/wiki/Enum-FtpLocalExists) | If the file exists on disk, should we skip it, resume the download or restart the download? |
+| verifyOptions | [FtpVerify](https://github.com/robinrodricks/FluentFTP/wiki/Enum-FtpVerify) | Sets if checksum verification is required for a successful download and what to do if it fails verification (See Remarks) |
 | rules | [List{FtpRule}](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:List 'List{FtpRule}') | Only files and folders that pass all these rules are downloaded, and the files that don't pass are skipped. In the Mirror mode, the files that fail the rules are also deleted from the local folder. |
 | progress | [Action{FluentFTP.FtpProgress}](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Action 'System.Action{FluentFTP.FtpProgress}') | Provide a callback to track download progress. |
 
@@ -63,9 +63,9 @@ Returns a blank list if nothing was transfered. Never returns null.
 | ---- | ---- | ----------- |
 | localFolder | [String](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.String 'System.String') | The full path of the local folder on disk to download into. It is created if it does not exist. |
 | remoteFolder | [String](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.String 'System.String') | The full path of the remote FTP folder that you want to download. If it does not exist, an empty result list is returned. |
-| mode | [FluentFTP.FtpFolderSyncMode](#T-FluentFTP-FtpFolderSyncMode 'FluentFTP.FtpFolderSyncMode') | Mirror or Update mode, as explained above |
-| existsMode | [FluentFTP.FtpLocalExists](#T-FluentFTP-FtpLocalExists 'FluentFTP.FtpLocalExists') | If the file exists on disk, should we skip it, resume the download or restart the download? |
-| verifyOptions | [FluentFTP.FtpVerify](#T-FluentFTP-FtpVerify 'FluentFTP.FtpVerify') | Sets if checksum verification is required for a successful download and what to do if it fails verification (See Remarks) |
+| mode | [FtpFolderSyncMode](https://github.com/robinrodricks/FluentFTP/wiki/Enum-FtpFolderSyncMode) | Mirror or Update mode, as explained above |
+| existsMode | [FtpLocalExists](https://github.com/robinrodricks/FluentFTP/wiki/Enum-FtpLocalExists) | If the file exists on disk, should we skip it, resume the download or restart the download? |
+| verifyOptions | [FtpVerify](https://github.com/robinrodricks/FluentFTP/wiki/Enum-FtpVerify) | Sets if checksum verification is required for a successful download and what to do if it fails verification (See Remarks) |
 | rules | [List{FtpRule}](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:List 'List{FtpRule}') | Only files and folders that pass all these rules are downloaded, and the files that don't pass are skipped. In the Mirror mode, the files that fail the rules are also deleted from the local folder. |
 | progress | [IProgress{FluentFTP.FtpProgress}](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.IProgress 'System.IProgress{FluentFTP.FtpProgress}') | Provide an implementation of IProgress to track upload progress. |
 | token | [CancellationToken](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:CancellationToken 'CancellationToken') | The token that can be used to cancel the entire process |

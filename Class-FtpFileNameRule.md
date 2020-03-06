@@ -1,4 +1,4 @@
-## FtpFileNameRule
+﻿## FtpFileNameRule
 
 Only accept files that have the given name, or exclude files of a given name.
 

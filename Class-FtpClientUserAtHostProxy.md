@@ -1,4 +1,4 @@
-## FtpClientUserAtHostProxy
+﻿## FtpClientUserAtHostProxy
 
 A FTP client with a user@host proxy identification.
 
@@ -11,7 +11,7 @@ A FTP client with a user@host proxy identification.
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| proxy | [FluentFTP.Proxy.ProxyInfo](#T-FluentFTP-Proxy-ProxyInfo 'FluentFTP.Proxy.ProxyInfo') | Proxy information |
+| proxy | [Proxy.ProxyInfo](#T-FluentFTP-Proxy-ProxyInfo 'FluentFTP.Proxy.ProxyInfo') | Proxy information |
 
 <a name='M-FluentFTP-Proxy-FtpClientUserAtHostProxy-Create'></a>
 ### Create()

@@ -1,4 +1,4 @@
-## FtpFolderRegexRule
+﻿## FtpFolderRegexRule
 
 Only accept folders whose names match the given regular expression(s), or exclude folders that match.
 

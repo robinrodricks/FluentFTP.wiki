@@ -71,7 +71,7 @@ Checks if the given file exists in the given file listing.
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| fileList | [FluentFTP.FtpListItem[]](#T-FluentFTP-FtpListItem[] 'FluentFTP.FtpListItem[]') | The listing returned by GetListing |
+| fileList | [FtpListItem[]](#T-FluentFTP-FtpListItem[] 'FluentFTP.FtpListItem[]') | The listing returned by GetListing |
 | path | [String](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.String 'System.String') | The full file path you want to check |
 
 <a name='M-FluentFTP-FtpExtensions-FileExistsInNameListing-System-String[],System-String-'></a>
@@ -228,7 +228,7 @@ True if a valid combination, otherwise false
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| options | [FluentFTP.FtpError](#T-FluentFTP-FtpError 'FluentFTP.FtpError') | The error handling options set |
+| options | [FtpError](https://github.com/robinrodricks/FluentFTP/wiki/Enum-FtpError) | The error handling options set |
 
 <a name='M-FluentFTP-FtpExtensions-ItemsToString-System-Object[]-'></a>
 ### ItemsToString()

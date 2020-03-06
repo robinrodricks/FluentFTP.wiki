@@ -356,7 +356,7 @@ the underlying calls.
 
 | Name | Description |
 | ---- | ----------- |
-| [FluentFTP.FtpCommandException](https://github.com/robinrodricks/FluentFTP/wiki/Class-FtpCommandException) | The command fails |
+| [FtpCommandException](https://github.com/robinrodricks/FluentFTP/wiki/Class-FtpCommandException) | The command fails |
 
 ##### Remarks
 
@@ -393,7 +393,7 @@ the underlying calls.
 
 | Name | Description |
 | ---- | ----------- |
-| [FluentFTP.FtpCommandException](https://github.com/robinrodricks/FluentFTP/wiki/Class-FtpCommandException) | The command fails |
+| [FtpCommandException](https://github.com/robinrodricks/FluentFTP/wiki/Class-FtpCommandException) | The command fails |
 
 ##### Remarks
 
@@ -429,7 +429,7 @@ The hash of the file.
 
 | Name | Description |
 | ---- | ----------- |
-| [FluentFTP.FtpCommandException](https://github.com/robinrodricks/FluentFTP/wiki/Class-FtpCommandException) | Thrown if the [HashAlgorithms](#P-FluentFTP-FtpClient-HashAlgorithms 'FluentFTP.FtpClient.HashAlgorithms') property is [NONE](#F-FluentFTP-FtpHashAlgorithm-NONE 'FluentFTP.FtpHashAlgorithm.NONE'), 
+| [FtpCommandException](https://github.com/robinrodricks/FluentFTP/wiki/Class-FtpCommandException) | Thrown if the [HashAlgorithms](#P-FluentFTP-FtpClient-HashAlgorithms 'FluentFTP.FtpClient.HashAlgorithms') property is [NONE](#F-FluentFTP-FtpHashAlgorithm-NONE 'FluentFTP.FtpHashAlgorithm.NONE'), 
 the remote path does not exist, or the command cannot be executed. |
 | [ArgumentException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.ArgumentException 'System.ArgumentException') | Path argument is null |
 | [NotImplementedException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.NotImplementedException 'System.NotImplementedException') | Thrown when an unknown hash algorithm type is returned by the server |
@@ -474,7 +474,7 @@ The hash of the file.
 
 | Name | Description |
 | ---- | ----------- |
-| [FluentFTP.FtpCommandException](https://github.com/robinrodricks/FluentFTP/wiki/Class-FtpCommandException) | Thrown if the [HashAlgorithms](#P-FluentFTP-FtpClient-HashAlgorithms 'FluentFTP.FtpClient.HashAlgorithms') property is [NONE](#F-FluentFTP-FtpHashAlgorithm-NONE 'FluentFTP.FtpHashAlgorithm.NONE'), 
+| [FtpCommandException](https://github.com/robinrodricks/FluentFTP/wiki/Class-FtpCommandException) | Thrown if the [HashAlgorithms](#P-FluentFTP-FtpClient-HashAlgorithms 'FluentFTP.FtpClient.HashAlgorithms') property is [NONE](#F-FluentFTP-FtpHashAlgorithm-NONE 'FluentFTP.FtpHashAlgorithm.NONE'), 
 the remote path does not exist, or the command cannot be executed. |
 | [ArgumentException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.ArgumentException 'System.ArgumentException') | Path argument is null |
 | [NotImplementedException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.NotImplementedException 'System.NotImplementedException') | Thrown when an unknown hash algorithm type is returned by the server |
@@ -518,7 +518,7 @@ Server response, presumably the MD5 hash.
 
 | Name | Description |
 | ---- | ----------- |
-| [FluentFTP.FtpCommandException](https://github.com/robinrodricks/FluentFTP/wiki/Class-FtpCommandException) | The command fails |
+| [FtpCommandException](https://github.com/robinrodricks/FluentFTP/wiki/Class-FtpCommandException) | The command fails |
 
 
 
@@ -544,7 +544,7 @@ Server response, presumably the MD5 hash.
 
 | Name | Description |
 | ---- | ----------- |
-| [FluentFTP.FtpCommandException](https://github.com/robinrodricks/FluentFTP/wiki/Class-FtpCommandException) | The command fails |
+| [FtpCommandException](https://github.com/robinrodricks/FluentFTP/wiki/Class-FtpCommandException) | The command fails |
 
 
 
@@ -572,7 +572,7 @@ The response from the server, typically the XCRC value. FtpCommandException thro
 
 | Name | Description |
 | ---- | ----------- |
-| [FluentFTP.FtpCommandException](https://github.com/robinrodricks/FluentFTP/wiki/Class-FtpCommandException) | The command fails |
+| [FtpCommandException](https://github.com/robinrodricks/FluentFTP/wiki/Class-FtpCommandException) | The command fails |
 
 
 
@@ -599,7 +599,7 @@ Server response, presumably the CRC hash.
 
 | Name | Description |
 | ---- | ----------- |
-| [FluentFTP.FtpCommandException](https://github.com/robinrodricks/FluentFTP/wiki/Class-FtpCommandException) | The command fails |
+| [FtpCommandException](https://github.com/robinrodricks/FluentFTP/wiki/Class-FtpCommandException) | The command fails |
 
 
 
@@ -625,7 +625,7 @@ Server response, presumably the MD5 hash.
 
 | Name | Description |
 | ---- | ----------- |
-| [FluentFTP.FtpCommandException](https://github.com/robinrodricks/FluentFTP/wiki/Class-FtpCommandException) | The command fails |
+| [FtpCommandException](https://github.com/robinrodricks/FluentFTP/wiki/Class-FtpCommandException) | The command fails |
 
 
 
@@ -652,7 +652,7 @@ Server response, presumably the MD5 hash.
 
 | Name | Description |
 | ---- | ----------- |
-| [FluentFTP.FtpCommandException](https://github.com/robinrodricks/FluentFTP/wiki/Class-FtpCommandException) | The command fails |
+| [FtpCommandException](https://github.com/robinrodricks/FluentFTP/wiki/Class-FtpCommandException) | The command fails |
 
 
 
@@ -678,7 +678,7 @@ Server response, presumably the SHA-1 hash.
 
 | Name | Description |
 | ---- | ----------- |
-| [FluentFTP.FtpCommandException](https://github.com/robinrodricks/FluentFTP/wiki/Class-FtpCommandException) | The command fails |
+| [FtpCommandException](https://github.com/robinrodricks/FluentFTP/wiki/Class-FtpCommandException) | The command fails |
 
 
 
@@ -705,7 +705,7 @@ Server response, presumably the SHA-1 hash.
 
 | Name | Description |
 | ---- | ----------- |
-| [FluentFTP.FtpCommandException](https://github.com/robinrodricks/FluentFTP/wiki/Class-FtpCommandException) | The command fails |
+| [FtpCommandException](https://github.com/robinrodricks/FluentFTP/wiki/Class-FtpCommandException) | The command fails |
 
 
 
@@ -731,7 +731,7 @@ Server response, presumably the SHA-256 hash.
 
 | Name | Description |
 | ---- | ----------- |
-| [FluentFTP.FtpCommandException](https://github.com/robinrodricks/FluentFTP/wiki/Class-FtpCommandException) | The command fails |
+| [FtpCommandException](https://github.com/robinrodricks/FluentFTP/wiki/Class-FtpCommandException) | The command fails |
 
 
 
@@ -758,7 +758,7 @@ Server response, presumably the SHA-256 hash.
 
 | Name | Description |
 | ---- | ----------- |
-| [FluentFTP.FtpCommandException](https://github.com/robinrodricks/FluentFTP/wiki/Class-FtpCommandException) | The command fails |
+| [FtpCommandException](https://github.com/robinrodricks/FluentFTP/wiki/Class-FtpCommandException) | The command fails |
 
 
 
@@ -784,7 +784,7 @@ Server response, presumably the SHA-512 hash.
 
 | Name | Description |
 | ---- | ----------- |
-| [FluentFTP.FtpCommandException](https://github.com/robinrodricks/FluentFTP/wiki/Class-FtpCommandException) | The command fails |
+| [FtpCommandException](https://github.com/robinrodricks/FluentFTP/wiki/Class-FtpCommandException) | The command fails |
 
 
 
@@ -811,5 +811,5 @@ Server response, presumably the SHA-512 hash.
 
 | Name | Description |
 | ---- | ----------- |
-| [FluentFTP.FtpCommandException](https://github.com/robinrodricks/FluentFTP/wiki/Class-FtpCommandException) | The command fails |
+| [FtpCommandException](https://github.com/robinrodricks/FluentFTP/wiki/Class-FtpCommandException) | The command fails |
 

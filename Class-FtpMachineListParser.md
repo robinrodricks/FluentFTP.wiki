@@ -15,7 +15,7 @@ FtpListItem if the item is able to be parsed
 | ---- | ---- | ----------- |
 | record | [String](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.String 'System.String') | A line from the listing |
 | capabilities | [List{FluentFTP.FtpCapability}](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:List 'List{FluentFTP.FtpCapability}') | Server capabilities |
-| client | [FluentFTP.FtpClient](https://github.com/robinrodricks/FluentFTP/wiki/Class-FtpClient) | The FTP client |
+| client | [FtpClient](https://github.com/robinrodricks/FluentFTP/wiki/Class-FtpClient) | The FTP client |
 
 <a name='M-FluentFTP-Helpers-Parsers-FtpMachineListParser-ParseDateTime-System-String,FluentFTP-FtpListItem,FluentFTP-FtpClient-'></a>
 ### ParseDateTime()

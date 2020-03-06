@@ -13,7 +13,7 @@ IAsyncResult
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| type | [FluentFTP.FtpDataType](#T-FluentFTP-FtpDataType 'FluentFTP.FtpDataType') | ASCII/Binary |
+| type | [FtpDataType](https://github.com/robinrodricks/FluentFTP/wiki/Enum-FtpDataType) | ASCII/Binary |
 | callback | [AsyncCallback](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.AsyncCallback 'System.AsyncCallback') | Async callback |
 | state | [Object](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Object 'System.Object') | State object |
 
@@ -45,7 +45,7 @@ Sets the data type of information sent over the data stream
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| type | [FluentFTP.FtpDataType](#T-FluentFTP-FtpDataType 'FluentFTP.FtpDataType') | ASCII/Binary |
+| type | [FtpDataType](https://github.com/robinrodricks/FluentFTP/wiki/Enum-FtpDataType) | ASCII/Binary |
 
 
 
@@ -59,7 +59,7 @@ Sets the data type of information sent over the data stream asynchronously
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| type | [FluentFTP.FtpDataType](#T-FluentFTP-FtpDataType 'FluentFTP.FtpDataType') | ASCII/Binary |
+| type | [FtpDataType](https://github.com/robinrodricks/FluentFTP/wiki/Enum-FtpDataType) | ASCII/Binary |
 | token | [CancellationToken](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:CancellationToken 'CancellationToken') | Cancellation Token |
 
 
@@ -74,14 +74,14 @@ Internal method that handles actually setting the data type.
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| type | [FluentFTP.FtpDataType](#T-FluentFTP-FtpDataType 'FluentFTP.FtpDataType') | ASCII/Binary. |
+| type | [FtpDataType](https://github.com/robinrodricks/FluentFTP/wiki/Enum-FtpDataType) | ASCII/Binary. |
 
 ##### Exceptions
 
 | Name | Description |
 | ---- | ----------- |
-| [FluentFTP.FtpCommandException](https://github.com/robinrodricks/FluentFTP/wiki/Class-FtpCommandException) | Thrown when a FTP Command error condition occurs. |
-| [FluentFTP.FtpException](https://github.com/robinrodricks/FluentFTP/wiki/Class-FtpException) | Thrown when a FTP error condition occurs. |
+| [FtpCommandException](https://github.com/robinrodricks/FluentFTP/wiki/Class-FtpCommandException) | Thrown when a FTP Command error condition occurs. |
+| [FtpException](https://github.com/robinrodricks/FluentFTP/wiki/Class-FtpException) | Thrown when a FTP error condition occurs. |
 
 ##### Remarks
 
@@ -99,5 +99,5 @@ Sets the data type of information sent over the data stream asynchronously
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| type | [FluentFTP.FtpDataType](#T-FluentFTP-FtpDataType 'FluentFTP.FtpDataType') | ASCII/Binary |
+| type | [FtpDataType](https://github.com/robinrodricks/FluentFTP/wiki/Enum-FtpDataType) | ASCII/Binary |
 | token | [CancellationToken](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:CancellationToken 'CancellationToken') | Cancellation Token |

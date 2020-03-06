@@ -1,4 +1,4 @@
-## FtpFileExtensionRule
+﻿## FtpFileExtensionRule
 
 Only accept files that have the given extension, or exclude files of a given extension.
 
