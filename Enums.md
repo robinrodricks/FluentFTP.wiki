@@ -15,14 +15,11 @@
 - [FtpOperatingSystem](https://github.com/robinrodricks/FluentFTP/wiki/Enum-FtpOperatingSystem)
 - [FtpCapability](https://github.com/robinrodricks/FluentFTP/wiki/Enum-FtpCapability)
 
-### File information
-
-- [FtpPermission](https://github.com/robinrodricks/FluentFTP/wiki/Enum-FtpPermission)
-
 ### File manipulation options
 
 - [FtpListOption](https://github.com/robinrodricks/FluentFTP/wiki/Enum-FtpListOption)
 - [FtpParser](https://github.com/robinrodricks/FluentFTP/wiki/Enum-FtpParser)
+- [FtpPermission](https://github.com/robinrodricks/FluentFTP/wiki/Enum-FtpPermission)
 - [FtpDate](https://github.com/robinrodricks/FluentFTP/wiki/Enum-FtpDate)
 - [FtpError](https://github.com/robinrodricks/FluentFTP/wiki/Enum-FtpError)
 - [FtpExists](https://github.com/robinrodricks/FluentFTP/wiki/Enum-FtpExists)
