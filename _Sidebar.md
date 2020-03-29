@@ -7,6 +7,7 @@
 - [FTP Connection](/robinrodricks/FluentFTP/wiki/FTP-Connection)
 - [FTPS Connection](/robinrodricks/FluentFTP/wiki/FTPS-Connection)
 - [FTPS Proxies](/robinrodricks/FluentFTP/wiki/FTPS-Proxies)
+- [Custom Servers](/robinrodricks/FluentFTP/wiki/Custom-Servers)
 - [Server Information](/robinrodricks/FluentFTP/wiki/Server-Information)
 - [Directory Listing](/robinrodricks/FluentFTP/wiki/Directory-Listing)
 - [Directory Transfer](/robinrodricks/FluentFTP/wiki/Directory-Transfer)
