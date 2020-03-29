@@ -15,7 +15,7 @@ FluentFTP also has a flexible server system. All server-specific routines for st
 
 ### Extendable handlers
 
-You can handle the following features in a server-specific manner:
+You can handle the following features in a server-specific manner. All of these are **optional**. You only need to implement the ones you want and the non-implemented ones will automatically fallback to default handling.
 
 | Method                 | Description     | Used for                                 |
 | ---------------------- | --------------- | ---------------------------------------- |
