@@ -2,7 +2,7 @@
 
 FluentFTP supports many server types in-built. However if your company or your hardware is running a non-standard FTP server that does not properly support the FTP protocol, you can customize FluentFTP to work with it. FluentFTP has a variety of properties that let you configure its behavior (check the feature pages for relevant properties).
 
-FluentFTP also has a flexible server system. All server-specific routines for standard FTP servers are implemented in a classes extending from `FluentFTP.Servers.FtpBaseServer`. Therefore to support a non-standard server you can simply create a class in your project extending this base class and add your custom handling.
+FluentFTP also has a flexible server system. All server-specific routines for standard FTP servers are implemented in a classes extending from `FluentFTP.Servers.FtpBaseServer`. Therefore to support a non-standard server you can simply create a class in your project extending this base class and add your custom handling routines in there.
 
 
 ### Steps
