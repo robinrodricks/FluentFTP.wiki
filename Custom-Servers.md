@@ -8,7 +8,7 @@ FluentFTP also has a flexible server system. All server-specific routines for st
 ### Steps
 
 1. Create a new class extending `FluentFTP.Servers.FtpBaseServer`. Lets call it `YourFtpServer`. For examples you can look [here](https://github.com/robinrodricks/FluentFTP/tree/master/FluentFTP/Servers/Handlers).
-2. After creating your `FtpClient` set `client.ServerHandler = new YourFtpServer();` . Make sure you do this before you `Connect()`.
+2. After creating your `FtpClient` set `client.ServerHandler = new YourFtpServer();` . Make sure you do this before you `Connect()` to the server.
 3. For implementing custom directory parser refer to this [old example](https://github.com/robinrodricks/FluentFTP/blob/master/FluentFTP.CSharpExamples/CustomParser.cs).
 4. Viola!
 
