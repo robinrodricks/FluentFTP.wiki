@@ -42,6 +42,8 @@
   - **ListingParser** - File listing parser to be used. Automatically calculated based on the type of the server, unless changed. File listing parsing has improved in 2017, but to use the older parsing routines please use `FtpParser.Legacy`. **Default:** `FtpParser.Auto`.
   
   - **ListingCulture** - Culture used to parse file listings. **Default:** `CultureInfo.InvariantCulture`.
+
+  - **ListingDataType** - Download file listings in ASCII or Binary mode? Default: `FtpDataType.Binary`.
   
   - **TimeConversion** - Controls how timestamps returned by the server are converted. The default setting assumes that all servers return UTC. **Default:** DateTimeStyles.AssumeUniversal.
   
