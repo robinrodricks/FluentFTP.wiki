@@ -6,7 +6,7 @@ This code demonstrates the simplest possible way to connect to an FTP server and
 // create an FTP client
 FtpClient client = new FtpClient("123.123.123.123");
 
-// if you don't specify login credentials, we use the "anonymous" user account
+// specify the login credentials, unless you want to use the "anonymous" user account
 client.Credentials = new NetworkCredential("david", "pass123");
 
 // begin connecting to the server
@@ -83,7 +83,7 @@ This code demonstrates how to connect to an FTP server and perform FTP operation
 // create an FTP client
 FtpClient client = new FtpClient("123.123.123.123");
 
-// if you don't specify login credentials, we use the "anonymous" user account
+// specify the login credentials, unless you want to use the "anonymous" user account
 client.Credentials = new NetworkCredential("david", "pass123");
 
 // begin connecting to the server
