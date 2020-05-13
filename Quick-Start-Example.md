@@ -149,3 +149,10 @@ await client.UploadFileAsync(@"C:\MyVideo.mp4", "/htdocs/big.txt", FtpRemoteExis
 // disconnect! good bye!
 await client.DisconnectAsync();
 ```
+
+### More Examples
+
+Now that you've seen the basic usage, check out the other examples in C# or VB:
+
+  - [C# Examples](https://github.com/robinrodricks/FluentFTP/tree/master/FluentFTP.CSharpExamples)
+  - [VB.NET Examples](https://github.com/robinrodricks/FluentFTP/tree/master/FluentFTP.VBExamples)
