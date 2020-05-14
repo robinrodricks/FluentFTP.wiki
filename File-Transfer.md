@@ -29,9 +29,9 @@
 
 ### To increase file transfer speed
   
-  - **TransferChunkSize** - Chunk size (in bytes) used during upload/download of files, honored by [high level API](#highlevel). **Default:** 65536 (65 KB).
+  - **TransferChunkSize** - Chunk size (in bytes) used during upload/download of files. **Default:** 65536 (65 KB).
 
-  - **LocalFileBufferSize** - Buffer size (in bytes) used for reading and writing files on the local file system, honored by [high level API](#highlevel). **Default:** 4096 (4 KB).
+  - **LocalFileBufferSize** - Buffer size (in bytes) used for reading and writing files on the local file system. **Default:** 4096 (4 KB).
 
 ### To limit file transfer speed
   
