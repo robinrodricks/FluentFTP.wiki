@@ -39,7 +39,7 @@
   
   - **DownloadRateLimit** - Rate limit for downloads (in kbyte/s), honored by [high level API](#highlevel). **Default:** 0 (Unlimited).
   
-### Options
+### To configure transfer methods
 
   - **UploadDataType** - Upload files in ASCII or Binary mode? **Default:** `FtpDataType.Binary`.
   
