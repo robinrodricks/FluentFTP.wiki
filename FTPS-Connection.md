@@ -59,7 +59,15 @@
 
 First try [Auto Detection](https://github.com/robinrodricks/FluentFTP/wiki/Automatic-Connection#faq_autodetect) to calculate the most secure and compatible FTP connection settings that works with your FTP server.
 
-If you want to manually specific FTPS settings:
+If you want to simply connect using FTP/FTPS and accept any server certificate:
+```cs
+FtpClient client = new FtpClient(hostname, username, password); // or set Host & Credentials
+client.EncryptionMode = FtpEncryptionMode.Auto;
+client.ValidateAnyCertificate = true;
+client.Connect();
+```
+
+If you want to manually specific FTPS settings and manually validate the server certificate:
 ```cs
 FtpClient client = new FtpClient(hostname, username, password); // or set Host & Credentials
 client.EncryptionMode = FtpEncryptionMode.Explicit;
