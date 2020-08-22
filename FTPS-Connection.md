@@ -14,11 +14,13 @@
   
   - **IsConnected** - Checks if the connection is still alive.
 
+  - **IsEncrypted** - Checks if FTPS/SSL encryption is currently active. Useful to see if your server supports FTPS, when using `FtpEncryptionMode.Auto`. 
+
 ## FTPS Settings
 
 *Set these before you call `Connect()`. You can [automatically detect FTPS connection settings](#faq_autodetect) that work with your server.*
 
-  - **EncryptionMode** - Type of SSL to use, or none. Explicit is TLS, Implicit is SSL. **Default:** FtpEncryptionMode.None.
+  - **EncryptionMode** - Type of SSL to use, or none. Explicit is TLS, Implicit is SSL. Auto attempts to use TLS failing which it falls back to plaintext FTP. **Default:** FtpEncryptionMode.Auto.
   
   - **DataConnectionEncryption** - Indicates if data channel transfers should be encrypted. **Default:** true.
   
