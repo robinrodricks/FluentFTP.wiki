@@ -22,8 +22,8 @@
 
   - **EncryptionMode** - Type of Encryption to use. **Default:** FtpEncryptionMode.Auto.
     - `Auto` connects in FTP and then attempts to upgrade to FTPS (TLS) if supported by the server.
-    - `Explicit` is TLS FTPS (connects in FTP and upgrades to FTPS, throws an exception if encryption is not supported)
-    - `Implicit` is SSL FTPS (directly connects in FTPS assuming the control connection is encrypted)
+    - `Explicit` (TLS) connects in FTP and upgrades to FTPS, throws an exception if encryption is not supported
+    - `Implicit` (SSL) directly connects in FTPS assuming the control connection is encrypted
     - `None` uses plaintext FTP. 
   
   - **DataConnectionEncryption** - Indicates if data channel transfers should be encrypted. **Default:** true.
