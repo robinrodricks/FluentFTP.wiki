@@ -20,7 +20,7 @@
 
 *Set these before you call `Connect()`. You can [automatically detect FTPS connection settings](#faq_autodetect) that work with your server.*
 
-  - **EncryptionMode** - Type of Encryption to use. Auto connects in FTP and then attempts to upgrade to FTPS (TLS) if supported by the server. Explicit is TLS, Implicit is SSL. **Default:** FtpEncryptionMode.Auto.
+  - **EncryptionMode** - Type of Encryption to use. `Auto` connects in FTP and then attempts to upgrade to FTPS (TLS) if supported by the server. `Explicit` is TLS FTPS, `Implicit` is SSL FTPS. `None` uses plaintext FTP. **Default:** FtpEncryptionMode.Auto.
   
   - **DataConnectionEncryption** - Indicates if data channel transfers should be encrypted. **Default:** true.
   
