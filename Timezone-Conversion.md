@@ -14,7 +14,7 @@
 ## FAQs
 
 <a name="faq_utc"></a>
-### What values does the TimeZone and LocalTimeZone property use?
+### How do I set the TimeZone and LocalTimeZone properties?
 
 You need to set it based on your timezone's offset from UTC/GMT. So if you are in Tokyo with UTC+9 then set this to 9.
 
