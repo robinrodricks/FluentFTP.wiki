@@ -1,6 +1,6 @@
 ## API
 
-  - **TimeConversion** - Server timestamps are converted into the given timezone. **Default:** `FtpDate.ServerTime`.
+  - **TimeConversion** - Server timestamps are converted into the given timezone. You need to set the other properties for this to work. **Default:** `FtpDate.ServerTime`.
 
     - `FtpDate.ServerTime` will return the original timestamp.
     - `FtpDate.LocalTime` will convert the timestamp into your local machine's timezone.
