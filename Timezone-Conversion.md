@@ -1,6 +1,6 @@
 ## API
 
-### Public API ###
+### Settings ###
 
   - **TimeConversion** - Server timestamps are converted into the given timezone. You need to set the other properties for this to work. **Default:** `FtpDate.ServerTime`.
 
@@ -12,7 +12,7 @@
   
   - **LocalTimeZone** (.NET core only) - The timezone of your machine. If your machine is in Tokyo with UTC+9 then set this to 9. If your machine is synchronized with UTC then keep this 0. **Default:** 0. **Range:** -14 to 14.
   
-### Internal API ###
+### Utilities ###
 
   - **ParseFtpDate** - Converts the FTP date string into a DateTime object, honoring the timezone conversion configuration.
 
