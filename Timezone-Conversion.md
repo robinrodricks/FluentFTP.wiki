@@ -14,9 +14,9 @@
   
 ### Utilities ###
 
-  - **ParseFtpDate** - Converts the FTP date string into a DateTime object, honoring the timezone conversion configuration.
+  - **ParseFtpDate** - Converts the FTP date string into a DateTime object, honoring the timezone conversion configuration. In most cases you will never need to use this directly.
 
-  - **GenerateFtpDate** - Generates an FTP date-string from the DateTime object, reversing the timezone conversion configuration.
+  - **GenerateFtpDate** - Generates an FTP date-string from the DateTime object, reversing the timezone conversion configuration. In most cases you will never need to use this directly.
 
 ## FAQs
 
