@@ -40,6 +40,8 @@
 ## Settings
 
   - **ListingParser** - File listing parser to be used. Automatically calculated based on the type of the server, unless changed. File listing parsing has improved in 2017, but to use the older parsing routines please use `FtpParser.Legacy`. **Default:** `FtpParser.Auto`.
+
+  - **ListingCustomParser** - Custom file listing parser method to be used. Automatically switches `ListingParser` to `FtpParser.Custom` when set. **Default:** `null`.
   
   - **ListingCulture** - Culture used to parse file listings. **Default:** `CultureInfo.InvariantCulture`.
 
