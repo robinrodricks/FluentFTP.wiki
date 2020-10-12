@@ -32,6 +32,8 @@
 
 - [FXP Server To Server](/robinrodricks/FluentFTP/wiki/FXP-Server-To-Server) - Directly transfer files from one FTP server to another
 
+- [Timezone Conversion](/robinrodricks/FluentFTP/wiki/Timezone-Conversion) - Controls how timestamps are converted
+
 ### 3. Logging and troubleshooting
 
 - [Logging](/robinrodricks/FluentFTP/wiki/Logging) - Logging for debugging or production use
