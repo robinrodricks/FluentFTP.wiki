@@ -26,9 +26,9 @@
   
   - **[Rename](https://github.com/robinrodricks/FluentFTP/wiki/Class-FtpClient-Rename)**() - Renames the file/directory on the server. Low level method that should NOT be used in most cases. Prefer `MoveFile()` and `MoveDirectory()`. Throws exceptions if the source does not exist, or if the destination already exists.
   
-  - **[GetModifiedTime](https://github.com/robinrodricks/FluentFTP/wiki/Class-FtpClient-FileModifiedTime)**() - Gets the last modified date/time of the file or folder. Result may be in server timezone, local timezone or UTC, depending on `type` argument.
+  - **[GetModifiedTime](https://github.com/robinrodricks/FluentFTP/wiki/Class-FtpClient-FileModifiedTime)**() - Gets the last modified date/time of the file or folder, converted into the format specified in the [timezone configuration](https://github.com/robinrodricks/FluentFTP/wiki/Timezone-Conversion). This means that if you are using `FtpDate.UTC`, then the result timestamp will be in the UTC format.
   
-  - **[SetModifiedTime](https://github.com/robinrodricks/FluentFTP/wiki/Class-FtpClient-FileModifiedTime)**() - Modifies the last modified date/time of the file or folder. Input may be in server timezone, local timezone or UTC, depending on `type` argument.
+  - **[SetModifiedTime](https://github.com/robinrodricks/FluentFTP/wiki/Class-FtpClient-FileModifiedTime)**() - Modifies the last modified date/time of the file or folder, converted back from the format specified in the [timezone configuration](https://github.com/robinrodricks/FluentFTP/wiki/Timezone-Conversion). This means that if you are using `FtpDate.UTC`, then you need to provide the date in the UTC format.
   
   - **[GetFileSize](https://github.com/robinrodricks/FluentFTP/wiki/Class-FtpClient-FileSize)**() - Gets the size of the file in bytes, or -1 if not found.
   
