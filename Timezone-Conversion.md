@@ -14,6 +14,15 @@
 ## FAQs
 
 <a name="faq_utc"></a>
+### What values does the TimeZone and LocalTimeZone property use?
+
+You need to set it based on your timezone's offset from UTC/GMT. So if you are in Tokyo with UTC+9 then set this to 9.
+
+See the image below for the values you need to set it to: (it will accept any value in the range of -14 to 14)
+
+![](https://raw.githubusercontent.com/robinrodricks/FluentFTP/master/.github/timezones.png)
+
+<a name="faq_utc"></a>
 ### How do I retrieve date/time values in UTC?
 
 Set the server's timezone into `TimeZone` and then set `TimeConversion = FtpDate.UTC`
@@ -24,12 +33,3 @@ Set the server's timezone into `TimeZone` and then set `TimeConversion = FtpDate
 Set the server's timezone into `TimeZone` and then set `TimeConversion = FtpDate.LocalTime`
 
 _For .NET Core/.NET Standard users:_ You need to set `LocalTimeZone` with the timezone of your machine.
-
-<a name="faq_utc"></a>
-### What values does the TimeZone and LocalTimeZone property use?
-
-You need to set it based on your timezone's offset from UTC/GMT. So if you are in Tokyo with UTC+9 then set this to 9.
-
-See the image below for the values you need to set it to: (it will accept any value in the range of -14 to 14)
-
-![](https://raw.githubusercontent.com/robinrodricks/FluentFTP/master/.github/timezones.png)
