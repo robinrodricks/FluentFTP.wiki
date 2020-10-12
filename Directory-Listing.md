@@ -8,9 +8,9 @@
 
 	- `FullName` : The full file path of the object. If filenames look wrong, select the [correct encoding](https://github.com/robinrodricks/FluentFTP/wiki/File-Transfer#how-can-i-uploaddownload-files-with-unicode-filenames-when-my-server-does-not-support-utf8).
 
-	- `Created` : The created date/time of the object. **Default:** `DateTime.MinValue` if not provided by server.
+	- `Created` : The created date/time of the object, converted into the format specified in the [timezone configuration](https://github.com/robinrodricks/FluentFTP/wiki/Timezone-Conversion). **Default:** `DateTime.MinValue` if not provided by server. 
 
-	- `Modified` : The last modified date/time of the object. If you get incorrect values, try adding the `FtpListOption.Modify` flag which loads the modified date/time using another `MDTM` command. **Default:** `DateTime.MinValue` if not provided by server.
+	- `Modified` : The last modified date/time of the object, converted into the format specified in the [timezone configuration](https://github.com/robinrodricks/FluentFTP/wiki/Timezone-Conversion). If you get incorrect values, try adding the `FtpListOption.Modify` flag which loads the modified date/time using another `MDTM` command. **Default:** `DateTime.MinValue` if not provided by server.
 
 	- `Size` : The size of the file in bytes. If you get incorrect values, try adding the `FtpListOption.Size` flag which loads the file size using another `SIZE` command. **Default:** `0` if not provided by server.
 
@@ -46,10 +46,6 @@
   - **ListingCulture** - Culture used to parse file listings. **Default:** `CultureInfo.InvariantCulture`.
 
   - **ListingDataType** - Download file listings in ASCII or Binary mode? Default: `FtpDataType.Binary`.
-  
-  - **TimeConversion** - Controls how timestamps returned by the server are converted. The default setting assumes that all servers return UTC. **Default:** DateTimeStyles.AssumeUniversal.
-  
-  - **TimeOffset** - Time difference between server and client, in hours. If the server is located in Amsterdam and you are in Los Angeles then the time difference is 9 hours. **Default:** 0.
   
   - **RecursiveList** - Uses predefined logic to check if your server supports a recursive LIST command. Set this to `true` if you are sure your server supports recursive listing. (`LIST -R`).
   
