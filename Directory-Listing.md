@@ -1,6 +1,6 @@
 ## API
 
-  - **[GetListing](https://github.com/robinrodricks/FluentFTP/wiki/Class-FtpClient-GetListing)**() - Get a [file listing](#faq_listings) of the given directory. Add `FtpListOption.Recursive` to [recursively list](#faq_recursivelist) all the sub-directories as well. Returns one [`FtpListItem`](https://github.com/robinrodricks/FluentFTP/wiki/Class-FtpListItem) per file or folder with all available properties set. Each item contains:
+  - **[GetListing](https://github.com/robinrodricks/FluentFTP/wiki/Class-FtpClient-GetListing)**() - Get a [file listing](#faq_listings) of the given directory. Add `FtpListOption.Recursive` to [recursively list](#faq_recursivelist) all the sub-directories as well. Returns one [`FtpListItem`](https://github.com/robinrodricks/FluentFTP/wiki/Class-FtpListItem) per file or folder with all available properties set. See [FtpListOption](https://github.com/robinrodricks/FluentFTP/wiki/Enum-FtpListOption) for the full list of option flags you can pass. Each item contains:
 
 	- `Type` : The type of the object. (File, Directory or Link)
 	
