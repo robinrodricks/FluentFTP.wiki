@@ -42,7 +42,7 @@ FtpTrace.LogPassword = false; 	// hide FTP passwords
 FtpTrace.LogIP = false; 	// hide FTP server IP addresses
 ```
 
-*.NET Framework-only version*
+*.NET Framework only*
 ```cs
 FtpTrace.AddListener(new ConsoleTraceListener());
 
@@ -69,7 +69,7 @@ FtpTrace.LogPassword = false; 	// hide FTP passwords
 FtpTrace.LogIP = false; 	// hide FTP server IP addresses
 ```
 
-*.NET Framework-only version*
+*.NET Framework only*
 ```cs
 FtpTrace.AddListener(new TextWriterTraceListener("log_file.txt"));
 
