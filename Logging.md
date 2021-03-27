@@ -33,16 +33,7 @@
 
 Do this at program startup (since its static it takes effect for all FtpClient instances.)
 
-*.NET Framework version*
-```cs
-FtpTrace.AddListener(new ConsoleTraceListener());
-
-FtpTrace.LogUserName = false; 	// hide FTP user names
-FtpTrace.LogPassword = false; 	// hide FTP passwords
-FtpTrace.LogIP = false; 	// hide FTP server IP addresses
-```
-
-*.NET Standard version*
+*All platforms*
 ```cs
 FtpTrace.LogToConsole = true;
 
@@ -51,6 +42,14 @@ FtpTrace.LogPassword = false; 	// hide FTP passwords
 FtpTrace.LogIP = false; 	// hide FTP server IP addresses
 ```
 
+*.NET Framework-only version*
+```cs
+FtpTrace.AddListener(new ConsoleTraceListener());
+
+FtpTrace.LogUserName = false; 	// hide FTP user names
+FtpTrace.LogPassword = false; 	// hide FTP passwords
+FtpTrace.LogIP = false; 	// hide FTP server IP addresses
+```
 Alternatively you can hook onto `client.OnLogEvent` to get a callback every time a message is logged in the context of an individual `FtpClient` instance.
 
 
@@ -61,18 +60,18 @@ Alternatively you can hook onto `client.OnLogEvent` to get a callback every time
 
 Do this at program startup (since its static it takes effect for all FtpClient instances.)
 
-*.NET Framework version*
+*All platforms*
 ```cs
-FtpTrace.AddListener(new TextWriterTraceListener("log_file.txt"));
+FtpTrace.LogToFile = "log_file.txt";
 
 FtpTrace.LogUserName = false; 	// hide FTP user names
 FtpTrace.LogPassword = false; 	// hide FTP passwords
 FtpTrace.LogIP = false; 	// hide FTP server IP addresses
 ```
 
-*.NET Standard version*
+*.NET Framework-only version*
 ```cs
-FtpTrace.LogToFile = "log_file.txt";
+FtpTrace.AddListener(new TextWriterTraceListener("log_file.txt"));
 
 FtpTrace.LogUserName = false; 	// hide FTP user names
 FtpTrace.LogPassword = false; 	// hide FTP passwords
