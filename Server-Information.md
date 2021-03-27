@@ -47,3 +47,20 @@ You can also read `ServerOS` to get the operating system of the FTP server you'v
 - IBM OS/400
 - IBM z/OS
 - SunOS
+
+<a name="faq_serverspecific"></a>
+### What kinds of server-specific commands are supported?
+
+FluentFTP has a flexible server system. Each server type internally implements `FtpBaseServer` and provides all the server-specific functionality to fine-tune FluentFTP for that type of server.
+
+We have already implemented server-specific functionality for all of the server types given above, but if you feel some functionality is missing feel free to modify the server's file in the `FluentFTP.Servers` namespace (folder) and submit a pull request.
+
+Server-specific functionality supported:
+
+1. [Recursive file listings](https://github.com/robinrodricks/FluentFTP/wiki/Directory-Listing#faq_recursivelist) (`LIST -R`) on server-side.
+
+2. [Recursively creating a new directory](https://github.com/robinrodricks/FluentFTP/wiki/FTP-Support) by creating all the path segments leading up to the directory.
+
+3. [Recursively deleting a directory](https://github.com/robinrodricks/FluentFTP/wiki/FTP-Support) and all its contents.
+
+4. Determining if a path is an [absolute path or relative path](https://github.com/robinrodricks/FluentFTP/wiki/Custom-Servers), in order to generate FTP paths correctly.
