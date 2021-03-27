@@ -57,6 +57,8 @@ We have already implemented server-specific functionality for all of the server 
 
 Server-specific functionality supported:
 
+1. [Directory listing parser](https://github.com/robinrodricks/FluentFTP/wiki/Directory-Listing#settings) to be used for that server. This enables `FtpParser.Auto` to work correctly.
+
 1. [Recursive file listings](https://github.com/robinrodricks/FluentFTP/wiki/Directory-Listing#faq_recursivelist) (`LIST -R`) on server-side.
 
 2. [Recursively creating a new directory](https://github.com/robinrodricks/FluentFTP/wiki/FTP-Support) by creating all the path segments leading up to the directory.
