@@ -53,7 +53,7 @@ You can also read `ServerOS` to get the operating system of the FTP server you'v
 
 FluentFTP has a flexible server system. Each server type internally implements `FtpBaseServer` and provides all the server-specific functionality to fine-tune FluentFTP for that type of server.
 
-We have already implemented server-specific functionality for all of the server types given above, but if you feel some functionality is missing feel free to modify the server's file in the `FluentFTP.Servers` namespace (folder) and submit a pull request.
+We have already implemented server-specific functionality for all of the server types given above, but if you feel some functionality is missing or lacking, feel free to modify the server's file in the `FluentFTP.Servers` namespace (folder) and submit a pull request.
 
 Server-specific functionality supported:
 
