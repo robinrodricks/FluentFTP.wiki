@@ -14,8 +14,6 @@
   
   - FtpTrace.**WriteLine** - Log a message or error to all registered listeners.
 
-*.NET Standard only*
-
   - FtpTrace.**LogToConsole** - Should FTP communication be be logged to the console? **Default:** false.
   
   - FtpTrace.**LogToFile** - Set this to a file path to append all FTP communication to it. **Default:** false.
