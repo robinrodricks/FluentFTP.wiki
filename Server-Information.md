@@ -38,6 +38,7 @@ You can read `ServerType` to get the exact type of FTP server software that you'
 - XLight
 - Solaris FTP
 - IBM z/OS
+- FritzBox
 
 You can also read `ServerOS` to get the operating system of the FTP server you've connected to. We can detect:
 
