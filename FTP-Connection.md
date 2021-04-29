@@ -40,9 +40,17 @@
   
 ## Active FTP Settings
 
-  - **ActivePorts** - List of ports to try using for Active FTP connections, or null to automatically select a port. **Default:** null.
+  - **ActivePorts** - List of ports to try using for Active FTP data connections, or null to automatically select a port. **Default:** null.
   
   - **AddressResolver** - Delegate used for resolving local address, used for active data connections. This can be used in case you're behind a router, but port forwarding is configured to forward the ports from your router to your internal IP. In that case, we need to send the router's IP instead of our internal IP.
+
+
+## Passive FTP Settings
+
+  - **PassiveBlockedPorts** - List of ports blocked for Passive FTP data connections (PASV and EPSV), or null if all ports are allowed. Useful when your FTP server has certain ports that are blocked or used for other purposes. **Default:** null.
+  
+  - **PassiveMaxAttempts** - Maximum number of passive connections made in order to find a working port for Passive Data Connection (PASV and EPSV). Only used if PassivePorts is non-null. **Default:** 100.
+  
   
 
 <a name="faq_loginanon"></a>
