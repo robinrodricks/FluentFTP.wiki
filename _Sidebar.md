@@ -20,7 +20,7 @@
 - [Timezone Conversion](/robinrodricks/FluentFTP/wiki/Timezone-Conversion)
 - [Logging](/robinrodricks/FluentFTP/wiki/Logging)
 - [Troubleshooting](/robinrodricks/FluentFTP/wiki/Troubleshooting)
-- [Timeouts and Sockets](/robinrodricks/FluentFTP/wiki/Timeouts-Sockets)
+- [Timeouts](/robinrodricks/FluentFTP/wiki/Timeouts)
 - [Path Utilities](/robinrodricks/FluentFTP/wiki/Path-Utilities)
 - [FTP Support Table](/robinrodricks/FluentFTP/wiki/FTP-Support)
 - [Contributing](/robinrodricks/FluentFTP/wiki/Contributing)
