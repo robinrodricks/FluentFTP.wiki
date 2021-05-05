@@ -33,24 +33,41 @@
   
   - **UngracefullDisconnection** - Disconnect from the server without sending QUIT. **Default:** false.
   
+  
+### Shared Hosting settings
+  
   - **SendHost** - Send the HOST command immediately after the handshake. Useful when you are using shared hosting and you need to inform the FTP server which domain you want to connect to. **Default:** false.
   
   - **SendHostDomain** - Controls which domain is sent with the HOST command. If this is null, then the Host parameter of the FTP client is sent. **Default:** null.
   
   
-## Active FTP Settings
+### Active FTP settings
 
   - **ActivePorts** - List of ports to try using for Active FTP data connections, or null to automatically select a port. **Default:** null.
   
   - **AddressResolver** - Delegate used for resolving local address, used for active data connections. This can be used in case you're behind a router, but port forwarding is configured to forward the ports from your router to your internal IP. In that case, we need to send the router's IP instead of our internal IP.
 
 
-## Passive FTP Settings
+### Passive FTP settings
 
   - **PassiveBlockedPorts** - List of ports blocked for Passive FTP data connections (PASV and EPSV), or null if all ports are allowed. Useful when your FTP server has certain ports that are blocked or used for other purposes. **Default:** null.
   
   - **PassiveMaxAttempts** - Maximum number of passive connections made in order to find a working port for Passive Data Connection (PASV and EPSV). Only used if `PassiveBlockedPorts` is non-null. **Default:** 100.
   
+
+### Socket settings
+
+  - **SocketLocalIp** - The local socket will be bound to the given local IP/interface. This is useful if you have several usable public IP addresses and want to use a particular one to connect to the remote FTP server. Meaning that the FTP server would see you coming from the interface you choose, instead of the interface holding the default route that is selected by the OS. **Default:** null.
+
+  - **SocketLocalEndPoint** - _Read-only._ Returns the local client `EndPoint` used to make the FTP connection. **Default:** null.
+
+  - **SocketRemoteEndPoint** - _Read-only._ Returns the remote server `EndPoint` used to receive the FTP connection. **Default:** null.
+  
+  - **SocketKeepAlive** - Set `SocketOption.KeepAlive` on all future stream sockets. **Default:** false.
+  
+  - **StaleDataCheck** - Check if there is stale (unrequested data) sitting on the socket or not. In some cases the control connection may time out but before the server closes the connection it might send a 4xx response that was unexpected and can cause synchronization errors with transactions. To avoid this problem the Execute() method checks to see if there is any data available on the socket before executing a command. **Default:** true.
+  
+
   
 
 <a name="faq_loginanon"></a>
