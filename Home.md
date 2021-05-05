@@ -42,7 +42,7 @@
 
 - [Commonly asked questions](https://github.com/robinrodricks/FluentFTP/issues?q=label%3Afaq+is%3Aclosed) - Issues that have already been solved.
 
-- [Timeouts and Sockets](/robinrodricks/FluentFTP/wiki/Timeouts-Sockets) - Modifying the timeout and advanced socket settings
+- [Timeouts](/robinrodricks/FluentFTP/wiki/Timeouts) - Modifying the default timeouts for FTP operations
 
 - [Path Utilities](/robinrodricks/FluentFTP/wiki/Path-Utilities) - Methods to work with FTP file and folder paths
 
