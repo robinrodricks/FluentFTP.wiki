@@ -14,7 +14,9 @@
   
   - **[Execute](https://github.com/robinrodricks/FluentFTP/wiki/Class-FtpClient-Execute)**() - Execute a custom or unsupported command.
   
-  - **IsConnected** - Checks if the connection is still alive.
+  - **IsConnected** - Checks if the connection to the FTP server is still open.
+  
+  - **IsAuthenticated** - Checks if the connection to the FTP server is still open and we have successfully logged in.
   
   - **IsClone** - Checks if this control connection is a clone. **Default:** false.
   
