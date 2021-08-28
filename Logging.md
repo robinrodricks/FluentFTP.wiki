@@ -2,7 +2,7 @@
 
 ### Logging methods
 
-*.NET Framework and .NET core*
+*Modern*
 
   - client.**OnLogEvent** - A property of `FtpClient`. Assign this to a callback that will be fired every time a message is logged.
 
@@ -10,7 +10,7 @@
   
   - FtpTrace.**LogToFile** - Set this to a file path to append all FTP communication to it. **Default:** false.
 
-*.NET Framework only (legacy)*
+*Legacy*
 
   - FtpTrace.**FlushOnWrite** - Flush trace listeners after writing each command. **Default:** true.
   
