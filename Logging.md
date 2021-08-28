@@ -1,6 +1,24 @@
 ## API
 
+### Logging methods
+
+*.NET Framework and .NET core*
+
   - client.**OnLogEvent** - A property of `FtpClient`. Assign this to a callback that will be fired every time a message is logged.
+
+  - FtpTrace.**LogToConsole** - Should FTP communication be be logged to the console? **Default:** false.
+  
+  - FtpTrace.**LogToFile** - Set this to a file path to append all FTP communication to it. **Default:** false.
+
+*.NET Framework only (legacy)*
+
+  - FtpTrace.**FlushOnWrite** - Flush trace listeners after writing each command. **Default:** true.
+  
+  - FtpTrace.**AddListener** - Add a logger to the system. [Learn more](#faq_trace)
+  
+  - FtpTrace.**RemoveListener** - Remove a logger from the system.
+
+### Logging settings
   
   - FtpTrace.**LogFunctions** - Include high-level function calls in logs? **Default:** true.
   
@@ -13,18 +31,6 @@
   - FtpTrace.**LogPrefix** - Log all messages prefixed with "FluentFTP". **Default:** false.
   
   - FtpTrace.**WriteLine** - Log a message or error to all registered listeners.
-
-  - FtpTrace.**LogToConsole** - Should FTP communication be be logged to the console? **Default:** false.
-  
-  - FtpTrace.**LogToFile** - Set this to a file path to append all FTP communication to it. **Default:** false.
-
-*.NET Framework only*
-
-  - FtpTrace.**FlushOnWrite** - Flush trace listeners after writing each command. **Default:** true.
-  
-  - FtpTrace.**AddListener** - Add a logger to the system. [Learn more](#faq_trace)
-  
-  - FtpTrace.**RemoveListener** - Remove a logger from the system.
 
 
 
