@@ -42,6 +42,12 @@ Auto connection attempts to find working connection settings in this order of pr
 
 **Protocol Preference:**
 
+1. Explicit FTPS (TLS) - very common
+2. Plaintext FTP - very common
+3. Implicit FTPS (SSL) - outdated and very rare
+
+**FTPS Protocol Preference:**
+
 1. `None` -  Allows the operating system to choose the best protocol to use, and to block protocols that are not secure.
 2. `Tls12 | Tls11` - TLS 1.2 or TLS 1.1 (TLS 1.3 is not yet stable in .NET Framework)
 3. `Tls` - TLS 1.0
