@@ -132,7 +132,7 @@
 <a name="faq_ftps"></a>
 ## How do I connect with SSL/TLS? / How do I use FTPS?
 
-First try [Auto Detection](https://github.com/robinrodricks/FluentFTP/wiki/Automatic-Connection#faq_autodetect) to calculate the most secure and compatible FTP connection settings that works with your FTP server.
+First try [Auto Connection](https://github.com/robinrodricks/FluentFTP/wiki/Automatic-Connection#faq_autoconnect) to calculate the most secure and compatible FTP connection settings that works with your FTP server.
 
 If you want to simply connect using FTP/FTPS and accept any server certificate:
 ```cs
