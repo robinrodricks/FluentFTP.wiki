@@ -54,11 +54,8 @@ Auto connection attempts to find working connection settings in this order of pr
 
 **Data Connection Type Preference:**
 
-1. `PASV` - We prefer passive as its the most reliable
-2. `EPSV` - Enhanced passive is not as well supported on servers
-3. `PORT` - PORT is an older connection type
-4. `EPRT` - Enhanced PORT is not as well supported on servers
-5. `PASVEX` - Modified enhanced passive which ignores the server-supplied host
+- For servers connected over IPV6, we use `EPSV` (enhanced passive)
+- For servers connected over IPV4, we try `PASV` (passive) failing which we use `PORT`
 
 **Encoding Type Preference:**
 
