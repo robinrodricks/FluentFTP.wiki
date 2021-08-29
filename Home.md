@@ -4,9 +4,7 @@
 
 - [Automatic Connection](/robinrodricks/FluentFTP/wiki/Automatic-Connection) - Auto detecting FTP/FTPS settings that work with your server
 
-- [FTP Connection](/robinrodricks/FluentFTP/wiki/FTP-Connection) - Connecting to a FTP server over plaintext HTTP
-
-- [FTPS Connection](/robinrodricks/FluentFTP/wiki/FTPS-Connection) - Connecting to a FTPS server over SSL/TLS
+- [FTP Connection](/robinrodricks/FluentFTP/wiki/FTP-Connection) - Connecting to an FTP/FTPS server
 
 - [FTPS Proxies](/robinrodricks/FluentFTP/wiki/FTPS-Proxies) - Connecting to an FTP/FTPS server through a Proxy
 
