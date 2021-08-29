@@ -1,10 +1,19 @@
 ## API
+  
+  - **[AutoConnect](https://github.com/robinrodricks/FluentFTP/wiki/Class-FtpClient-AutoConnect)**() - Automatically discover working FTP connection settings and use those to connect to the server. This method will intelligently try certain combinations of connection settings until it finds a working combination. The connection types are tried in this [order of preference](#faq_autoconnectorder).
 
   - **[AutoDetect](https://github.com/robinrodricks/FluentFTP/wiki/Class-FtpClient-AutoDetect)**() - Automatically discover working FTP connection settings and return those connection profiles. This method will try every possible connection type combination in a loop until it finds a working combination, and it will return the first found combination or all found combinations. The connection types are tried in this [order of preference](#faq_autoconnectorder).
   
-  - **[AutoConnect](https://github.com/robinrodricks/FluentFTP/wiki/Class-FtpClient-AutoConnect)**() - Automatically discover working FTP connection settings and use those to connect to the server. This method will try every possible connection type combination in a loop until it finds a working combination. The connection types are tried in this [order of preference](#faq_autoconnectorder).
-  
 
+
+<a name="faq_autoconnect"></a>
+## How do I auto-connect to an FTP or FTPS server?
+
+Use this code:
+```cs
+FtpClient client = new FtpClient(hostname, username, password); // or set Host & Credentials
+client.AutoConnect();
+```
 
 <a name="faq_autodetect"></a>
 ## How do I auto-detect the correct connection settings?
@@ -25,15 +34,6 @@ if (profiles.Count > 0){
 Once you find a working connection profile, use the generated code to quickly connect to your FTP server.
 
 
-<a name="faq_autoconnect"></a>
-## How do I auto-connect to an FTP or FTPS server?
-
-Use this code:
-```cs
-FtpClient client = new FtpClient(hostname, username, password); // or set Host & Credentials
-client.AutoConnect();
-```
-
 
 <a name="faq_autoconnectorder"></a>
 ## In what order of preference does an auto connection follow?
@@ -42,13 +42,10 @@ Auto connection attempts to find working connection settings in this order of pr
 
 **Protocol Preference:**
 
-1. `None` - Let the OS decide which TLS/SSL version to use
-2. `Tls12` - TLS 1.2 (TLS 1.3 is not yet stable in .NET Framework)
-3. `Tls11` - TLS 1.1
-4. `Tls` - TLS 1.0
-5. `Ssl3` - SSL 3.0 (obsolete, need to use TLS instead)
-6. `Ssl2` - SSL 2.0 (obsolete, need to use TLS instead)
-7. `Default` - Undefined/weird behaviour
+1. `None` -  Allows the operating system to choose the best protocol to use, and to block protocols that are not secure.
+2. `Tls12 | Tls11` - TLS 1.2 or TLS 1.1 (TLS 1.3 is not yet stable in .NET Framework)
+3. `Tls` - TLS 1.0
+4. `Default` - Undefined/weird behaviour
 
 **Data Connection Type Preference:**
 
@@ -60,5 +57,4 @@ Auto connection attempts to find working connection settings in this order of pr
 
 **Encoding Type Preference:**
 
-1. `UTF8` - We prefer Unicode encoding as there will be no issues with file and folder names
-2. `ASCII` - ASCII/ANSI is a fallback used for older servers
+1. `UTF8` - We always use Unicode if it can be supported by the server
