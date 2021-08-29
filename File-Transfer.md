@@ -3,9 +3,9 @@
 <a name="highlevel"></a>
 *High-level API:*
 
-  - **[Upload](https://github.com/robinrodricks/FluentFTP/wiki/Class-FtpClient-Upload)**() - Uploads a Stream or byte[] to the server. Returns true if succeeded, false if failed or file does not exist. Exceptions are thrown for critical errors. Supports very large files since it uploads data in chunks.
+  - **[Upload](https://github.com/robinrodricks/FluentFTP/wiki/Class-FtpClient-Upload)**() - Uploads a `Stream` or `byte[]` to the server. Returns true if succeeded, false if failed or file does not exist. Exceptions are thrown for critical errors. Supports very large files since it uploads data in chunks.
 
-  - **[Download](https://github.com/robinrodricks/FluentFTP/wiki/Class-FtpClient-Download)**() - Downloads a file from the server to a Stream or byte[]. Returns true if succeeded, false if failed or file does not exist. Exceptions are thrown for critical errors. Supports very large files since it downloads data in chunks.
+  - **[Download](https://github.com/robinrodricks/FluentFTP/wiki/Class-FtpClient-Download)**() - Downloads a file from the server to a `Stream` or `byte[]`. Returns true if succeeded, false if failed or file does not exist. Exceptions are thrown for critical errors. Supports very large files since it downloads data in chunks.
 
   - **[UploadFile](https://github.com/robinrodricks/FluentFTP/wiki/Class-FtpClient-UploadFile)**() - Uploads a file from the local file system to the server. Use `FtpExists.Append` to resume a partial upload. Returns [`FtpStatus`](https://github.com/robinrodricks/FluentFTP/wiki/Enum-FtpStatus) to indicate success, skipped or failed. Exceptions are thrown for critical errors. Supports very large files since it uploads data in chunks. Optionally [verifies the hash](https://github.com/robinrodricks/FluentFTP/wiki/File-Hashing#faq_verifyhash) of a file & retries transfer if hash mismatches. Provides detailed progress tracking and metrics via callbacks by sending an [`FtpProgress`](https://github.com/robinrodricks/FluentFTP/wiki/Class-FtpProgress) object.
 
