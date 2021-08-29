@@ -48,7 +48,7 @@ Mapping table documenting supported FTP commands and the corresponding API..
 
 | Command      			| API							| Description                  	|
 |---------------		|-----------					|---------------------------	|
-| **HASH**  			| GetChecksum() 					| Gets the hash of a file	|
+| **HASH**  			| GetChecksum() 					| Gets the hash of a file using various algorithms	|
 | **MD5**  				| GetChecksum()		| Gets the MD5 hash of a file	|
 | **XMD5**  			| GetChecksum()	| Gets the MD5 hash of a file	|
 | **XSHA1**  			| GetChecksum()| Gets the SHA-1 hash of a file	|
