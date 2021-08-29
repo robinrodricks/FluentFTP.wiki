@@ -67,4 +67,12 @@ Auto connection attempts to find working connection settings in this order of pr
 
 
 <a name="faq_autoconnectprops"></a>
-## What properties does an auto connection generate ?
+## What properties does an auto connection generate?
+
+Auto connection automatically calculates the best values for the [following properties](https://github.com/robinrodricks/FluentFTP/wiki/FTP-Connection#settings) in `FtpClient`:
+
+1. Port (unless a non-standard port is specified before calling `AutoConnect`)
+2. EncryptionMode
+3. SslProtocols
+4. DataConnectionType
+5. Encoding
