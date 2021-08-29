@@ -59,7 +59,7 @@ Auto connection attempts to find working connection settings in this order of pr
 
 **Encoding Type Preference:**
 
-1. `UTF8` - We always use Unicode if it can be supported by the server
+- `UTF8` - We always use Unicode if it can be supported by the server
 
 
 <a name="faq_autoconnectprops"></a>
