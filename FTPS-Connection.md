@@ -28,7 +28,7 @@
   
   - **DataConnectionEncryption** - Indicates if data channel transfers should be encrypted. **Default:** true.
   
-  - **SslProtocols** - Encryption protocols to use. **Default:** SslProtocols.Default.
+  - **SslProtocols** - Encryption protocols to use. **Default:** _Varying settings by platform_.
   
   - **SslBuffering** - Whether to use SSL Buffering to speed up data transfer during FTP operations. Turn this off if you are having random issues with FTPS/SSL file transfer. **Default:** FtpsBuffering.Auto.
   
