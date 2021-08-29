@@ -48,7 +48,6 @@ Auto connection attempts to find working connection settings in this order of pr
 
 **FTPS Protocol Preference:**
 
-1. `None` -  Allows the operating system to choose the best protocol to use, and to block protocols that are not secure.
 2. `Tls12 | Tls11` - TLS 1.2 or TLS 1.1 (TLS 1.3 is not yet stable in .NET Framework)
 3. `Tls` - TLS 1.0
 4. `Default` - Undefined/weird behaviour
