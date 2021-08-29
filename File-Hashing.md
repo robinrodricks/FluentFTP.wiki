@@ -9,6 +9,18 @@
   - **[HashAlgorithms](https://github.com/robinrodricks/FluentFTP/wiki/Enum-FtpHashAlgorithm)** - Get the hash types supported by the server, if any (represented by flags).
   
 
+## Examples
+
+### C#
+
+- [GetChecksum.cs](https://github.com/robinrodricks/FluentFTP/blob/master/FluentFTP.CSharpExamples/GetChecksum.cs)
+
+### VB.NET
+
+- [GetChecksum.vb](https://github.com/robinrodricks/FluentFTP/blob/master/FluentFTP.VBExamples/GetChecksum.vb)
+
+
+
 <a name="faq_comparefile"></a>
 ## How do I verify if a file has uploaded/downloaded correctly?
 
