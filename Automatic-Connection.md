@@ -59,8 +59,12 @@ Auto connection attempts to find working connection settings in this order of pr
 2. `EPSV` - Enhanced passive is not as well supported on servers
 3. `PORT` - PORT is an older connection type
 4. `EPRT` - Enhanced PORT is not as well supported on servers
-5. `PASVEX`
+5. `PASVEX` - Modified enhanced passive which ignores the server-supplied host
 
 **Encoding Type Preference:**
 
 1. `UTF8` - We always use Unicode if it can be supported by the server
+
+
+<a name="faq_autoconnectprops"></a>
+## What properties does an auto connection generate ?
