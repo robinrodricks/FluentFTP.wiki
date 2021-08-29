@@ -48,10 +48,9 @@ Mapping table documenting supported FTP commands and the corresponding API..
 
 | Command      			| API							| Description                  	|
 |---------------		|-----------					|---------------------------	|
-| **HASH**  			| GetHash() 					| Gets the hash of a file	|
-| **OPTS HASH**  		| GetHashAlgorithm() / SetHashAlgorithm() | Selects a hash algorithm	for HASH command |
-| **MD5**  				| GetChecksum() or GetMD5()		| Gets the MD5 hash of a file	|
-| **XMD5**  			| GetChecksum() or GetXMD5()	| Gets the MD5 hash of a file	|
-| **XSHA1**  			| GetChecksum() or GetXSHA1()	| Gets the SHA-1 hash of a file	|
-| **XSHA256**  			| GetChecksum() or GetXSHA256()	| Gets the SHA-256 hash of a file	|
-| **XSHA512**  			| GetChecksum() or GetXSHA512()	| Gets the SHA-512 hash of a file	|
+| **HASH**  			| GetChecksum() 					| Gets the hash of a file	|
+| **MD5**  				| GetChecksum()		| Gets the MD5 hash of a file	|
+| **XMD5**  			| GetChecksum()	| Gets the MD5 hash of a file	|
+| **XSHA1**  			| GetChecksum()| Gets the SHA-1 hash of a file	|
+| **XSHA256**  			| GetChecksum()| Gets the SHA-256 hash of a file	|
+| **XSHA512**  			| GetChecksum()	| Gets the SHA-512 hash of a file	|
