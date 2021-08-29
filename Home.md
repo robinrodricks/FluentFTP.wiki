@@ -2,11 +2,11 @@
 
 ### 1. Connect to your FTP server
 
-- [Automatic Connection](/robinrodricks/FluentFTP/wiki/Automatic-Connection) - Auto detecting FTP/FTPS settings that work with your server
+- [Automatic Connection](/robinrodricks/FluentFTP/wiki/Automatic-Connection) - Automatically connecting to an FTP/FTPS server by detecting correct connection settings.
 
-- [FTP Connection](/robinrodricks/FluentFTP/wiki/FTP-Connection) - Connecting to an FTP/FTPS server
+- [FTP Connection](/robinrodricks/FluentFTP/wiki/FTP-Connection) - Connecting to an FTP/FTPS server.
 
-- [FTPS Proxies](/robinrodricks/FluentFTP/wiki/FTPS-Proxies) - Connecting to an FTP/FTPS server through a Proxy
+- [FTPS Proxies](/robinrodricks/FluentFTP/wiki/FTPS-Proxies) - Connecting to an FTP/FTPS server through a Proxy.
 
 - [Custom Servers](/robinrodricks/FluentFTP/wiki/Custom-Servers) - How to handle custom FTP servers which behave differently.
 
