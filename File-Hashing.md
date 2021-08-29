@@ -84,4 +84,4 @@ All the possible configurations are:
 
 - If you are calling the low-level methods like `GetMD5` or `GetXCRC`, then you must check the `FtpClient.Capabilities` flags for the respective flag (XCRC, XMD5, XSHA1, XSHA256, XSHA512) before calling these methods.
 
-- If you are calling the high-level methods `GetHash` or `GetChecksum`, the `FtpHash` object returned has the method `ftpHash.Verify()` to check the result against a given stream or local file.
+- When you call the high-level method `GetChecksum`, the `FtpHash` object returned has the method `ftpHash.Verify()` to check the result against a given stream or local file.
