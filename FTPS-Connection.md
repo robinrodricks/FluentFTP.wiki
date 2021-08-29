@@ -18,7 +18,7 @@
 
 ## FTPS Settings
 
-*Set these before you call `Connect()`. You can [automatically detect FTPS connection settings](#faq_autodetect) that work with your server.*
+*Set these before you call `Connect()`. You can [automatically detect FTPS connection settings](#faq_autoconnect) that work with your server.*
 
   - **EncryptionMode** - Type of Encryption to use. **Default:** FtpEncryptionMode.None.
     - `Auto` connects in plaintext FTP and then attempts to upgrade to FTPS (TLS) if supported by the server.
