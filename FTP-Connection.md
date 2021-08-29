@@ -33,7 +33,7 @@
 
 ## Settings
 
-### Basic FTP Server settings
+### Important FTP Server settings
 
 *You can [automatically detect FTP connection settings](https://github.com/robinrodricks/FluentFTP/wiki/Automatic-Connection#faq_autoconnect) that work with your server.*
 
