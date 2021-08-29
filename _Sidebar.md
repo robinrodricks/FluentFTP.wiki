@@ -5,7 +5,6 @@
 - [Index](/robinrodricks/FluentFTP/wiki)
 - [Auto Connection](/robinrodricks/FluentFTP/wiki/Automatic-Connection)
 - [FTP Connection](/robinrodricks/FluentFTP/wiki/FTP-Connection)
-- [FTPS Connection](/robinrodricks/FluentFTP/wiki/FTPS-Connection)
 - [FTPS Proxies](/robinrodricks/FluentFTP/wiki/FTPS-Proxies)
 - [Custom Servers](/robinrodricks/FluentFTP/wiki/Custom-Servers)
 - [Server Information](/robinrodricks/FluentFTP/wiki/Server-Information)
