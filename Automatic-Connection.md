@@ -55,7 +55,7 @@ Auto connection attempts to find working connection settings in this order of pr
 **Data Connection Type Preference:**
 
 - For servers connected over IPV6, we use `EPSV` (enhanced passive)
-- For servers connected over IPV4, we try `PASV` (passive) failing which we use `PORT`
+- For servers connected over IPV4, we try `PASV` (passive) which has the widest support on FTP servers
 
 **Encoding Type Preference:**
 
