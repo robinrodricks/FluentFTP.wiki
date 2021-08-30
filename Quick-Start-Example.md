@@ -3,11 +3,9 @@
 This code demonstrates the simplest possible way to connect to an FTP server and perform FTP operations. See below for the same example using [async/await operators](#async-version).
 
 ```csharp
-// create an FTP client
-FtpClient client = new FtpClient("123.123.123.123");
-
-// specify the login credentials, unless you want to use the "anonymous" user account
-client.Credentials = new NetworkCredential("david", "pass123");
+// create an FTP client and specify the host, username and password
+// (delete the credentials to use the "anonymous" account)
+FtpClient client = new FtpClient("123.123.123.123", "david", "pass123");
 
 // connect to the server and automatically detect working FTP settings
 client.AutoConnect();
@@ -80,11 +78,9 @@ This code demonstrates how to connect to an FTP server and perform FTP operation
 
 
 ```csharp
-// create an FTP client
-FtpClient client = new FtpClient("123.123.123.123");
-
-// specify the login credentials, unless you want to use the "anonymous" user account
-client.Credentials = new NetworkCredential("david", "pass123");
+// create an FTP client and specify the host, username and password
+// (delete the credentials to use the "anonymous" account)
+FtpClient client = new FtpClient("123.123.123.123", "david", "pass123");
 
 // connect to the server and automatically detect working FTP settings
 await client.AutoConnectAsync();
