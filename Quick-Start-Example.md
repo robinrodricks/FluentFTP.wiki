@@ -86,8 +86,8 @@ FtpClient client = new FtpClient("123.123.123.123");
 // specify the login credentials, unless you want to use the "anonymous" user account
 client.Credentials = new NetworkCredential("david", "pass123");
 
-// begin connecting to the server
-await client.ConnectAsync();
+// connect to the server and automatically detect working FTP settings
+await client.AutoConnectAsync();
 
 // get a list of files and directories in the "/htdocs" folder
 foreach (FtpListItem item in await client.GetListingAsync("/htdocs")) {
