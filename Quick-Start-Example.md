@@ -31,8 +31,8 @@ foreach (FtpListItem item in client.GetListing("/htdocs")) {
 // upload a file
 client.UploadFile(@"C:\MyVideo.mp4", "/htdocs/MyVideo.mp4");
 
-// rename the uploaded file
-client.Rename("/htdocs/MyVideo.mp4", "/htdocs/MyVideo_2.mp4");
+// move the uploaded file
+client.MoveFile("/htdocs/MyVideo.mp4", "/htdocs/MyVideo_2.mp4");
 
 // download the file again
 client.DownloadFile(@"C:\MyVideo_2.mp4", "/htdocs/MyVideo_2.mp4");
@@ -105,8 +105,8 @@ foreach (FtpListItem item in await client.GetListingAsync("/htdocs")) {
 // upload a file
 await client.UploadFileAsync(@"C:\MyVideo.mp4", "/htdocs/MyVideo.mp4");
 
-// rename the uploaded file
-await client.RenameAsync("/htdocs/MyVideo.mp4", "/htdocs/MyVideo_2.mp4");
+// move the uploaded file
+await client.MoveFileAsync("/htdocs/MyVideo.mp4", "/htdocs/MyVideo_2.mp4");
 
 // download the file again
 await client.DownloadFileAsync(@"C:\MyVideo_2.mp4", "/htdocs/MyVideo_2.mp4");
