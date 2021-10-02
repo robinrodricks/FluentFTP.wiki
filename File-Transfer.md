@@ -7,9 +7,9 @@
 
   - **[Download](https://github.com/robinrodricks/FluentFTP/wiki/Class-FtpClient-Download)**() - Downloads a file from the server to a `Stream` or `byte[]`. Returns true if succeeded, false if failed or file does not exist. Exceptions are thrown for critical errors. Supports very large files since it downloads data in chunks.
 
-  - **[UploadFile](https://github.com/robinrodricks/FluentFTP/wiki/Class-FtpClient-UploadFile)**() - Uploads a file from the local file system to the server. Use `FtpExists.Append` to resume a partial upload. Returns [`FtpStatus`](https://github.com/robinrodricks/FluentFTP/wiki/Enum-FtpStatus) to indicate success, skipped or failed. Exceptions are thrown for critical errors. Supports very large files since it uploads data in chunks. Optionally [verifies the hash](https://github.com/robinrodricks/FluentFTP/wiki/File-Hashing#faq_verifyhash) of a file & retries transfer if hash mismatches. Provides detailed progress tracking and metrics via callbacks by sending an [`FtpProgress`](https://github.com/robinrodricks/FluentFTP/wiki/Class-FtpProgress) object.
+  - **[UploadFile](https://github.com/robinrodricks/FluentFTP/wiki/Class-FtpClient-UploadFile)**() - Uploads a file from the local file system to the server. Use `FtpRemoteExists.Resume` to resume a partial upload and `FtpRemoteExists.AddToEnd` to append the given data to the end. Returns [`FtpStatus`](https://github.com/robinrodricks/FluentFTP/wiki/Enum-FtpStatus) to indicate success, skipped or failed. Exceptions are thrown for critical errors. Supports very large files since it uploads data in chunks. Optionally [verifies the hash](https://github.com/robinrodricks/FluentFTP/wiki/File-Hashing#faq_verifyhash) of a file & retries transfer if hash mismatches. Provides detailed progress tracking and metrics via callbacks by sending an [`FtpProgress`](https://github.com/robinrodricks/FluentFTP/wiki/Class-FtpProgress) object.
 
-  - **[DownloadFile](https://github.com/robinrodricks/FluentFTP/wiki/Class-FtpClient-DownloadFile)**() - Downloads a file from the server to the local file system. Use `FtpLocalExists.Append` to resume a partial download. Returns [`FtpStatus`](https://github.com/robinrodricks/FluentFTP/wiki/Enum-FtpStatus) to indicate success, skipped or failed. Exceptions are thrown for critical errors. Supports very large files since it downloads data in chunks. Local directories are created if they do not exist. Optionally [verifies the hash](https://github.com/robinrodricks/FluentFTP/wiki/File-Hashing#faq_verifyhash) of a file & retries transfer if hash mismatches. Provides detailed progress tracking and metrics via callbacks by sending an [`FtpProgress`](https://github.com/robinrodricks/FluentFTP/wiki/Class-FtpProgress) object.
+  - **[DownloadFile](https://github.com/robinrodricks/FluentFTP/wiki/Class-FtpClient-DownloadFile)**() - Downloads a file from the server to the local file system. Use `FtpLocalExists.Resume` to resume a partial download. Returns [`FtpStatus`](https://github.com/robinrodricks/FluentFTP/wiki/Enum-FtpStatus) to indicate success, skipped or failed. Exceptions are thrown for critical errors. Supports very large files since it downloads data in chunks. Local directories are created if they do not exist. Optionally [verifies the hash](https://github.com/robinrodricks/FluentFTP/wiki/File-Hashing#faq_verifyhash) of a file & retries transfer if hash mismatches. Provides detailed progress tracking and metrics via callbacks by sending an [`FtpProgress`](https://github.com/robinrodricks/FluentFTP/wiki/Class-FtpProgress) object.
 
   - **[UploadFiles](https://github.com/robinrodricks/FluentFTP/wiki/Class-FtpClient-UploadFiles)**() - Uploads multiple files from the local file system to a single folder on the server. Returns the number of files uploaded. Skipped files are not counted. User-defined error handling for exceptions during file upload (ignore/abort/throw).  Optionally [verifies the hash](https://github.com/robinrodricks/FluentFTP/wiki/File-Hashing#faq_verifyhash) of a file & retries transfer if hash mismatches. Faster than calling `UploadFile()` multiple times. Provides detailed progress tracking and metrics via callbacks by sending an [`FtpProgress`](https://github.com/robinrodricks/FluentFTP/wiki/Class-FtpProgress) object.
 
@@ -22,7 +22,7 @@
   
   - **[OpenWrite](https://github.com/robinrodricks/FluentFTP/wiki/Class-FtpClient-OpenWrite)**() - *(Prefer using `Upload()` for uploading a `Stream` or `byte[]`)* Opens a stream to the specified file for writing. Returns a [standard `Stream`](#stream-handling), any data written will overwrite the file, or create the file if it does not exist. Please call `GetReply()` after you have successfully transfered the file to read the "OK" command sent by the server and prevent stale data on the socket.
   
-  - **[OpenAppend](https://github.com/robinrodricks/FluentFTP/wiki/Class-FtpClient-OpenAppend)**() - *(Prefer using `Upload()` with `FtpExists.Append` for uploading a `Stream` or `byte[]`)* Opens a stream to the specified file for appending. Returns a [standard `Stream`](#stream-handling), any data written wil be appended to the end of the file. Please call `GetReply()` after you have successfully transfered the file to read the "OK" command sent by the server and prevent stale data on the socket.
+  - **[OpenAppend](https://github.com/robinrodricks/FluentFTP/wiki/Class-FtpClient-OpenAppend)**() - *(Prefer using `Upload()` with `FtpRemoteExists.AddToEnd` for uploading a `Stream` or `byte[]`)* Opens a stream to the specified file for appending. Returns a [standard `Stream`](#stream-handling), any data written wil be appended to the end of the file. Please call `GetReply()` after you have successfully transfered the file to read the "OK" command sent by the server and prevent stale data on the socket.
 
 
 ## Settings
@@ -187,7 +187,7 @@ Using the new UploadFile() API:
 ```cs
 // we compare the length of the offline file vs the online file,
 // and only write the missing part to the server
-client.UploadFile("C:\bigfile.iso", "/htdocs/bigfile.iso", FtpExists.Append);
+client.UploadFile("C:\bigfile.iso", "/htdocs/bigfile.iso", FtpRemoteExists.Resume);
 ```
 
 
@@ -208,13 +208,19 @@ See this [post](https://github.com/robinrodricks/FluentFTP/pull/446#issuecomment
 <a name="faq_append"></a>
 ## How do I append to a file?
 
-Using the UploadFile() API:
+Using the UploadFile() API to upload only the newly added part of the file (eg. for log files):
 ```cs
 // append data to an existing copy of the file
 File.AppendAllText(@"C:\readme.txt", "text to be appended" + Environment.NewLine);
 
 // only the new part of readme.txt will be written to the server
-client.UploadFile("C:\readme.txt", "/htdocs/readme.txt", FtpExists.Append);
+client.UploadFile("C:\readme.txt", "/htdocs/readme.txt", FtpRemoteExists.Resume);
+```
+
+Using the UploadFile() API to upload the given file to the end of the remote file:
+```cs
+// the entire readme.txt will be written to the end of the file on the serer
+client.UploadFile("C:\readme.txt", "/htdocs/readme.txt", FtpRemoteExists.AddToEnd);
 ```
 
 Using the stream-based OpenAppend() API:
