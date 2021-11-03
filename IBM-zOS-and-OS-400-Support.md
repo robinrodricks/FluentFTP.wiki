@@ -151,7 +151,7 @@ and you can `CWD ..` , works also, even in the z/OS realm.
 
 
 
-## z/OS: How do I find out which directory I am in?
+## How do I find out which directory I am in?
 
 **GetPWD() for z/OS**
 
@@ -173,7 +173,7 @@ This works for all 4 z/OS realms.
 
 
 
-## z/OS: How do I check if I am at the root directory?
+## How do I check if I am at the root directory?
 
 To check if you are already "up at the top", use this snippet:
 
@@ -189,13 +189,13 @@ public bool AtRoot()
 ```
 
 
-## z/OS: How do I detect which realm my current working directory (CWD) is in?
+## How do I detect which realm my current working directory (CWD) is in?
 
 Get the result of a `PWD` and check the first character. If it is a single quote, it is the classic z/OS dataset realm, otherwise expect unix-like paths and filenames.
 
 
 
-## z/OS: How do I get the file size?
+## How do I get the file size?
 
 Since the z/OS CS FTP server does not support the SIZE command to get the file size, here is a quick way to get it (only works if the host file is known to exist):
 
@@ -215,7 +215,7 @@ private static long GetHostFileSize()
 
 
 
-## z/OS: How is the file size internally calculated?
+## How is the file size internally calculated?
 
 The code will supply a size for each entry according to the following table:
 
@@ -250,7 +250,7 @@ Size is returned from the hex length field of the load library listing format an
 
 
 
-## z/OS: How do I check if a file exists?
+## How do I check if a file exists?
 
 Please refer to PR #765
 
