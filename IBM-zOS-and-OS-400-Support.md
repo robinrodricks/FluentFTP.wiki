@@ -113,39 +113,39 @@ To list all datasets **below** a partly qualified z/OS realm path, you can appen
 
 ## How do I navigate directories?
 
-I do stuff like the following snippet:
+Use this to navigate directories:
 
 ```
-					string pwd = GetPWD(); // Execute a PWD
+string pwd = GetPWD(); // Execute a PWD
 
-					if (pwd[0] == '\'')
-					{
-						if (!InPDS)
-							FTP_Hostfile = "'" + pwd.Trim('\'') + entry.Name + "'";
-						else
-							FTP_Hostfile = "'" + pwd.Trim('\'') + "(" + entry.Name + ")'";
-					}
-					else
-						FTP_Hostfile = pwd + entry.Name;
+if (pwd[0] == '\'')
+{
+	if (!InPDS)
+		FTP_Hostfile = "'" + pwd.Trim('\'') + entry.Name + "'";
+	else
+		FTP_Hostfile = "'" + pwd.Trim('\'') + "(" + entry.Name + ")'";
+}
+else
+	FTP_Hostfile = pwd + entry.Name;
 
-					// and now do the ftp download...
+// and now do the FTP download...
 ```
 
 
-You can of course also `CWD` qualifier by qualifier, like this:
+You can also `CWD` qualifier by qualifier, like this:
 
 ```
-			string zosPath = "'MYUSER.'";
-			FTP_Sess.Execute("CWD " + zosPath);
-			FtpListItem[] list1 = FTP_Sess.GetListing("", FtpListOption.NoPath);
+string zosPath = "'MYUSER.'";
+FTP_Sess.Execute("CWD " + zosPath);
+FtpListItem[] list1 = FTP_Sess.GetListing("", FtpListOption.NoPath);
 
-			string zosPath = "PRODUCT";
-			FTP_Sess.Execute("CWD " + zosPath);
-			FtpListItem[] list2 = FTP_Sess.GetListing("", FtpListOption.NoPath);
+string zosPath = "PRODUCT";
+FTP_Sess.Execute("CWD " + zosPath);
+FtpListItem[] list2 = FTP_Sess.GetListing("", FtpListOption.NoPath);
 
-			string zosPath = "CLIB";
-			FTP_Sess.Execute("CWD " + zosPath);
-			FtpListItem[] list3 = FTP_Sess.GetListing("", FtpListOption.NoPath);
+string zosPath = "CLIB";
+FTP_Sess.Execute("CWD " + zosPath);
+FtpListItem[] list3 = FTP_Sess.GetListing("", FtpListOption.NoPath);
 ```
 and you can `CWD ..` , works also, even in the z/OS realm. 
 
@@ -203,14 +203,14 @@ Since the z/OS CS FTP server does not support the SIZE command to get the file s
 FTP_Hostfile = "'SYS1.LINKLIB(IEFBR14)'";
 ...
 ...
-        private static long GetHostFileSize()
-        {
-            FtpListItem[] list = FTP_Sess.GetListing(FTP_Hostfile);
-            if (list.Length == 1)
-                return list[0].Size;
-            else
-                return 0;
-        }
+private static long GetHostFileSize()
+{
+	FtpListItem[] list = FTP_Sess.GetListing(FTP_Hostfile);
+	if (list.Length == 1)
+		return list[0].Size;
+	else
+		return 0;
+}
 ```
 
 
