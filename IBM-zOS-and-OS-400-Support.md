@@ -166,7 +166,7 @@ FtpListItem entry = entries[0]; // as an example, take the first entry.
 if (cwd[0] == '\'') // z/OS realm
 {
 	// Check entry type. If it is not "Dataset", it must be Member or MemberU
-	if (FTP_Sess.GetzOSListRealm() != FtpzOSListRealm.Dataset) //
+	if (FTP_Sess.GetZOSListRealm() != FtpZOSListRealm.Dataset) //
 		 // remove quotes, add "(membername from GetListing())" and requote
 		FTP_Hostfile = "'" + cwd.Trim('\'') + "(" + entry.Name + ")'";
 	else
@@ -206,16 +206,16 @@ You can use `SetWorkingDirectory("..")` from such a root, but there no way to ge
 
 Get the result of a PWD and check the first character. If it is a single quote, it is the classic z/OS dataset realm, otherwise expect unix-like paths and filenames.
 
-You can use `GetzOSListRealm()` to do exactly that. You will be given `FtpzOSListRealm.Unix`, `FtpzOSListRealm.Dataset`, `FtpzOSListRealm.Member` or `FtpzOSListRealm.MemberU`
+You can use `GetZOSListRealm()` to do exactly that. You will be given `FtpZOSListRealm.Unix`, `FtpZOSListRealm.Dataset`, `FtpZOSListRealm.Member` or `FtpZOSListRealm.MemberU`
 
-**Note** that this tells you how the z/OS GetListing "directory" parser would parse the listing if you were to call `GetListing("", FtpListOption.NoPath)` at that location. So a result of `FtpzOSListRealm.Member` does **not** mean that the current working directory **is a member (of a PDS)**. It rather means, you will get a list of members and that the current working directory is a partitioned dataset.
+**Note** that this tells you how the z/OS GetListing "directory" parser would parse the listing if you were to call `GetListing("", FtpListOption.NoPath)` at that location. So a result of `FtpZOSListRealm.Member` does **not** mean that the current working directory **is a member (of a PDS)**. It rather means, you will get a list of members and that the current working directory is a partitioned dataset.
 
 ## How do I get the file size?
 
 Since the z/OS CS FTP server does not support the SIZE command to get the file size, here is a quick way to get it (only works if the host file is known to exist):
 
 ```
-long size = client.GetzOSFileSize("'GEEK.PRODUCTS.LOADLIB(FLXWTO)'");
+long size = client.GetZOSFileSize("'GEEK.PRODUCTS.LOADLIB(FLXWTO)'");
 ```
 
 It handles all the slash, single-quote, parentheses mangling that is needed for z/OS realms. This file size is subject to the same caveats as noted in the file size table further down. 
