@@ -30,7 +30,7 @@ Return values can be:
 Check if the current working directory is the root directory of the file system. (Lexical checks are done to determine it)
 
 Example:
-```
+```csharp
 client.SetWorkingDirectory("'GEEK.PRODUCT.LLIB'");
 bool isr = client.IsRoot();
 ```
@@ -41,7 +41,7 @@ There are 2 realms that FluentFTP supports, and here is some example code for bo
 
 **Native z/OS realm:**
 
-```
+```csharp
 string zosPath = "'SYS1.'"; // you can also use 'SYS1', both work
 
 client.SetWorkingDirectory(zosPath);
@@ -51,7 +51,7 @@ string fullName = zosPath.Trim('\'').Trim('.') + '.' + list[0].FullName.Remove(0
 
 **USS (linux-like) realm:**
 
-```
+```csharp
 string zosPath = "/projects";
 
 FtpListItem[] list = client.GetListing(zosPath);
@@ -73,7 +73,7 @@ When you call GetListing, there are 4 types of listing that are implemented in o
 
 The following test program demonstrates the differences between the various z/OS filesytems:
 
-```
+```csharp
 FtpClient client = new FtpClient();
 client.Host = "ftps://xxxxxxx.xxxxx.com";
 client.Credentials.UserName = "myuser";
@@ -124,7 +124,7 @@ You can use `GetListing()` with an empty path and with `FtpListOption.NoPath`, w
 
 This in turn means that you must `SetWorkingDirectory()` to go to the desired working directory before doing the `GetListing("", FtpListOption.NoPath`.
 
-```
+```csharp
 string zosPath = "'MYUSER.PRODUCT.CLIB'";
 client.SetWorkingDirectory(zosPath);
 FtpListItem[] list1 = client.GetListing("", FtpListOption.NoPath);
@@ -143,7 +143,7 @@ To list all datasets below a partly qualified z/OS realm path, you can append `*
 Use this to set up host file paths from `GetListing()`results:
 **Note** that this example uses **Alternative #1** 
 
-```
+```csharp
 FtpClient client = new FtpClient();
 client.Host = "ftps://xxxxxxx.xxxxx.com";
 client.Credentials.UserName = "myuser";
@@ -186,7 +186,7 @@ client.Disconnect();
 
 To find out where you are, use `GetWorkingDirectory()`.
 
-```
+```csharp
 string pwd = client.GetWorkingDirectory();
 
 // pwd examples:
@@ -214,7 +214,7 @@ You can use `GetZOSListRealm()` to do exactly that. You will be given `FtpZOSLis
 
 Since the z/OS CS FTP server does not support the SIZE command to get the file size, here is a quick way to get it (only works if the host file is known to exist):
 
-```
+```csharp
 long size = client.GetZOSFileSize("'GEEK.PRODUCTS.LOADLIB(FLXWTO)'");
 ```
 
@@ -261,7 +261,7 @@ XDSS 'GEEK.TESTPROG.ASM'
 
 Note that you will very likely not be able to enter the XDSS FTP subcommand at your favorite ftp client. If you want test it, you need to use it from your FluentFTP session programatically, like in this snippet:
 
-```
+```csharp
 long LRECL;
 
 if (entry.Type == FtpFileSystemObjectType.Directory)
