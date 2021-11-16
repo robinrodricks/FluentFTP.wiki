@@ -215,9 +215,7 @@ You can use `GetzOSListRealm()` to do exactly that. You will be given `FtpzOSLis
 Since the z/OS CS FTP server does not support the SIZE command to get the file size, here is a quick way to get it (only works if the host file is known to exist):
 
 ```
-			string path= "'GEEK.PRODUCTS.LOADLIB(FLXWTO)'";
-
-			long size = FTP_Sess.GetzOSFileSize(CWD);
+long size = client.GetzOSFileSize("'GEEK.PRODUCTS.LOADLIB(FLXWTO)'");
 ```
 
 It handles all the slash, single-quote, parentheses mangling that is needed for z/OS realms. This file size is subject to the same caveats as noted in the file size table further down. 
