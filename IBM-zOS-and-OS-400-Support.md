@@ -1,7 +1,7 @@
 
 FluentFTP has extensive support for all variants of IBM z/OS and OS/400 Servers.
 
-Major credits for our excellent IBM support go to [FanDjango](https://github.com/FanDjango).
+Major credits for our excellent IBM support go to [Michael Stiemke](https://github.com/FanDjango).
 
 ## Realms
 There are 2 realms that FluentFTP supports, and here is some example code for both realms:
