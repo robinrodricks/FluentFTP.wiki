@@ -15,7 +15,7 @@
 - [File Management](/robinrodricks/FluentFTP/wiki/File-Management)
 - [File Permissions](/robinrodricks/FluentFTP/wiki/File-Permissions)
 - [File Hashing](/robinrodricks/FluentFTP/wiki/File-Hashing)
-- [IBM z/OS and OS 400](/robinrodricks/FluentFTP/wiki/IBM-zOS-and-OS-400-Support)
+- [IBM z/OS and OS/400](/robinrodricks/FluentFTP/wiki/IBM-zOS-and-OS-400-Support)
 - [FXP Server To Server](/robinrodricks/FluentFTP/wiki/FXP-Server-To-Server)
 - [Timezone Conversion](/robinrodricks/FluentFTP/wiki/Timezone-Conversion)
 - [Logging](/robinrodricks/FluentFTP/wiki/Logging)
