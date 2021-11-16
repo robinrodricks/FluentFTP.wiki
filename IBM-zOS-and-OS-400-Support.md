@@ -25,6 +25,15 @@ Return values can be:
 
 - `FtpzOSListRealm.MemberU` The current working directory fully qualifies a partitioned dataset and it is a RECFM=U dataset. You could now list the members.
 
+### IsRoot
+
+Check if the current working directory is the root directory of the file system. (Lexical checks are done to determine it)
+
+Example:
+```
+client.SetWorkingDirectory("'GEEK.PRODUCT.LLIB'");
+bool isr = client.IsRoot();
+```
 
 
 ## Realms
