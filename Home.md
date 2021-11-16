@@ -28,6 +28,8 @@
 
 - [File Hashing](/robinrodricks/FluentFTP/wiki/File-Hashing) - Hashing and CRC checks to validate file transfers
 
+- [IBM z/OS and OS/400](/robinrodricks/FluentFTP/wiki/IBM-zOS-and-OS-400-Support) - Special API to work with IBM file systems
+
 - [FXP Server To Server](/robinrodricks/FluentFTP/wiki/FXP-Server-To-Server) - Directly transfer files from one FTP server to another
 
 - [Timezone Conversion](/robinrodricks/FluentFTP/wiki/Timezone-Conversion) - Controls how FTP timestamps are converted
