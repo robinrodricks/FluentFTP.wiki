@@ -11,7 +11,9 @@ Returns the true file size in bytes for any z/OS file system object.
 
 ### GetzOSListRealm()
 
-Returns a value of the enum `FtpzOSListRealm` to describe the z/OS realm of the current working directory:
+Returns a value of the enum `FtpzOSListRealm` to describe the z/OS realm of the current working directory.
+
+Return values can be:
 
 - `FtpzOSListRealm.Invalid` - Current server type and OS are not z/OS.
 
