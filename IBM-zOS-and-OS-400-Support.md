@@ -5,25 +5,25 @@ Major credits for our excellent IBM support go to [Michael Stiemke](https://gith
 
 ## API
 
-### GetzOSFileSize()
+### GetZOSFileSize()
 
 Returns the true file size in bytes for any z/OS file system object.
 
-### GetzOSListRealm()
+### GetZOSListRealm()
 
-Returns a value of the enum `FtpzOSListRealm` to describe the z/OS realm of the current working directory.
+Returns a value of the enum `FtpZOSListRealm` to describe the z/OS realm of the current working directory.
 
 Return values can be:
 
-- `FtpzOSListRealm.Invalid` - Current server type and OS are not z/OS.
+- `FtpZOSListRealm.Invalid` - Current server type and OS are not z/OS.
 
-- `FtpzOSListRealm.Unix` when the current working directory is in the unix (HFS / USS) realm.
+- `FtpZOSListRealm.Unix` when the current working directory is in the unix (HFS / USS) realm.
 
-- `FtpzOSListRealm.Dataset` when the current working directory is in the general z/OS dataset realm. Note: This value is returned both for directories that represent an existing dataset ( which is then by nature sequential (DSROG PS)) or a directory that is not yet fully qualified .
+- `FtpZOSListRealm.Dataset` when the current working directory is in the general z/OS dataset realm. Note: This value is returned both for directories that represent an existing dataset ( which is then by nature sequential (DSROG PS)) or a directory that is not yet fully qualified .
 
-- `FtpzOSListRealm.Member` The current working directory fully qualifies a partitioned dataset. You could now list the members.
+- `FtpZOSListRealm.Member` The current working directory fully qualifies a partitioned dataset. You could now list the members.
 
-- `FtpzOSListRealm.MemberU` The current working directory fully qualifies a partitioned dataset and it is a RECFM=U dataset. You could now list the members.
+- `FtpZOSListRealm.MemberU` The current working directory fully qualifies a partitioned dataset and it is a RECFM=U dataset. You could now list the members.
 
 ### IsRoot
 
