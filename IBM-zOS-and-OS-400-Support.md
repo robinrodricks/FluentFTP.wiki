@@ -92,9 +92,9 @@ You can use `GetListing()` with an empty path and with `FtpListOption.NoPath`, w
 This in turn means that you must `SetWorkingDirectory()` to go to the desired working directory before doing the `GetListing("", FtpListOption.NoPath`.
 
 ```
-	string zosPath = "'MYUSER.PRODUCT.CLIB'";
-	FTP_Sess.SetWorkingDirectory(zosPath);
-	FtpListItem[] list1 = FTP_Sess.GetListing("", FtpListOption.NoPath);
+string zosPath = "'MYUSER.PRODUCT.CLIB'";
+FTP_Sess.SetWorkingDirectory(zosPath);
+FtpListItem[] list1 = FTP_Sess.GetListing("", FtpListOption.NoPath);
 ```
 
 This currently means that the `item.FullName` returned by `GetListing(..)` is not correct at this time (because of the `FtpListOption.NoPath`). You need to do it yourself: Use `zosPATH` and depending on the situation of the item (i.e. HFS/USS, Dataset, Member), use slashes, periods, single quotes and parentheses (when the item is a member) to fix up `item.FullName` yourself. _To be fixed soon._
