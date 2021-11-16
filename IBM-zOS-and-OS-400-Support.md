@@ -44,8 +44,8 @@ There are 2 realms that FluentFTP supports, and here is some example code for bo
 ```
 string zosPath = "'SYS1.'"; // you can also use 'SYS1', both work
 
-FTP_Sess.SetWorkingDirectory(zosPath);
-FtpListItem[] list = FTP_Sess.GetListing("", FtpListOption.NoPath);
+client.SetWorkingDirectory(zosPath);
+FtpListItem[] list = client.GetListing("", FtpListOption.NoPath);
 string fullName = zosPath.Trim('\'').Trim('.') + '.' + list[0].FullName.Remove(0, 1);
 ```
 
@@ -54,7 +54,7 @@ string fullName = zosPath.Trim('\'').Trim('.') + '.' + list[0].FullName.Remove(0
 ```
 string zosPath = "/projects";
 
-FtpListItem[] list = FTP_Sess.GetListing(zosPath);
+FtpListItem[] list = client.GetListing(zosPath);
 string fullName = list[0].FullName;
 ```
 
@@ -74,35 +74,35 @@ When you call GetListing, there are 4 types of listing that are implemented in o
 The following test program demonstrates the differences between the various z/OS filesytems:
 
 ```
-FtpClient FTP_Sess = new FtpClient();
-FTP_Sess.Host = "ftps://xxxxxxx.xxxxx.com";
-FTP_Sess.Credentials.UserName = "myuser";
-FTP_Sess.Credentials.Password = "secret";
-FTP_Sess.ValidateAnyCertificate = false;
-FTP_Sess.ValidateCertificate += new FtpSslValidation(OnValidateCertificate);
+FtpClient client = new FtpClient();
+client.Host = "ftps://xxxxxxx.xxxxx.com";
+client.Credentials.UserName = "myuser";
+client.Credentials.Password = "secret";
+client.ValidateAnyCertificate = false;
+client.ValidateCertificate += new FtpSslValidation(OnValidateCertificate);
 
-FTP_Sess.AutoConnect();
+client.AutoConnect();
 
 // Member Listing non loadlib
 string zosPath = "'MYUSER.PRODUCT.CLIB'";
-FTP_Sess.SetWorkingDirectory(zosPath);
-FtpListItem[] list1 = FTP_Sess.GetListing("", FtpListOption.NoPath);
+client.SetWorkingDirectory(zosPath);
+FtpListItem[] list1 = client.GetListing("", FtpListOption.NoPath);
 
 // Member listing loadlib
 zosPath = "'SYS1.V1R3M0.SEAGALT'";
-FTP_Sess.SetWorkingDirectory(zosPath);
-FtpListItem[] list2 = FTP_Sess.GetListing("", FtpListOption.NoPath);
+client.SetWorkingDirectory(zosPath);
+FtpListItem[] list2 = client.GetListing("", FtpListOption.NoPath);
 
 // Dataset listing
 zosPath = "'MYUSER.'";
-FTP_Sess.SetWorkingDirectory(zosPath);
-FtpListItem[] list3 = FTP_Sess.GetListing("", FtpListOption.NoPath);
+client.SetWorkingDirectory(zosPath);
+FtpListItem[] list3 = client.GetListing("", FtpListOption.NoPath);
 
 // USS file listing
 zosPath = "/projects";
-FtpListItem[] list4 = FTP_Sess.GetListing(zosPath);
+FtpListItem[] list4 = client.GetListing(zosPath);
 
-FTP_Sess.Disconnect();
+client.Disconnect();
 ```
 
 ## History
@@ -126,8 +126,8 @@ This in turn means that you must `SetWorkingDirectory()` to go to the desired wo
 
 ```
 string zosPath = "'MYUSER.PRODUCT.CLIB'";
-FTP_Sess.SetWorkingDirectory(zosPath);
-FtpListItem[] list1 = FTP_Sess.GetListing("", FtpListOption.NoPath);
+client.SetWorkingDirectory(zosPath);
+FtpListItem[] list1 = client.GetListing("", FtpListOption.NoPath);
 ```
 
 This currently means that the `item.FullName` returned by `GetListing(..)` is not correct at this time (because of the `FtpListOption.NoPath`). You need to do it yourself: Use `zosPATH` and depending on the situation of the item (i.e. HFS/USS, Dataset, Member), use slashes, periods, single quotes and parentheses (when the item is a member) to fix up `item.FullName` yourself. _To be fixed soon._
@@ -144,29 +144,29 @@ Use this to set up host file paths from `GetListing()`results:
 **Note** that this example uses **Alternative #1** 
 
 ```
-FtpClient FTP_Sess = new FtpClient();
-FTP_Sess.Host = "ftps://xxxxxxx.xxxxx.com";
-FTP_Sess.Credentials.UserName = "myuser";
-FTP_Sess.Credentials.Password = "secret";
-FTP_Sess.ValidateAnyCertificate = false;
-FTP_Sess.ValidateCertificate += new FtpSslValidation(OnValidateCertificate);
+FtpClient client = new FtpClient();
+client.Host = "ftps://xxxxxxx.xxxxx.com";
+client.Credentials.UserName = "myuser";
+client.Credentials.Password = "secret";
+client.ValidateAnyCertificate = false;
+client.ValidateCertificate += new FtpSslValidation(OnValidateCertificate);
 
-FTP_Sess.AutoConnect();
+client.AutoConnect();
 
 string FTP_Hostfile;
 
 string cwd = "'GEEK.PRODUCTS.LOADLIB'"; // Known to exist, PDS
 
-FTP_Sess.SetWorkingDirectory(cwd);  // Position to there
+client.SetWorkingDirectory(cwd);  // Position to there
 
-FtpListItem[] entries = FTP_Sess.GetListing("", FtpListOption.NoPath);
+FtpListItem[] entries = client.GetListing("", FtpListOption.NoPath);
 
 FtpListItem entry = entries[0]; // as an example, take the first entry. 
 
 if (cwd[0] == '\'') // z/OS realm
 {
 	// Check entry type. If it is not "Dataset", it must be Member or MemberU
-	if (FTP_Sess.GetZOSListRealm() != FtpZOSListRealm.Dataset) //
+	if (client.GetZOSListRealm() != FtpZOSListRealm.Dataset) //
 		 // remove quotes, add "(membername from GetListing())" and requote
 		FTP_Hostfile = "'" + cwd.Trim('\'') + "(" + entry.Name + ")'";
 	else
@@ -179,7 +179,7 @@ else // HFS / USS realm
 
 // and now do something with FTP_Hostfile, perhaps download or upload
 
-FTP_Sess.Disconnect();
+client.Disconnect();
 ```
 
 ## How do I find out which directory I am in?
@@ -187,7 +187,7 @@ FTP_Sess.Disconnect();
 To find out where you are, use `GetWorkingDirectory()`.
 
 ```
-string pwd = FTP_Sess.GetWorkingDirectory();
+string pwd = client.GetWorkingDirectory();
 
 // pwd examples:
 // 'GEEK.PRODUCTS.LOADLIB' This dataset exists.
@@ -270,7 +270,7 @@ if (entry.Type == FtpFileSystemObjectType.Directory)
 	if (pwd[0] == '\'')
 	{
 		LRECL = 0;
-		FtpReply response = FTP_Sess.Execute("XDSS '" + pwd.Trim('\'') + entry.Name + "'");
+		FtpReply response = client.Execute("XDSS '" + pwd.Trim('\'') + entry.Name + "'");
 		if (response.Success)
                         {
 				// SITE PDSTYPE=PDSE RECFM=FB BLKSIZE=16000 DIRECTORY=1 LRECL=80 PRIMARY=3 SECONDARY=110 TRACKS EATTR=SYSTEM
