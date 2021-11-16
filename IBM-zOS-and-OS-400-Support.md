@@ -1,7 +1,7 @@
 
 FluentFTP has extensive support for all variants of IBM z/OS and OS/400 Servers.
 
-Major credits for our excellent IBM support go to [Michael Stiemke](https://github.com/FanDjango).
+All credits for the following IBM z/OS API and documentation go to [Michael Stiemke](https://github.com/FanDjango).
 
 ## API
 
@@ -253,9 +253,11 @@ Not tricky at all: Since the introduction of MVSPUT and MVSGET FTP subcommands (
 
 Here is an example:
 
+```
 XDSS 'GEEK.TESTPROG.ASM'
 200-LASTREF=2021/10/18 DSEMPTY=FALSE
 200 SITE PDSTYPE=PDSE RECFM=FB BLKSIZE=16000 DIRECTORY=1 LRECL=80 PRIMARY=3 SECONDARY=110 TRACKS EATTR=SYSTEM
+```
 
 Note that you will very likely not be able to enter the XDSS FTP subcommand at your favorite ftp client. If you want test it, you need to use it from your FluentFTP session programatically, like in this snippet:
 
