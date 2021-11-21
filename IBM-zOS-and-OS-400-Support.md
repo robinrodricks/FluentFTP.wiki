@@ -130,13 +130,70 @@ client.SetWorkingDirectory(zosPath);
 FtpListItem[] list1 = client.GetListing("", FtpListOption.NoPath);
 ```
 
-This currently means that the `item.FullName` returned by `GetListing(..)` is not correct at this time (because of the `FtpListOption.NoPath`). You need to do it yourself: Use `zosPATH` and depending on the situation of the item (i.e. HFS/USS, Dataset, Member), use slashes, periods, single quotes and parentheses (when the item is a member) to fix up `item.FullName` yourself. _To be fixed soon._
-
 **Alternative #2**
 
-You can use `GetListing()` with a z/OS realm path and **without** `FtpListOption.NoPath`. If the dataset exists, you will get a list with one entry. Otherwise your list will be empty.
+You can use `GetListing()` with a z/OS realm path and **without**  `FtpListOption.NoPath`. If the dataset exists, you will get a list with one entry. Otherwise your list will be empty.
 
 To list all datasets below a partly qualified z/OS realm path, you can append `*`. To list all members of a partitioned dataset, append `(*)`.
+
+**Samples**
+```csharp
+// HFS with path
+FtpListItem[] Listu1 = client.GetListing("/projects");
+
+// HFS with NoPath option
+client.SetWorkingDirectory("/projects");
+FtpListItem[] Listu2 = client.GetListing("", FtpListOption.NoPath);
+
+// z/OS with path
+FtpListItem[] Lista1 = client.GetListing("PRODUCTS.*");
+FtpListItem[] Lista2 = client.GetListing("PRODUCTS.CLIB(*)");
+FtpListItem[] Lista3 = client.GetListing("PRODUCTS.CLIB");
+FtpListItem[] Lista4 = client.GetListing("'GEEK.PRODUCTS.*'");
+FtpListItem[] Lista5 = client.GetListing("'GEEK.PRODUCTS.CLIB(*)'");
+FtpListItem[] Lista6 = client.GetListing("'GEEK.PRODUCTS.CLIB'");
+
+// z/OS with NoPath option
+client.SetWorkingDirectory("'GEEK'");
+client.SetWorkingDirectory("PRODUCTS");
+FtpListItem[] Listb1 = client.GetListing("", FtpListOption.NoPath);
+client.SetWorkingDirectory("PRODUCTS.CLIB");
+FtpListItem[] Listb2 = client.GetListing("", FtpListOption.NoPath);
+```
+
+`.FullName` is now set correctly in all these scenarios.
+
+**Additional notes**
+
+The IBM CS FTP server default behaviour/setup as configured might make `GetListing(...)` fail. Make sure the following settings are in effect:
+
+`DIRECTORYMODE FALSE`
+`QUOTESOVERRIDE TRUE`
+
+These settings are the default. You could change them in the FTP server configuration and if this is not possible for you, you can set these in the FTP session dynamically.
+
+You want:
+```csharp
+client.Execute("SITE DATASETMODE")
+client.Execute("SITE QUOTESOVERRIDE")
+``` 
+
+You can check if these settings are in effect by using a `STAT` command. Search for these lines in the answer:
+
+```
+stat      
+ >>> STAT
+...
+211-Data set mode.  (Do not treat each qualifier as a directory.)
+...
+211-Single quotes will override the current working directory.
+...
+```
+
+
+**FluentFTP** will attempt to configure these settings on connection automatically if it detects the IBM CS FTP z/OS server.
+
+In case your IBM CS FTP server reports that is supports features like `SIZE`, `MDTM` and `UTF8`, this is fine but be aware that these features are only relevant to FTP actions against unix (HFS) files.
 
 ## How do I set up host file paths?
 
