@@ -11,7 +11,7 @@
 ## FAQs
 
 <a name="faq_loginproxy"></a>
-### How do I login with an HTTP1.1 FTP proxy?
+### How do I login with an HTTP 1.1 FTP proxy?
 
 Create a new instance of one of the proxy classes and then use any of the [available API](https://github.com/robinrodricks/FluentFTP/wiki) to control the connection. For example:
 
@@ -62,6 +62,7 @@ client.DeleteFile("/htdocs/MyVideo_2.mp4");
 client.Disconnect();
 ```
 
+<a name="faq_loginsocksproxy"></a>
 ### How do I login with a SOCKS5 proxy?
 
 ```csharp
@@ -110,10 +111,6 @@ client.DeleteFile("/htdocs/MyVideo_2.mp4");
 // disconnect! good bye!
 client.Disconnect();
 ```
-
-
-```
-
 
 ### How does the SOCKS5 proxy work?
 
