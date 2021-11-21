@@ -1,10 +1,12 @@
 ## API
 
-  - **new [FtpClientHttp11Proxy](https://github.com/robinrodricks/FluentFTP/wiki/Class-FtpClientHttp11Proxy)**() - Creates a new FTP client to connect using an HTTP 1.1 proxy.
+  - **new FtpClientSocks5Proxy**() - Creates a new FTP client to connect to an FTP server using a SOCKS5 proxy.
+
+  - **new [FtpClientHttp11Proxy](https://github.com/robinrodricks/FluentFTP/wiki/Class-FtpClientHttp11Proxy)**() - Creates a new FTP client to connect to an FTP server using an HTTP 1.1 proxy.
   
-  - **new [FtpClientUserAtHostProxy](https://github.com/robinrodricks/FluentFTP/wiki/Class-FtpClientUserAtHostProxy)**() - Creates a new FTP client to connect using a User@Host proxy.
+  - **new [FtpClientUserAtHostProxy](https://github.com/robinrodricks/FluentFTP/wiki/Class-FtpClientUserAtHostProxy)**() - Creates a new FTP client to connect to an FTP server using a User@Host proxy.
   
-  - **new [FtpClientBlueCoatProxy](https://github.com/robinrodricks/FluentFTP/wiki/Class-FtpClientBlueCoatProxy)**() - Creates a new FTP client to connect using the BlueCoat proxy.
+  - **new [FtpClientBlueCoatProxy](https://github.com/robinrodricks/FluentFTP/wiki/Class-FtpClientBlueCoatProxy)**() - Creates a new FTP client to connect to an FTP server using the BlueCoat proxy.
   
 ## FAQs
 
@@ -60,3 +62,19 @@ client.DeleteFile("/htdocs/MyVideo_2.mp4");
 client.Disconnect();
 ```
 
+### How does the SOCKS5 proxy work?
+
+The `FtpClientSocks5Proxy` supports the SOCKS5 protocol as specified in [RFC1928 spec](https://datatracker.ietf.org/doc/html/rfc1928).
+
+It has been tested against VSFTPD using Dante as a SOCKS proxy, both locally and against an Azure installation, where the FTP was running on a local address.
+
+
+### How do I test a connection using a SOCKS5 proxy?
+
+You will need to install [Docker](https://www.docker.com/products/docker-desktop) on your dev machine.
+
+Docker commands to spin up a local copy for testing:
+
+`docker run -d --restart=always -p 9020:20 -p 9021:21 -p 9100-9110:9100-9110 -e FTP_USER=ftp -e FTP_PASS=ftp -e PASV_ADDRESS=172.18.144.1 -e PASV_MIN_PORT=9100 -e PASV_MAX_PORT=9110 -v /data/ftp:/home/vsftpd fauria/vsftpd`
+
+`docker run -d -p 1080:1080 wernight/dante`
