@@ -5,7 +5,7 @@ All credits for the original development of our excellent IBM z/OS API go to [Mi
 
 ## API
 
-### GetZOSFileSize()
+### GetFileSize()
 
 Returns the true file size in bytes for any z/OS file system object.
 
