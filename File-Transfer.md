@@ -15,16 +15,6 @@
 
   - **[DownloadFiles](https://github.com/robinrodricks/FluentFTP/wiki/Class-FtpClient-DownloadFiles)**() - Downloads multiple files from server to a single directory on the local file system. Returns the number of files downloaded. Skipped files are not counted. User-defined error handling for exceptions during file download (ignore/abort/throw). Optionally [verifies the hash](https://github.com/robinrodricks/FluentFTP/wiki/File-Hashing#faq_verifyhash) of a file & retries transfer if hash mismatches. Provides detailed progress tracking and metrics via callbacks by sending an [`FtpProgress`](https://github.com/robinrodricks/FluentFTP/wiki/Class-FtpProgress) object.
 
-<a name="lowlevel"></a>
-*Low-level API:*
-
-  - **[OpenRead](https://github.com/robinrodricks/FluentFTP/wiki/Class-FtpClient-OpenRead)**() - *(Prefer using `Download()` for downloading to a `Stream` or `byte[]`)* Open a stream to the specified file for reading. Returns a [standard `Stream`](#stream-handling). Please call `GetReply()` after you have successfully transfered the file to read the "OK" command sent by the server and prevent stale data on the socket.
-  
-  - **[OpenWrite](https://github.com/robinrodricks/FluentFTP/wiki/Class-FtpClient-OpenWrite)**() - *(Prefer using `Upload()` for uploading a `Stream` or `byte[]`)* Opens a stream to the specified file for writing. Returns a [standard `Stream`](#stream-handling), any data written will overwrite the file, or create the file if it does not exist. Please call `GetReply()` after you have successfully transfered the file to read the "OK" command sent by the server and prevent stale data on the socket.
-  
-  - **[OpenAppend](https://github.com/robinrodricks/FluentFTP/wiki/Class-FtpClient-OpenAppend)**() - *(Prefer using `Upload()` with `FtpRemoteExists.AddToEnd` for uploading a `Stream` or `byte[]`)* Opens a stream to the specified file for appending. Returns a [standard `Stream`](#stream-handling), any data written wil be appended to the end of the file. Please call `GetReply()` after you have successfully transfered the file to read the "OK" command sent by the server and prevent stale data on the socket.
-
-
 ## Settings
 
 ### To increase file transfer speed
@@ -66,12 +56,6 @@
   - [UploadManyFiles.cs](https://github.com/robinrodricks/FluentFTP/blob/master/FluentFTP.CSharpExamples/UploadManyFiles.cs)
   - [UploadFileWithProgress.cs](https://github.com/robinrodricks/FluentFTP/blob/master/FluentFTP.CSharpExamples/UploadFileWithProgress.cs)
 
-- _Low-level API_
-
-  - [OpenAppend.cs](https://github.com/robinrodricks/FluentFTP/blob/master/FluentFTP.CSharpExamples/OpenAppend.cs)
-  - [OpenRead.cs](https://github.com/robinrodricks/FluentFTP/blob/master/FluentFTP.CSharpExamples/OpenRead.cs)
-  - [OpenWrite.cs](https://github.com/robinrodricks/FluentFTP/blob/master/FluentFTP.CSharpExamples/OpenWrite.cs)
-
 ### VB.NET
 
 - _High-level API_
@@ -82,12 +66,6 @@
   - [UploadFile.vb](https://github.com/robinrodricks/FluentFTP/blob/master/FluentFTP.VBExamples/UploadFile.vb)
   - [UploadManyFiles.vb](https://github.com/robinrodricks/FluentFTP/blob/master/FluentFTP.VBExamples/UploadManyFiles.vb)
   - [UploadFileWithProgress.vb](https://github.com/robinrodricks/FluentFTP/blob/master/FluentFTP.VBExamples/UploadFileWithProgress.vb)
-
-- _Low-level API_
-
-  - [OpenAppend.vb](https://github.com/robinrodricks/FluentFTP/blob/master/FluentFTP.VBExamples/OpenAppend.vb)
-  - [OpenRead.vb](https://github.com/robinrodricks/FluentFTP/blob/master/FluentFTP.VBExamples/OpenRead.vb)
-  - [OpenWrite.vb](https://github.com/robinrodricks/FluentFTP/blob/master/FluentFTP.VBExamples/OpenWrite.vb)
 
 
 <a name="faq_progress"></a>
@@ -241,33 +219,6 @@ using (FtpClient conn = new FtpClient()) {
 		}
 	}
 }
-```
-
-
-
-<a name="faq_downloadlow"></a>
-## How do I download files using the low-level API?
-
-Using the OpenRead() API:
-
-```cs
-// create remote FTP stream and local file stream
-using (var remoteFileStream = client.OpenRead(remotePath, FtpDataType.Binary)){
-	using (var newFileStream = File.Create(localPath)){
-	
-		// read 8KB at a time (you can increase this)
-		byte[] buffer = new byte[8 * 1024];
-
-		// download file to local stream
-		int len;
-		while ((len = remoteFileStream.Read(buffer, 0, buffer.Length)) > 0){
-			newFileStream.Write(buffer, 0, len);
-		}
-	}
-}
-
-// read the FTP response and prevent stale data on the socket
-client.GetReply();
 ```
 
 
