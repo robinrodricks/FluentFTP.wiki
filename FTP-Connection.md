@@ -108,7 +108,9 @@
   
   - **StaleDataCheck** - Check if there is stale (unrequested data) sitting on the socket or not. In some cases the control connection may time out but before the server closes the connection it might send a 4xx response that was unexpected and can cause synchronization errors with transactions. To avoid this problem the Execute() method checks to see if there is any data available on the socket before executing a command. **Default:** true.
   
-  - **UngracefullDisconnection** - Disconnect from the server without sending QUIT. **Default:** false.
+  - **DisconnectWithQuit** - Send a QUIT FTP command before we disconnect from the server. **Default:** true.
+
+  - **DisconnectWithShutdown** - Send a Shutdown signal on the SSL socket stream before we disconnect from the server. **Default:** false.
   
 
   
