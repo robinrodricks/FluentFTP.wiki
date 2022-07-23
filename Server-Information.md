@@ -37,7 +37,7 @@ You can read `ServerType` to get the exact type of FTP server software that you'
 - FTP2S3 Gateway
 - XLight
 - Solaris FTP
-- IBM z/OS
+- [IBM z/OS](https://github.com/robinrodricks/FluentFTP/wiki/IBM-zOS-and-OS-400-Support)
 - FritzBox
 - WS_FTP
 - PyFtpdLib
