@@ -2,7 +2,7 @@
 
 
 <a name='M-FluentFTP-FtpClient-Upload-System-IO-Stream,System-String,FluentFTP-FtpRemoteExists,System-Boolean,System-Action{FluentFTP-FtpProgress}-'></a>
-### Upload(fileStream,remotePath,existsMode,createRemoteDir,progress)
+### UploadStream(fileStream,remotePath,existsMode,createRemoteDir,progress)
 
 Uploads the specified stream as a file onto the server.
 High-level API that takes care of various edge cases internally.
@@ -23,7 +23,7 @@ but only if you are SURE that the files do not exist on the server. |
 
 
 <a name='M-FluentFTP-FtpClient-Upload-System-Byte[],System-String,FluentFTP-FtpRemoteExists,System-Boolean,System-Action{FluentFTP-FtpProgress}-'></a>
-### Upload(fileData,remotePath,existsMode,createRemoteDir,progress)
+### UploadBytes(fileData,remotePath,existsMode,createRemoteDir,progress)
 
 Uploads the specified byte array as a file onto the server.
 High-level API that takes care of various edge cases internally.
@@ -44,7 +44,7 @@ but only if you are SURE that the files do not exist on the server. |
 
 
 <a name='M-FluentFTP-FtpClient-UploadAsync-System-IO-Stream,System-String,FluentFTP-FtpRemoteExists,System-Boolean,System-IProgress{FluentFTP-FtpProgress},System-Threading-CancellationToken-'></a>
-### UploadAsync(fileStream,remotePath,existsMode,createRemoteDir,token,progress)
+### UploadStreamAsync(fileStream,remotePath,existsMode,createRemoteDir,token,progress)
 
 Uploads the specified stream as a file onto the server asynchronously.
 High-level API that takes care of various edge cases internally.
@@ -70,7 +70,7 @@ If true then the file was uploaded, false otherwise.
 
 
 <a name='M-FluentFTP-FtpClient-UploadAsync-System-Byte[],System-String,FluentFTP-FtpRemoteExists,System-Boolean,System-IProgress{FluentFTP-FtpProgress},System-Threading-CancellationToken-'></a>
-### UploadAsync(fileData,remotePath,existsMode,createRemoteDir,token,progress)
+### UploadBytesAsync(fileData,remotePath,existsMode,createRemoteDir,token,progress)
 
 Uploads the specified byte array as a file onto the server asynchronously.
 High-level API that takes care of various edge cases internally.
