@@ -3,7 +3,7 @@
 
 
 <a name='M-FluentFTP-FtpClient-Download-System-IO-Stream,System-String,System-Int64,System-Action{FluentFTP-FtpProgress}-'></a>
-### Download(outStream,remotePath,restartPosition,progress)
+### DownloadStream(outStream,remotePath,restartPosition,progress)
 
 Downloads the specified file into the specified stream.
 High-level API that takes care of various edge cases internally.
@@ -26,7 +26,7 @@ If true then the file was downloaded, false otherwise.
 
 
 <a name='M-FluentFTP-FtpClient-Download-System-Byte[]@,System-String,System-Int64,System-Action{FluentFTP-FtpProgress}-'></a>
-### Download(outBytes,remotePath,restartPosition,progress)
+### DownloadBytes(outBytes,remotePath,restartPosition,progress)
 
 Downloads the specified file and return the raw byte array.
 High-level API that takes care of various edge cases internally.
@@ -49,7 +49,7 @@ If true then the file was downloaded, false otherwise.
 
 
 <a name='M-FluentFTP-FtpClient-DownloadAsync-System-IO-Stream,System-String,System-Int64,System-IProgress{FluentFTP-FtpProgress},System-Threading-CancellationToken-'></a>
-### DownloadAsync(outStream,remotePath,restartPosition,token,progress)
+### DownloadStreamAsync(outStream,remotePath,restartPosition,token,progress)
 
 Downloads the specified file into the specified stream asynchronously .
 High-level API that takes care of various edge cases internally.
@@ -73,7 +73,7 @@ If true then the file was downloaded, false otherwise.
 
 
 <a name='M-FluentFTP-FtpClient-DownloadAsync-System-String,System-Int64,System-IProgress{FluentFTP-FtpProgress},System-Threading-CancellationToken-'></a>
-### DownloadAsync(remotePath,restartPosition,token,progress)
+### DownloadBytesAsync(remotePath,restartPosition,token,progress)
 
 Downloads the specified file and return the raw byte array.
 High-level API that takes care of various edge cases internally.
