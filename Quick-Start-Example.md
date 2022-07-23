@@ -74,7 +74,7 @@ client.Disconnect();
 
 ### Async Version
 
-This code demonstrates how to connect to an FTP server and perform FTP operations using the new `async`/`await` operators in .NET 4.5+ and .NET Core.
+This code demonstrates how to connect to an FTP server and perform FTP operations using `async`/`await` syntax in .NET 4.5 and later.
 
 
 ```csharp
