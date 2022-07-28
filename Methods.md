@@ -21,14 +21,19 @@
 - [FtpClient.GetListing\(\)](https://github.com/robinrodricks/FluentFTP/wiki/Class-FtpClient-GetListing)
 - [FtpClient.GetNameListing\(\)](https://github.com/robinrodricks/FluentFTP/wiki/Class-FtpClient-GetNameListing)
 
-#### File and directory transfer methods
+#### Directory transfer methods
 
-- [FtpClient.Download\(\)](https://github.com/robinrodricks/FluentFTP/wiki/Class-FtpClient-Download)
 - [FtpClient.DownloadDirectory\(\)](https://github.com/robinrodricks/FluentFTP/wiki/Class-FtpClient-DownloadDirectory)
+- [FtpClient.UploadDirectory\(\)](https://github.com/robinrodricks/FluentFTP/wiki/Class-FtpClient-UploadDirectory)
+
+#### File transfer methods
+
+- [FtpClient.DownloadStream\(\)](https://github.com/robinrodricks/FluentFTP/wiki/Class-FtpClient-Download)
+- [FtpClient.DownloadBytes\(\)](https://github.com/robinrodricks/FluentFTP/wiki/Class-FtpClient-Download)
 - [FtpClient.DownloadFile\(\)](https://github.com/robinrodricks/FluentFTP/wiki/Class-FtpClient-DownloadFile)
 - [FtpClient.DownloadFiles\(\)](https://github.com/robinrodricks/FluentFTP/wiki/Class-FtpClient-DownloadFiles)
-- [FtpClient.Upload\(\)](https://github.com/robinrodricks/FluentFTP/wiki/Class-FtpClient-Upload)
-- [FtpClient.UploadDirectory\(\)](https://github.com/robinrodricks/FluentFTP/wiki/Class-FtpClient-UploadDirectory)
+- [FtpClient.UploadStream\(\)](https://github.com/robinrodricks/FluentFTP/wiki/Class-FtpClient-Upload)
+- [FtpClient.UploadBytes\(\)](https://github.com/robinrodricks/FluentFTP/wiki/Class-FtpClient-Upload)
 - [FtpClient.UploadFile\(\)](https://github.com/robinrodricks/FluentFTP/wiki/Class-FtpClient-UploadFile)
 - [FtpClient.UploadFiles\(\)](https://github.com/robinrodricks/FluentFTP/wiki/Class-FtpClient-UploadFiles)
 
