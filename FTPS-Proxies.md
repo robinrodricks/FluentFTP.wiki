@@ -2,6 +2,10 @@
 
   - **new FtpClientSocks5Proxy**() - Creates a new FTP client to connect to an FTP server using a SOCKS5 proxy.
 
+  - **new FtpClientSocks4Proxy**() - Creates a new FTP client to connect to an FTP server using a SOCKS4 proxy.
+
+  - **new FtpClientSocks4aProxy**() - Creates a new FTP client to connect to an FTP server using a SOCKS4a proxy.
+
   - **new [FtpClientHttp11Proxy](https://github.com/robinrodricks/FluentFTP/wiki/Class-FtpClientHttp11Proxy)**() - Creates a new FTP client to connect to an FTP server using an HTTP 1.1 proxy.
   
   - **new [FtpClientUserAtHostProxy](https://github.com/robinrodricks/FluentFTP/wiki/Class-FtpClientUserAtHostProxy)**() - Creates a new FTP client to connect to an FTP server using a User@Host proxy.
