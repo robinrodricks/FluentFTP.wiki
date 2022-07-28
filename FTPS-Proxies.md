@@ -114,7 +114,9 @@ client.Disconnect();
 
 ### How does the SOCKS5 proxy work?
 
-The `FtpClientSocks5Proxy` supports the SOCKS5 protocol as specified in [RFC1928 spec](https://datatracker.ietf.org/doc/html/rfc1928).
+The `FtpClientSocks5Proxy` supports:
+*SOCKS5 protocol as specified in [RFC1928 spec](https://datatracker.ietf.org/doc/html/rfc1928)
+*SOCKS5 username/password authentication as specified [RFC1929 spec](https://datatracker.ietf.org/doc/html/rfc1929)
 
 It has been tested against VSFTPD using Dante as a SOCKS proxy, both locally and against an Azure installation, where the FTP was running on a local address.
 
