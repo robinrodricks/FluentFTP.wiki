@@ -26,6 +26,13 @@
 - [FtpClient.DownloadDirectory\(\)](https://github.com/robinrodricks/FluentFTP/wiki/Class-FtpClient-DownloadDirectory)
 - [FtpClient.UploadDirectory\(\)](https://github.com/robinrodricks/FluentFTP/wiki/Class-FtpClient-UploadDirectory)
 
+#### Directory manipulation methods
+
+- [FtpClient.DirectoryExists\(\)](https://github.com/robinrodricks/FluentFTP/wiki/Class-FtpClient-DirectoryExists)
+- [FtpClient.CreateDirectory\(\)](https://github.com/robinrodricks/FluentFTP/wiki/Class-FtpClient-CreateDirectory)
+- [FtpClient.DeleteDirectory\(\)](https://github.com/robinrodricks/FluentFTP/wiki/Class-FtpClient-DeleteDirectory)
+- [FtpClient.MoveDirectory\(\)](https://github.com/robinrodricks/FluentFTP/wiki/Class-FtpClient-MoveDirectory)
+
 #### File transfer methods
 
 - [FtpClient.DownloadStream\(\)](https://github.com/robinrodricks/FluentFTP/wiki/Class-FtpClient-Download)
@@ -37,30 +44,29 @@
 - [FtpClient.UploadFile\(\)](https://github.com/robinrodricks/FluentFTP/wiki/Class-FtpClient-UploadFile)
 - [FtpClient.UploadFiles\(\)](https://github.com/robinrodricks/FluentFTP/wiki/Class-FtpClient-UploadFiles)
 
+#### File manipulation methods
+
+- [FtpClient.FileExists\(\)](https://github.com/robinrodricks/FluentFTP/wiki/Class-FtpClient-FileExists)
+- [FtpClient.FileModifiedTime\(\)](https://github.com/robinrodricks/FluentFTP/wiki/Class-FtpClient-FileModifiedTime)
+- [FtpClient.FilePermissions\(\)](https://github.com/robinrodricks/FluentFTP/wiki/Class-FtpClient-FilePermissions)
+- [FtpClient.FileSize\(\)](https://github.com/robinrodricks/FluentFTP/wiki/Class-FtpClient-FileSize)
+- [FtpClient.Chmod\(\)](https://github.com/robinrodricks/FluentFTP/wiki/Class-FtpClient-Chmod)
+- [FtpClient.DeleteFile\(\)](https://github.com/robinrodricks/FluentFTP/wiki/Class-FtpClient-DeleteFile)
+- [FtpClient.MoveFile\(\)](https://github.com/robinrodricks/FluentFTP/wiki/Class-FtpClient-MoveFile)
+- [FtpClient.Rename\(\)](https://github.com/robinrodricks/FluentFTP/wiki/Class-FtpClient-Rename)
+- [FtpClient.CompareFile\(\)](https://github.com/robinrodricks/FluentFTP/wiki/Class-FtpClient-CompareFile)
+
 #### FXP server to server transfer methods
 
 - [FtpClient.TransferFile\(\)](https://github.com/robinrodricks/FluentFTP/wiki/Class-FtpClient-TransferFile)
 - [FtpClient.TransferDirectory\(\)](https://github.com/robinrodricks/FluentFTP/wiki/Class-FtpClient-TransferDirectory)
 
-#### File and directory manipulation methods
+#### Misc methods
 
-- [FtpClient.Chmod\(\)](https://github.com/robinrodricks/FluentFTP/wiki/Class-FtpClient-Chmod)
-- [FtpClient.CreateDirectory\(\)](https://github.com/robinrodricks/FluentFTP/wiki/Class-FtpClient-CreateDirectory)
-- [FtpClient.DeleteDirectory\(\)](https://github.com/robinrodricks/FluentFTP/wiki/Class-FtpClient-DeleteDirectory)
-- [FtpClient.DeleteFile\(\)](https://github.com/robinrodricks/FluentFTP/wiki/Class-FtpClient-DeleteFile)
 - [FtpClient.DereferenceLink\(\)](https://github.com/robinrodricks/FluentFTP/wiki/Class-FtpClient-DereferenceLink)
-- [FtpClient.DirectoryExists\(\)](https://github.com/robinrodricks/FluentFTP/wiki/Class-FtpClient-DirectoryExists)
-- [FtpClient.FileExists\(\)](https://github.com/robinrodricks/FluentFTP/wiki/Class-FtpClient-FileExists)
-- [FtpClient.FileModifiedTime\(\)](https://github.com/robinrodricks/FluentFTP/wiki/Class-FtpClient-FileModifiedTime)
-- [FtpClient.FilePermissions\(\)](https://github.com/robinrodricks/FluentFTP/wiki/Class-FtpClient-FilePermissions)
-- [FtpClient.FileSize\(\)](https://github.com/robinrodricks/FluentFTP/wiki/Class-FtpClient-FileSize)
 - [FtpClient.GetHashAndChecksum\(\)](https://github.com/robinrodricks/FluentFTP/wiki/Class-FtpClient-GetHashAndChecksum)
 - [FtpClient.GetObjectInfo\(\)](https://github.com/robinrodricks/FluentFTP/wiki/Class-FtpClient-GetObjectInfo)
 - [FtpClient.HashAlgorithm\(\)](https://github.com/robinrodricks/FluentFTP/wiki/Class-FtpClient-HashAlgorithm)
-- [FtpClient.MoveDirectory\(\)](https://github.com/robinrodricks/FluentFTP/wiki/Class-FtpClient-MoveDirectory)
-- [FtpClient.MoveFile\(\)](https://github.com/robinrodricks/FluentFTP/wiki/Class-FtpClient-MoveFile)
-- [FtpClient.Rename\(\)](https://github.com/robinrodricks/FluentFTP/wiki/Class-FtpClient-Rename)
-- [FtpClient.CompareFile\(\)](https://github.com/robinrodricks/FluentFTP/wiki/Class-FtpClient-CompareFile)
 
 #### Low level filestream methods
 
