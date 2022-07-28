@@ -3,9 +3,9 @@
 <a name="highlevel"></a>
 *High-level API:*
 
-  - **[UploadStream](https://github.com/robinrodricks/FluentFTP/wiki/Class-FtpClient-Upload)**() - Uploads a `Stream` to the server. Returns true if succeeded, false if failed or file does not exist. Exceptions are thrown for critical errors. Supports very large files since it uploads data in chunks. **Note:** Your stream needs to provide its length at the start of the upload, as we cannot upload streams with unknown length.
+  - **[UploadStream](https://github.com/robinrodricks/FluentFTP/wiki/Class-FtpClient-Upload)**() - Uploads a `Stream` to the server. Returns true if succeeded, false if failed. Exceptions are thrown for critical errors. Supports very large files since it uploads data in chunks. **Note:** Your stream needs to provide its length at the start of the upload, as we cannot upload streams with unknown length.
 
-  - **[UploadBytes](https://github.com/robinrodricks/FluentFTP/wiki/Class-FtpClient-Upload)**() - Uploads a `byte[]` to the server. Returns true if succeeded, false if failed or file does not exist. Exceptions are thrown for critical errors. Supports very large files since it uploads data in chunks.
+  - **[UploadBytes](https://github.com/robinrodricks/FluentFTP/wiki/Class-FtpClient-Upload)**() - Uploads a `byte[]` to the server. Returns true if succeeded, false if failed. Exceptions are thrown for critical errors. Supports very large files since it uploads data in chunks.
 
   - **[DownloadStream](https://github.com/robinrodricks/FluentFTP/wiki/Class-FtpClient-Download)**() - Downloads a file from the server to a `Stream`. Returns true if succeeded, false if failed or file does not exist. Exceptions are thrown for critical errors. Supports very large files since it downloads data in chunks.
 
