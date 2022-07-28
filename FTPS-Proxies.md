@@ -17,10 +17,10 @@
 
 ### C#
 
-- [ConnectProxySocks4.cs](https://github.com/robinrodricks/FluentFTP/blob/master/FluentFTP.CSharpExamples/ConnectProxySocks4.cs)
-- [ConnectProxySocks4a.cs](https://github.com/robinrodricks/FluentFTP/blob/master/FluentFTP.CSharpExamples/ConnectProxySocks4a.cs)
-- [ConnectProxySocks5.cs](https://github.com/robinrodricks/FluentFTP/blob/master/FluentFTP.CSharpExamples/ConnectProxySocks5.cs)
-- [ConnectProxyHttp11.cs](https://github.com/robinrodricks/FluentFTP/blob/master/FluentFTP.CSharpExamples/ConnectProxyHttp11.cs)
+- [ConnectProxySocks4.cs](https://github.com/robinrodricks/FluentFTP/blob/master/FluentFTP.CSharpExamples/ConnectProxySocks4.cs) - For SOCKS4 proxies.
+- [ConnectProxySocks4a.cs](https://github.com/robinrodricks/FluentFTP/blob/master/FluentFTP.CSharpExamples/ConnectProxySocks4a.cs) - For SOCKS4a proxies.
+- [ConnectProxySocks5.cs](https://github.com/robinrodricks/FluentFTP/blob/master/FluentFTP.CSharpExamples/ConnectProxySocks5.cs) - For SOCKS5 proxies.
+- [ConnectProxyHttp11.cs](https://github.com/robinrodricks/FluentFTP/blob/master/FluentFTP.CSharpExamples/ConnectProxyHttp11.cs) - For HTTP 1.1 proxies.
 
 
 ## FAQs
