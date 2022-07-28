@@ -115,6 +115,7 @@ client.Disconnect();
 ### How does the SOCKS5 proxy work?
 
 The `FtpClientSocks5Proxy` supports:
+
 *SOCKS5 protocol as specified in [RFC1928 spec](https://datatracker.ietf.org/doc/html/rfc1928)
 *SOCKS5 username/password authentication as specified [RFC1929 spec](https://datatracker.ietf.org/doc/html/rfc1929)
 
