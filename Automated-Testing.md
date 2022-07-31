@@ -6,6 +6,11 @@
 
 - `FluentFTPServer.Docker` - Docker source files used to build the docker images for the FTP servers we can test against.
 
+## How do I run the test suite?
+
+1. Run the `Build.bat` or `Build.sh` script inside the `FluentFTPServer.Docker` folder to build the docker images.
+2. Run all the tests inside the `FluentFTP.Tests` project. It will automatically start and stop the docker FTP servers as required.
+
 ## Supported Servers
 
 We have an extensive automated test suite that tests FluentFTP against these servers. We use docker to locally manage virtual FTP servers that are used for testing.
