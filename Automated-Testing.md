@@ -15,7 +15,7 @@
 
 - `FluentFTP.Tests` - Test suite that tests FluentFTP components (unit testing) as well as all major FTP functionality against containerized FTP servers (integration testing).
 
-- `FluentFTPServer` - Virtual FTP server management used by the test suite.
+- `FluentFTPServer` - Containerized FTP server management used by the test suite.
 
 - `FluentFTPServer.Docker` - Docker source files used to build the docker images for the FTP servers we can test against.
 
