@@ -20,10 +20,10 @@ The supported servers are listed below, feel free to add more if you can develop
 | Server      		| Original Project	| 
 |---------------	|-----------		|
 | **VsFTPd**      	| https://github.com/panubo/docker-vsftpd     		| 
-| **CrushFTP**      | https://github.com/MarkusMcNugen/docker-CrushFTP     		| 
-| **FileZilla**     | https://github.com/jlesage/docker-filezilla     		| 
 | **glFTPd**      	| https://github.com/jonathanbower/docker-glftpd		| 
+| **FileZilla**     | https://github.com/jlesage/docker-filezilla     		| 
 | **ProFTPD**      	| https://github.com/kibatic/docker-proftpd     		| 
 | **PureFTPd**      | https://github.com/stilliard/docker-pure-ftpd	| 
 | **PyFtpdLib**      | https://github.com/andriykohut/docker-pyftpdlib	| 
+| **CrushFTP**      | https://github.com/MarkusMcNugen/docker-CrushFTP     		| 
 
