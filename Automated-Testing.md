@@ -8,6 +8,8 @@
 
 ## Supported Servers
 
+We have an extensive automated test suite that tests FluentFTP against these servers. We use docker to locally manage virtual FTP servers that are used for testing.
+
 The supported servers are listed below, feel free to add more if you can develop or find docker images for more FTP servers!
 
 | Server      		| Original Project	| 
