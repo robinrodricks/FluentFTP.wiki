@@ -17,7 +17,7 @@
 
 - `FluentFTPServer` - Containerized FTP server management used by the test suite.
 
-- `FluentFTPServer.Docker` - Docker source files used to build the docker images for the FTP servers we can test against.
+- `FluentFTPServer.Docker` - Dockerfiles used to build the docker images for the FTP servers we can test against.
 
 ## Supported Servers
 
