@@ -1,4 +1,4 @@
-## Test Suite
+## Folder Structure
 
 - `FluentFTP.Tests` - Test suite that tests FluentFTP components (unit testing) as well as all major FTP functionality against test FTP servers (integration testing).
 
