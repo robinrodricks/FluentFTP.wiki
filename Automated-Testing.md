@@ -25,4 +25,5 @@ The supported servers are listed below, feel free to add more if you can develop
 | **glFTPd**      	| https://github.com/jonathanbower/docker-glftpd		| 
 | **ProFTPD**      	| https://github.com/kibatic/docker-proftpd     		| 
 | **PureFTPd**      | https://github.com/stilliard/docker-pure-ftpd	| 
+| **PyFtpdLib**      | https://github.com/andriykohut/docker-pyftpdlib	| 
 
