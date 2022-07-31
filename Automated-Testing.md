@@ -1,9 +1,11 @@
 ## How do I run the test suite?
 
 ### Prerequisites
-1. Windows 10+ or any OS that supports Docker
-2. Visual Studio or VS Code
-3. [Docker Desktop](https://www.docker.com/products/docker-desktop/)
+1. Windows 10+ Home/Pro/Enterprise/Education 64-bit
+2. [Virtualization must be enabled in your BIOS](https://www.bleepingcomputer.com/tutorials/how-to-enable-cpu-virtualization-in-your-computer-bios/)
+3. [Hyper-V and Containers](https://docs.microsoft.com/en-us/virtualization/hyper-v-on-windows/quick-start/enable-hyper-v#enable-the-hyper-v-role-through-settings) must be enabled
+4. [Visual Studio 2022+](https://visualstudio.microsoft.com/) or VS Code
+5. [Docker Desktop](https://www.docker.com/products/docker-desktop/)
 
 ### Steps
 1. Run the `Build.bat` or `Build.sh` script inside the `FluentFTPServer.Docker` folder to build the docker images.
