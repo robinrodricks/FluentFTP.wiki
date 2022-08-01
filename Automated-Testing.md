@@ -3,7 +3,7 @@
 ### Prerequisites
 1. [Windows 10+](https://www.microsoft.com/en-us/windows/windows-11) Home/Pro/Enterprise/Education 64-bit (or any OS supporting Docker)
 2. [Virtualization in your BIOS](https://www.bleepingcomputer.com/tutorials/how-to-enable-cpu-virtualization-in-your-computer-bios/) must be enabled
-3. [Hyper-V and Containers](https://docs.microsoft.com/en-us/virtualization/hyper-v-on-windows/quick-start/enable-hyper-v#enable-the-hyper-v-role-through-settings) must be enabled
+3. [Hyper-V and Containers](https://docs.microsoft.com/en-us/virtualization/hyper-v-on-windows/quick-start/enable-hyper-v#enable-the-hyper-v-role-through-settings) must be enabled (Windows only)
 4. [Visual Studio 2022+](https://visualstudio.microsoft.com/) or VS Code
 5. [Docker Desktop](https://www.docker.com/products/docker-desktop/)
 
