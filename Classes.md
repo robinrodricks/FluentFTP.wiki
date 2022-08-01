@@ -43,8 +43,3 @@
 
 - [FtpSocketStream](https://github.com/robinrodricks/FluentFTP/wiki/Class-FtpSocketStream)
   - [FtpDataStream](https://github.com/robinrodricks/FluentFTP/wiki/Class-FtpDataStream)
-
-### Server-specific logic
-
-- [FtpServerSpecificHandler](https://github.com/robinrodricks/FluentFTP/wiki/Class-FtpServerSpecificHandler)
-- [FtpServerStrings](https://github.com/robinrodricks/FluentFTP/wiki/Class-FtpServerStrings)
