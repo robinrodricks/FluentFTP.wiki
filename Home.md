@@ -40,6 +40,8 @@
 
 - [Troubleshooting](/robinrodricks/FluentFTP/wiki/Troubleshooting) - Common issues and how to fix them
 
+- [Automated Testing](https://github.com/robinrodricks/FluentFTP/wiki/Automated-Testing) - How to run the automated test suite and supported servers
+
 - [Commonly asked questions](https://github.com/robinrodricks/FluentFTP/issues?q=label%3Afaq+is%3Aclosed) - Issues that have already been solved.
 
 - [Timeouts](/robinrodricks/FluentFTP/wiki/Timeouts) - Modifying the default timeouts for FTP operations
