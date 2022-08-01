@@ -52,16 +52,16 @@
 
 - [FTP Support Table](/robinrodricks/FluentFTP/wiki/FTP-Support) - The FTP commands supported by FluentFTP
 
-- [Powershell Guide](/robinrodricks/FluentFTP/wiki/Powershell) - How to use FluentFTP from your Powershell scripts
-
 - [Contributing](/robinrodricks/FluentFTP/wiki/Contributing) - FAQs on using Github and creating pull requests
 
 - [Notes](https://github.com/robinrodricks/FluentFTP/blob/master/NOTES.md) - Old notes and info
 
-### Class documentation
+### API documentation
 
 - [Classes](/robinrodricks/FluentFTP/wiki/Classes) - All the API classes in FluentFTP
 
 - [Methods](/robinrodricks/FluentFTP/wiki/Methods) - All the API methods in FluentFTP.FtpClient
 
 - [Enums](/robinrodricks/FluentFTP/wiki/Enums) - All the API enums in FluentFTP
+
+- [Powershell Guide](/robinrodricks/FluentFTP/wiki/Powershell) - How to use FluentFTP from your Powershell scripts
