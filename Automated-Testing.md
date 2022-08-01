@@ -14,7 +14,10 @@
 
 ## Folder Structure
 
-- `FluentFTP.Tests` - Test suite that tests FluentFTP components in isolation (unit testing) as well as all major FTP functionality against containerized FTP servers (integration testing).
+- `FluentFTP.Tests` - Test suite that performs:
+
+  - Unit testing - tests FluentFTP components in isolation.
+  - Integration testing - tests all major FTP functionality against containerized FTP servers.
 
 - `FluentFTPServer` - Containerized FTP server management used by the test suite.
 
