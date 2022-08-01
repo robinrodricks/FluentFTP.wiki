@@ -1,8 +1,8 @@
 ### [Examples](/robinrodricks/FluentFTP/wiki/Examples)
 
   - [C# Quick Start](/robinrodricks/FluentFTP/wiki/Quick-Start-Example)
-  - [C# Examples](https://github.com/robinrodricks/FluentFTP/tree/master/FluentFTP.CSharpExamples)
-  - [VB.NET Examples](https://github.com/robinrodricks/FluentFTP/tree/master/FluentFTP.VBExamples)
+  - [C# Examples](/robinrodricks/FluentFTP/tree/master/FluentFTP.CSharpExamples)
+  - [VB.NET Examples](/robinrodricks/FluentFTP/tree/master/FluentFTP.VBExamples)
 
 ### [Features](/robinrodricks/FluentFTP/wiki)
 
@@ -27,10 +27,11 @@
 
 - [Logging](/robinrodricks/FluentFTP/wiki/Logging)
 - [Timeouts](/robinrodricks/FluentFTP/wiki/Timeouts)
-- [Automated Testing](https://github.com/robinrodricks/FluentFTP/wiki/Automated-Testing)
-- [Contributing](/robinrodricks/FluentFTP/wiki/Contributing)
 - [FTP Support Table](/robinrodricks/FluentFTP/wiki/FTP-Support)
-- [Automated Testing](https://github.com/robinrodricks/FluentFTP/wiki/Automated-Testing)
+
+### [Testing](/robinrodricks/FluentFTP/wiki/Automated-Testing)
+
+- [Automated Testing](/robinrodricks/FluentFTP/wiki/Automated-Testing)
 - [Contributing](/robinrodricks/FluentFTP/wiki/Contributing)
 
 ### [API](/robinrodricks/FluentFTP/wiki/API)
