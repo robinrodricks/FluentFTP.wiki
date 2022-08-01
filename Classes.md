@@ -2,9 +2,12 @@
 
 - [FtpClient](https://github.com/robinrodricks/FluentFTP/wiki/Class-FtpClient)
   - FtpClientProxy
-    - [FtpClientBlueCoatProxy](https://github.com/robinrodricks/FluentFTP/wiki/Class-FtpClientBlueCoatProxy)
-    - [FtpClientHttp11Proxy](https://github.com/robinrodricks/FluentFTP/wiki/Class-FtpClientHttp11Proxy)
-    - [FtpClientUserAtHostProxy](https://github.com/robinrodricks/FluentFTP/wiki/Class-FtpClientUserAtHostProxy)
+    - FtpClientBlueCoatProxy
+    - FtpClientHttp11Proxy
+    - FtpClientUserAtHostProxy
+    - FtpClientSocks4Proxy
+    - FtpClientSocks4aProxy
+    - FtpClientSocks5Proxy
 
 ### Rule classes
 
