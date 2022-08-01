@@ -16,8 +16,8 @@
 
 - `FluentFTP.Tests` - Test suite that performs:
 
-  - Unit testing - tests FluentFTP components in isolation.
-  - Integration testing - tests all major FTP functionality against containerized FTP servers.
+  - **Unit testing** - Tests FluentFTP components and algorithms in isolation.
+  - **Integration testing** - Tests all major FTP functionality against containerized FTP servers.
 
 - `FluentFTPServer` - Containerized FTP server management used by the test suite.
 
