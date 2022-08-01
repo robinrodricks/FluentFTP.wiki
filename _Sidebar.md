@@ -1,8 +1,11 @@
-- [Examples](/robinrodricks/FluentFTP/wiki/Examples)
+### [Examples](/robinrodricks/FluentFTP/wiki/Examples)
+
   - [C# Quick Start](/robinrodricks/FluentFTP/wiki/Quick-Start-Example)
   - [C# Examples](https://github.com/robinrodricks/FluentFTP/tree/master/FluentFTP.CSharpExamples)
   - [VB.NET Examples](https://github.com/robinrodricks/FluentFTP/tree/master/FluentFTP.VBExamples)
-- [Index](/robinrodricks/FluentFTP/wiki)
+
+### [Features](/robinrodricks/FluentFTP/wiki)
+
 - [Auto Connection](/robinrodricks/FluentFTP/wiki/Automatic-Connection)
 - [FTP Connection](/robinrodricks/FluentFTP/wiki/FTP-Connection)
 - [FTPS Proxies](/robinrodricks/FluentFTP/wiki/FTPS-Proxies)
@@ -18,14 +21,21 @@
 - [IBM z/OS and OS/400](/robinrodricks/FluentFTP/wiki/IBM-zOS-and-OS-400-Support)
 - [FXP Server To Server](/robinrodricks/FluentFTP/wiki/FXP-Server-To-Server)
 - [Timezone Conversion](/robinrodricks/FluentFTP/wiki/Timezone-Conversion)
-- [Logging](/robinrodricks/FluentFTP/wiki/Logging)
-- [Troubleshooting](/robinrodricks/FluentFTP/wiki/Troubleshooting)
-- [Timeouts](/robinrodricks/FluentFTP/wiki/Timeouts)
 - [Path Utilities](/robinrodricks/FluentFTP/wiki/Path-Utilities)
-- [FTP Support Table](/robinrodricks/FluentFTP/wiki/FTP-Support)
+
+### [Troubleshooting](/robinrodricks/FluentFTP/wiki/Troubleshooting)
+
+- [Logging](/robinrodricks/FluentFTP/wiki/Logging)
+- [Timeouts](/robinrodricks/FluentFTP/wiki/Timeouts)
+- [Automated Testing](https://github.com/robinrodricks/FluentFTP/wiki/Automated-Testing)
 - [Contributing](/robinrodricks/FluentFTP/wiki/Contributing)
-- [API](/robinrodricks/FluentFTP/wiki/API)
-  - [Classes](/robinrodricks/FluentFTP/wiki/Classes)
-  - [Methods](/robinrodricks/FluentFTP/wiki/Methods)
-  - [Enums](/robinrodricks/FluentFTP/wiki/Enums)
-  - [Powershell](/robinrodricks/FluentFTP/wiki/Powershell)
+- [FTP Support Table](/robinrodricks/FluentFTP/wiki/FTP-Support)
+- [Automated Testing](https://github.com/robinrodricks/FluentFTP/wiki/Automated-Testing)
+- [Contributing](/robinrodricks/FluentFTP/wiki/Contributing)
+
+### [API](/robinrodricks/FluentFTP/wiki/API)
+
+- [Classes](/robinrodricks/FluentFTP/wiki/Classes)
+- [Methods](/robinrodricks/FluentFTP/wiki/Methods)
+- [Enums](/robinrodricks/FluentFTP/wiki/Enums)
+- [Powershell](/robinrodricks/FluentFTP/wiki/Powershell)
