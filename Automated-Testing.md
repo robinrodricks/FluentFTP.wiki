@@ -14,7 +14,7 @@
 
 ## Folder Structure
 
-- `FluentFTP.Tests` - Test suite that performs:
+- `FluentFTP.Tests` - [XUnit](https://xunit.net/) test suite that performs:
 
   - **Unit testing** - Tests FluentFTP components and algorithms in isolation.
   - **Integration testing** - Tests all major FTP functionality against containerized FTP servers.
