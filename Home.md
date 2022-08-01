@@ -40,23 +40,23 @@
 
 - [Troubleshooting](/robinrodricks/FluentFTP/wiki/Troubleshooting) - Common issues and how to fix them
 
-- [Automated Testing](https://github.com/robinrodricks/FluentFTP/wiki/Automated-Testing) - How to run the automated test suite and supported servers
-
 - [Commonly asked questions](https://github.com/robinrodricks/FluentFTP/issues?q=label%3Afaq+is%3Aclosed) - Issues that have already been solved.
 
 - [Timeouts](/robinrodricks/FluentFTP/wiki/Timeouts) - Modifying the default timeouts for FTP operations
 
 - [Path Utilities](/robinrodricks/FluentFTP/wiki/Path-Utilities) - Methods to work with FTP file and folder paths
 
-### Other information
-
 - [FTP Support Table](/robinrodricks/FluentFTP/wiki/FTP-Support) - The FTP commands supported by FluentFTP
-
-- [Contributing](/robinrodricks/FluentFTP/wiki/Contributing) - FAQs on using Github and creating pull requests
 
 - [Notes](https://github.com/robinrodricks/FluentFTP/blob/master/NOTES.md) - Old notes and info
 
-### API documentation
+### 4. Testing and contributing
+
+- [Automated Testing](https://github.com/robinrodricks/FluentFTP/wiki/Automated-Testing) - How to run the automated test suite and supported servers
+
+- [Contributing](/robinrodricks/FluentFTP/wiki/Contributing) - FAQs on using Github and creating pull requests
+
+### 5. API documentation
 
 - [Classes](/robinrodricks/FluentFTP/wiki/Classes) - All the API classes in FluentFTP
 
