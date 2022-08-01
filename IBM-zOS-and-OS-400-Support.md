@@ -3,6 +3,8 @@ FluentFTP has extensive support for all variants of IBM z/OS and OS/400 Servers.
 
 All credits for the development and testing of our excellent IBM z/OS API go to [Michael Stiemke](https://github.com/FanDjango).
 
+z/OS, also historically known as MVS, is only one of IBM's four mainframe operating systems (z/OS, z/VM, z/VSE, z/TPF).
+
 ## API
 
 ### GetFileSize()
@@ -60,6 +62,17 @@ string fullName = list[0].FullName;
 
 ## Directory Listings
 
+### Filesystems
+
+In z/OS, using the Communication Server for z/OS, the FTP server can LIST the following types of entries:
+
+- Classic z/OS datasets (many still refer to these as MVS datasets).
+- Datasets in other mounted filesystems. These are often referred to as HFS (Hierarchical File System) files, some people refer to these as files in USS (Unix System Services).
+- Members of classic z/OS partitioned non-RECFM=U datasets
+- Members of classic z/OS partitioned RECFM=U datasets (load libraries)
+
+### Listings
+
 When you call GetListing, there are 4 types of listing that are implemented in order to handle variants of the z/OS filesytems:
 
 - List of USS files, is unix-like and handled by the standard FluentFTP unix parser
@@ -104,17 +117,6 @@ FtpListItem[] list4 = client.GetListing(zosPath);
 
 client.Disconnect();
 ```
-
-## History
-
-z/OS, a long time ago called MVS, is only one of IBM's four mainframe operating systems (z/OS, z/VM, z/VSE, z/TPF).
-
-In z/OS, using the Communication Server for z/OS, the FTP server can LIST the following types of entries:
-
-- Classic z/OS datasets (many still refer to these as MVS datasets).
-- Datasets in other mounted filesystems. These are often referred to as HFS (Hierarchical File System) files, some people refer to these as files in USS (Unix System Services).
-- Members of classic z/OS partitioned non-RECFM=U datasets
-- Members of classic z/OS partitioned RECFM=U datasets (load libraries)
 
 ## How do I use GetListing?
 
