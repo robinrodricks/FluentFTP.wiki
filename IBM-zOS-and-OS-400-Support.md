@@ -1,7 +1,7 @@
 
 FluentFTP has extensive support for all variants of IBM z/OS and OS/400 Servers.
 
-All credits for the original development of our excellent IBM z/OS API go to [Michael Stiemke](https://github.com/FanDjango).
+All credits for the development and testing of our excellent IBM z/OS API go to [Michael Stiemke](https://github.com/FanDjango).
 
 ## API
 
