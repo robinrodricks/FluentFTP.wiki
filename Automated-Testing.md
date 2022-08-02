@@ -1,4 +1,4 @@
-## Folder Structure
+## Projects
 
 - `FluentFTP.Tests` - [XUnit](https://xunit.net/) test suite that performs:
 
