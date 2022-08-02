@@ -1,16 +1,3 @@
-## How do I run the test suite?
-
-### Prerequisites
-1. [Windows 10+](https://www.microsoft.com/en-us/windows/windows-11) Home/Pro/Enterprise/Education 64-bit (or any OS supporting Docker)
-2. [Virtualization in your BIOS](https://www.bleepingcomputer.com/tutorials/how-to-enable-cpu-virtualization-in-your-computer-bios/) must be enabled
-3. [Hyper-V and Containers](https://docs.microsoft.com/en-us/virtualization/hyper-v-on-windows/quick-start/enable-hyper-v#enable-the-hyper-v-role-through-settings) must be enabled (Windows only)
-4. [Visual Studio 2022+](https://visualstudio.microsoft.com/) or VS Code
-5. [Docker Desktop](https://www.docker.com/products/docker-desktop/)
-
-### Steps
-1. Open Docker Desktop to make sure it is running properly on your system
-2. Run all the tests inside the `FluentFTP.Tests` project. It will automatically start and stop the docker FTP servers as required.
-
 ## Folder Structure
 
 - `FluentFTP.Tests` - [XUnit](https://xunit.net/) test suite that performs:
@@ -37,6 +24,20 @@ The supported servers are listed below.
 | **PureFTPd**      | https://github.com/stilliard/docker-pure-ftpd	| 
 | **PyFtpdLib**      | https://github.com/andriykohut/docker-pyftpdlib	| 
 | **CrushFTP**      | https://github.com/MarkusMcNugen/docker-CrushFTP     		| 
+
+## How do I run the test suite?
+
+### Prerequisites
+1. [Windows 10+](https://www.microsoft.com/en-us/windows/windows-11) Home/Pro/Enterprise/Education 64-bit (or any OS supporting Docker)
+2. [Virtualization in your BIOS](https://www.bleepingcomputer.com/tutorials/how-to-enable-cpu-virtualization-in-your-computer-bios/) must be enabled
+3. [Hyper-V and Containers](https://docs.microsoft.com/en-us/virtualization/hyper-v-on-windows/quick-start/enable-hyper-v#enable-the-hyper-v-role-through-settings) must be enabled (Windows only)
+4. [Visual Studio 2022+](https://visualstudio.microsoft.com/) or VS Code
+5. [Docker Desktop](https://www.docker.com/products/docker-desktop/)
+
+### Steps
+1. Open Docker Desktop to make sure it is running properly on your system
+2. Run all the tests inside the `FluentFTP.Tests` project. It will automatically start and stop the docker FTP servers as required.
+
 
 ## How does the integration test system work?
 
