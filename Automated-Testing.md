@@ -37,3 +37,16 @@ The supported servers are listed below.
 | **PureFTPd**      | https://github.com/stilliard/docker-pure-ftpd	| 
 | **PyFtpdLib**      | https://github.com/andriykohut/docker-pyftpdlib	| 
 | **CrushFTP**      | https://github.com/MarkusMcNugen/docker-CrushFTP     		| 
+
+## How does the integration test system work?
+
+
+**How it works:**
+
+1. We support a variety of FTP servers which are docker images created by third parties and used by us
+2. Each FTP server has a [container class](https://github.com/robinrodricks/FluentFTP/tree/master/FluentFTP.Xunit/Docker/Containers) that manages it
+3. All container classes inherit from `DockerFtpContainer`
+4. `DockerFtpContainer` has a `Build` method responsible for building a test container (`TestcontainersContainer`)
+5. The [Build method](
+https://github.com/robinrodricks/FluentFTP/blob/master/FluentFTP.Xunit/Docker/DockerFtpContainer.cs#L21) creates the image using the configured `DockerImage` and sets the default port binding for port 21
+6. Each type of container can then add additional options in their `Configure` method
