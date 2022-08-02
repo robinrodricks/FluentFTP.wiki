@@ -18,9 +18,7 @@
   - **Unit testing** - Tests FluentFTP components and algorithms in isolation.
   - **Integration testing** - Tests all major FTP functionality against containerized FTP servers.
 
-- `FluentFTPServer` - Containerized FTP server management used by the test suite.
-
-- `FluentFTPServer.Docker` - Dockerfiles used to build the docker images for the FTP servers we can test against.
+- `FluentFTP.Xunit` - Containerized FTP server management used by the test suite.
 
 ## Supported Servers
 
