@@ -33,7 +33,7 @@ The supported servers are listed below.
 
 | Server      		| Original Project	| 
 |---------------	|-----------		|
-| **VsFTPd**      	| https://github.com/panubo/docker-vsftpd     		| 
+| **VsFTPd**      	| https://github.com/fauria/docker-vsftpd     		| 
 | **glFTPd**      	| https://github.com/jonathanbower/docker-glftpd		| 
 | **FileZilla**     | https://github.com/jlesage/docker-filezilla     		| 
 | **ProFTPD**      	| https://github.com/kibatic/docker-proftpd     		| 
