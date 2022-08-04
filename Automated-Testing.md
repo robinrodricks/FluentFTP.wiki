@@ -5,6 +5,8 @@
   - **Unit testing** - Tests FluentFTP components and algorithms in isolation.
   - **Integration testing** - Tests all major FTP functionality against containerized FTP servers.
 
+- `FluentFTP.Dockers` - Dockerfiles for our customized FTP servers used by the test suite.
+
 - `FluentFTP.Xunit` - Containerized FTP server management used by the test suite.
 
 ## Supported Servers
@@ -35,8 +37,9 @@ The supported servers are listed below.
 5. [Docker Desktop](https://www.docker.com/products/docker-desktop/)
 
 ### Steps
-1. Open Docker Desktop to make sure it is running properly on your system
-2. Run all the tests inside the `FluentFTP.Tests` project. It will automatically start and stop the docker FTP servers as required.
+1. Open Docker Desktop to make sure it is running properly on your system.
+2. Run the `Build.bat` or `Build.sh` script inside the `FluentFTP.Dockers` folder to create the docker images.
+3. Run all the tests inside the `FluentFTP.Tests` project. It will automatically start and stop the docker FTP servers as required.
 
 
 ## How does the integration test system work?
