@@ -1,4 +1,4 @@
-# FluentFTP Documentation
+# ![FluentFTP](https://github.com/robinrodricks/FluentFTP/raw/master/.github/logo-new.png) Documentation
 
 ### 1. Connect to your FTP server
 
