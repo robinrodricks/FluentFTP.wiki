@@ -61,3 +61,4 @@ _**Note:** You don't need to download these projects manually, everything you ne
 https://github.com/robinrodricks/FluentFTP/blob/master/FluentFTP.Xunit/Docker/DockerFtpContainer.cs#L21) creates the image using the configured `DockerImage` and sets the default port binding for port 21
 6. Each type of container can then add additional options in their `Configure` method
 7. We then use the test container data to start a docker container using the [Testcontainers library](https://github.com/testcontainers/testcontainers-dotnet)
+8. After running the tests we run a system command to shut down the docker container 
