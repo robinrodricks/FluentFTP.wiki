@@ -1,4 +1,4 @@
-# ![FluentFTP](https://github.com/robinrodricks/FluentFTP/raw/master/.github/logo-new.png) Documentation
+# <img src="https://github.com/robinrodricks/FluentFTP/raw/master/.github/logo-new.png" height="50"> Documentation
 
 ### 1. Connect to your FTP server
 
