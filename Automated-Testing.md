@@ -21,6 +21,8 @@ We have an extensive automated test suite that tests FluentFTP against these ser
 
 The supported servers are listed below. 
 
+_**Note:** You don't need to download these projects manually, everything you need is in the FluentFTP repo._
+
 | Server      		| Original Project	| 
 |---------------	|-----------		|
 | **VsFTPd**      	| https://github.com/fauria/docker-vsftpd     		| 
