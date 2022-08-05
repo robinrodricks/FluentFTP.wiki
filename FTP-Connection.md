@@ -30,8 +30,7 @@
   
   - **LastReply** - Returns the last `FtpReply` received from the server.
 
-  - **InternetProtocol** - Returns the current internet protocol (IPV4 or IPV6) used by the socket connection.
-
+  - **InternetProtocol** - Returns the current internet protocol (IPV4 or IPV6) used to connect. Returns null before connection.
 
 ## Settings
 
