@@ -1,4 +1,4 @@
-FluentFTP has an extensive automated test suite that includes unit tests for modules and integration tests which test FluentFTP against many supported FTP servers (using Docker containers to locally mount and configure these servers portably).
+FluentFTP has an extensive automated test suite that includes unit tests for modules, and integration tests which test FluentFTP against many supported FTP servers using Docker containers to locally mount and configure these servers portably.
 
 All credits for the development of our excellent integration test system go to [Tommy Sørbråten](https://github.com/tommysor) and [Robin Rodricks](https://github.com/robinrodricks).
 
