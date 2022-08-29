@@ -29,6 +29,7 @@ The following is a brief overview on the major changes in v40+.
 - [Logging modernized](#6-use-the-new-logging-system)
 - Dropped support for .NET Standard 1.2, 1.4 and .NET 2.0, 3.5, 4.0 and 4.5
 - Added support for .NET 4.6.2 and 4.7.2
+- Added a Nuget dependency on `Microsoft.Extensions.Logging.Abstractions` v2.1.0
 
 The full release notes can be found [here](https://github.com/robinrodricks/FluentFTP/blob/master/RELEASES.md#4000).
 
