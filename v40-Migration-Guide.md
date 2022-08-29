@@ -80,7 +80,9 @@ The following constructors have been deleted:
 
 ## 3. Migrate your interfaces
 
-The interface `IFtpClient` has now been split into 2 interfaces: `IFtpClient` and `IAsyncFtpClient`. If you have programmed against interfaces, you will have to select one interface based on the type of API you are using.
+The interface `IFtpClient` has now been split into 2 interfaces: `IFtpClient` and `IAsyncFtpClient`.
+
+If you have programmed against interfaces, you will have to select one interface based on the type of API you are using.
 
 
 ## 4. Migrate your Async methods
