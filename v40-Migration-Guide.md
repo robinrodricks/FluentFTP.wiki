@@ -215,7 +215,8 @@ A new logging system has been introduced, wherein each `FtpClient` can now have 
 
 - `client.Logger` allows you to specify any `ILogger` using the industry-standard [MELA logging system](Microsoft.Extensions.Logging.Abstractions).
 - You can also pass an `ILogger` instance in any client constructor
-- You can change/reassign the `client.Logger` at any time or it can be null to disable logging
+- You can reassign the `client.Logger` at any time
+- You can set `client.Logger` to null to disable logging
 
 ### Removed
 
