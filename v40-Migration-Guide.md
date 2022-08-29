@@ -1,5 +1,3 @@
-# Migrating to v40+
-
 ## Rationale
 
 FluentFTP has had a long and colorful history of development. While we have always strived to add features and pull-requests and release them often, we have not really had the time to design our API surface according to well-defined principles.
