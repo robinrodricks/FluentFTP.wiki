@@ -1,4 +1,4 @@
-### [v40 Migration Guide](https://github.com/robinrodricks/FluentFTP/wiki/Migration-Guide)
+### [v40 Migration Guide](https://github.com/robinrodricks/FluentFTP/wiki/v40-Migration-Guide)
 
 ### [Examples](/robinrodricks/FluentFTP/wiki/Examples)
 
