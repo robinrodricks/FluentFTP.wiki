@@ -58,6 +58,8 @@
 
 ### 5. API documentation
 
+- [v40 Migration Guide](https://github.com/robinrodricks/FluentFTP/wiki/Migration-Guide) - Migrating from older releases to v40+
+
 - [Classes](/robinrodricks/FluentFTP/wiki/Classes) - All the API classes in FluentFTP
 
 - [Methods](/robinrodricks/FluentFTP/wiki/Methods) - All the API methods in FluentFTP.FtpClient
