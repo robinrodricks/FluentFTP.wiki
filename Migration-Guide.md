@@ -28,6 +28,8 @@ The following is a brief overview on the major changes in v40+.
 - Logging modernized
 - Dropped support for .NET Standard 1.2, 1.4 and .NET 2.0, 3.5, 4.0 and 4.5
 
+The full release notes can be found [here](https://github.com/robinrodricks/FluentFTP/blob/master/RELEASES.md#4000).
+
 ## 1. Select a client
 
 The FTP client has now been split into 2 main classes, `FtpClient` and `AsyncFtpClient`. You will have to select one client based on the type of API you need, and stick with that type of API for the lifetime of that class. It is no longer possible to mix sync and async API calls.
