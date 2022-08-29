@@ -1,4 +1,4 @@
-This guide helps you migrate from v39 and older releases to the v40+ and newer releases.
+**This guide helps you migrate from v39 and older releases to v40+ and newer releases.**
 
 ## Rationale
 
