@@ -25,7 +25,7 @@ The following is a brief overview on the major changes in v40+.
 - [Async API renamed](#4-migrate-your-async-methods)
 - [Constructors refactored](#2-migrate-your-constructors)
 - [Interfaces refactored](#3-migrate-your-interfaces)
-- [Configuration system changed](#5-change-your-configuration)
+- [Configuration system improved](#5-change-your-configuration)
 - [Logging modernized](#6-use-the-new-logging-system)
 - Dropped support for .NET Standard 1.2, 1.4 and .NET 2.0, 3.5, 4.0 and 4.5
 
