@@ -9,7 +9,7 @@ In this release our goals were to:
 3. Improve the logging methodology
 4. Fix technical debt by dropping old frameworks
 5. Modernize the codebase
-6. Improve the code organization
+6. Improve code organization
 
 Instead of making multiple releases with constant breaking API changes, I decided to roll this into a single large release. v40 is the culmination of all of the above goals.
 
