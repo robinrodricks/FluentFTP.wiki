@@ -46,7 +46,7 @@ This table lists out all the clients available, including proxy clients:
 | FtpClientBlueCoatProxy   | AsyncFtpClientBlueCoatProxy   |
 
 
-### 2. Migrate your constructors
+## 2. Migrate your constructors
 
 The following constructors have been introduced:
 
