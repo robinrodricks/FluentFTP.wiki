@@ -209,7 +209,7 @@ The full list of changes are given below:
 
 ### New
 
-A new property `client.Config.LogToConsole` now provides the basic in-built ability to log to console.
+A new property `client.Config.LogToConsole` now provides the in-built ability to log to console.
 
 In addition, A new logging system has been introduced, wherein each `FtpClient` can now have its own logger assigned which can directly utilize any logger that implements the industry-standard [`ILogger`](https://docs.microsoft.com/en-us/dotnet/api/microsoft.extensions.logging.ilogger?view=dotnet-plat-ext-6.0) interface.
 
