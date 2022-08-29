@@ -212,6 +212,10 @@ The full list of changes are given below:
 A new logging system has been introduced, wherein each `FtpClient` can now have its own logger assigned which can directly utilize any logger that implements the industry-standard [`ILogger`](https://docs.microsoft.com/en-us/dotnet/api/microsoft.extensions.logging.ilogger?view=dotnet-plat-ext-6.0) interface.
 
 - `client.Logger` allows you to specify any `ILogger` using the industry-standard [MELA logging system](Microsoft.Extensions.Logging.Abstractions).
+- You can also pass an `ILogger` instance in any client constructor
+- You can change/reassign the `client.Logger` at any time
+- The `client.Logger` can be null
+- A new property `client.Config.LogToConsole` now provides the basic in-built ability to log to console
 
 ### Removed
 
