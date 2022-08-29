@@ -34,7 +34,7 @@ The FTP client has now been split into 2 main classes, `FtpClient` and `AsyncFtp
 
 This table lists out all the clients available, including proxy clients:
 
-| Synchronous Client      | Async Client                  |
+| Synchronous Clients      | Asynchronous Clients                  |
 | ------------------------ | ----------------------------- |
 | FtpClient                | AsyncFtpClient                |
 | FtpClientHttp11Proxy     | AsyncFtpClientHttp11Proxy     |
