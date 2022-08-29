@@ -1,3 +1,5 @@
+This guide helps you migrate from v39 and older releases to the v40+ and newer releases.
+
 ## Rationale
 
 FluentFTP has had a long and colorful history of development. While we have always strived to rapidly add features and release them often, we have not really had the time to design our API surface according to well-defined principles.
