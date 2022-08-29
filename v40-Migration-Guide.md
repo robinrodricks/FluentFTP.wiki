@@ -60,6 +60,13 @@ The following constructors have been introduced:
   - `AsyncFtpClient(string host, string user, string pass, int port = 0, FtpConfig config = null, ILogger logger = null)`
   - `AsyncFtpClient(string host, NetworkCredential credentials, int port = 0, FtpConfig config = null, ILogger logger = null)`
 
+- **You can always construct the client and then later set these properties:**
+  - `client.Host`
+  - `client.Port`
+  - `client.Credentials`
+  - `client.Config`
+  - `client.Logger`
+
 The following constructors have been deleted:
 
 - `FtpClient()`
