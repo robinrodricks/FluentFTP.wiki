@@ -1,3 +1,5 @@
+### [v40 Migration Guide](https://github.com/robinrodricks/FluentFTP/wiki/Migration-Guide)
+
 ### [Examples](/robinrodricks/FluentFTP/wiki/Examples)
 
   - [C# Quick Start](/robinrodricks/FluentFTP/wiki/Quick-Start-Example)
