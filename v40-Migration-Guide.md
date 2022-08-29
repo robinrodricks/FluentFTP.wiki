@@ -50,6 +50,8 @@ This table lists out all the clients available, including proxy clients:
 
 ## 2. Migrate your constructors
 
+### New
+
 The following constructors have been introduced:
 
 - **Synchronous version:**
@@ -68,6 +70,8 @@ The following constructors have been introduced:
   - `client.Credentials`
   - `client.Config`
   - `client.Logger`
+
+### Removed
 
 The following constructors have been deleted:
 
@@ -201,11 +205,15 @@ The full list of changes are given below:
 
 ## 6. Use the new Logging system
 
-A new logging system has been introduced:
+### New
 
-- `client.Logger` allows you to specify any [`ILogger`](https://docs.microsoft.com/en-us/dotnet/api/microsoft.extensions.logging.ilogger?view=dotnet-plat-ext-6.0) using the industry-standard [MELA logging system](Microsoft.Extensions.Logging.Abstractions).
+A new logging system has been introduced, wherein each `FtpClient` can now have its own logger assigned which can directly utilize any logger that implements the industry-standard [`ILogger`](https://docs.microsoft.com/en-us/dotnet/api/microsoft.extensions.logging.ilogger?view=dotnet-plat-ext-6.0) interface.
 
-The older logging system has been removed:
+- `client.Logger` allows you to specify any `ILogger` using the industry-standard [MELA logging system](Microsoft.Extensions.Logging.Abstractions).
+
+### Removed
+
+The older logging system has been removed, wherein you had a static class `FtpTrace` responsible for logging.
 
 - `FtpTrace` class
 - `FtpTrace.LogFunctions` because logging function names is always enabled
