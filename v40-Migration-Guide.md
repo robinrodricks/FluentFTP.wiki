@@ -59,11 +59,13 @@ The following constructors have been introduced:
 
 - **Synchronous version:**
   - `FtpClient()`
+  - `FtpClient(string host, int port = 0, FtpConfig config = null, ILogger logger = null)`
   - `FtpClient(string host, string user, string pass, int port = 0, FtpConfig config = null, ILogger logger = null)`
   - `FtpClient(string host, NetworkCredential credentials, int port = 0, FtpConfig config = null, ILogger logger = null)`
 
 - **Async version:**
   - `AsyncFtpClient()`
+  - `AsyncFtpClient(string host, int port = 0, FtpConfig config = null, ILogger logger = null)`
   - `AsyncFtpClient(string host, string user, string pass, int port = 0, FtpConfig config = null, ILogger logger = null)`
   - `AsyncFtpClient(string host, NetworkCredential credentials, int port = 0, FtpConfig config = null, ILogger logger = null)`
 
