@@ -221,6 +221,13 @@ A new logging system has been introduced, wherein each `FtpClient` can now have 
 - You can reassign the `client.Logger` at any time
 - You can set `client.Logger` to null to disable logging
 
+### Renamed
+
+An older logging callback system has been preserved but renamed. It provides an easy way to consume FTP logging events if you don't want to use the new `ILogger` system.
+
+- Old name: `client.OnLogEvent`
+- New name: `client.LegacyLogger`
+
 ### Removed
 
 The older logging system has been removed, wherein you had a static class `FtpTrace` responsible for logging.
