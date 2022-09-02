@@ -162,6 +162,10 @@ The full list of changes are given below:
 
 | Old property names                     | New property names                            |
 | -------------------------------------- | --------------------------------------------- |
+| client.QuickTransferLimit              | **(removed)**  |
+| client.MaximumDereferenceCount| **(removed)**  |
+| client.EnableThreadSafeDataConnections| **(removed)**  |
+| client.PlainTextEncryption| **(removed)**  |
 | client.LogToConsole                    | client.Config.LogToConsole                    |
 | client.InternetProtocolVersions        | client.Config.InternetProtocolVersions        |
 | client.SocketPollInterval              | client.Config.SocketPollInterval              |
@@ -207,10 +211,6 @@ The full list of changes are given below:
 | client.LocalTimeZone                   | client.Config.LocalTimeZone                   |
 | client.PlainTextEncryption             | client.Config.PlainTextEncryption             |
 | client.OnLogEvent                      | client.LegacyLogger                           |
-| client.QuickTransferLimit              | **(removed)**  |
-| client.MaximumDereferenceCount| **(removed)**  |
-| client.EnableThreadSafeDataConnections| **(removed)**  |
-| client.PlainTextEncryption| **(removed)**  |
 
 
 ## 6. Use the new Logging system
