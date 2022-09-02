@@ -206,6 +206,11 @@ The full list of changes are given below:
 | client.SocketLocalIp                   | client.Config.SocketLocalIp                   |
 | client.LocalTimeZone                   | client.Config.LocalTimeZone                   |
 | client.PlainTextEncryption             | client.Config.PlainTextEncryption             |
+| client.OnLogEvent                      | client.LegacyLogger                           |
+| client.QuickTransferLimit              | **(removed)**  |
+| client.MaximumDereferenceCount| **(removed)**  |
+| client.EnableThreadSafeDataConnections| **(removed)**  |
+| client.PlainTextEncryption| **(removed)**  |
 
 
 ## 6. Use the new Logging system
