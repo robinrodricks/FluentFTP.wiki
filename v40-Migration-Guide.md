@@ -166,6 +166,9 @@ The full list of changes are given below:
 | client.MaximumDereferenceCount         | **(removed)**  |
 | client.EnableThreadSafeDataConnections | **(removed)**  |
 | client.PlainTextEncryption             | **(removed)**  |
+| FtpTrace.LogIP                         | client.Config.LogHost                         |
+| FtpTrace.LogUserName                   | client.Config.LogCredentials                  |
+| FtpTrace.LogPassword                   | client.Config.LogCredentials                  |
 | client.OnLogEvent                      | client.LegacyLogger                           |
 | client.LogToConsole                    | client.Config.LogToConsole                    |
 | client.InternetProtocolVersions        | client.Config.InternetProtocolVersions        |
@@ -230,8 +233,10 @@ A new logging system has been introduced, wherein each `FtpClient` can now have 
 
 An older logging callback system has been preserved but renamed. It provides an easy way to consume FTP logging events if you don't want to use the new `ILogger` system.
 
-- Old name: `client.OnLogEvent`
-- New name: `client.LegacyLogger`
+- `client.OnLogEvent` renamed to `client.LegacyLogger`
+- `FtpTrace.LogIP` renamed to `client.Config.LogHost`
+- `FtpTrace.LogUserName` renamed to `client.Config.LogCredentials`
+- `FtpTrace.LogPassword` renamed to `client.Config.LogCredentials`
 
 ### Removed
 
@@ -239,6 +244,3 @@ The older logging system has been removed, wherein you had a static class `FtpTr
 
 - `FtpTrace` class
 - `FtpTrace.LogFunctions` because logging function names is always enabled
-- `FtpTrace.LogIP` because sensitive data is always masked
-- `FtpTrace.LogUserName` because sensitive data is always masked
-- `FtpTrace.LogPassword` because sensitive data is always masked
