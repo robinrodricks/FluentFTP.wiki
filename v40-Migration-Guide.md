@@ -219,9 +219,11 @@ The full list of changes are given below:
 
 ## 6. Use the new Logging system
 
-### New
+### New Console Logger
 
 A new property `client.Config.LogToConsole` now provides the in-built ability to log to console. If you run FluentFTP in debug mode by building from source, it will also log to the debug console.
+
+### New ILogger
 
 A new logging system has been introduced, wherein each `FtpClient` can now have its own logger assigned which can directly utilize any logger that implements the industry-standard [`ILogger`](https://docs.microsoft.com/en-us/dotnet/api/microsoft.extensions.logging.ilogger?view=dotnet-plat-ext-6.0) interface.
 
