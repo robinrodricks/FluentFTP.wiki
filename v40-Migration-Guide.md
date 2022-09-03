@@ -234,6 +234,8 @@ A new logging system has been introduced, wherein each `FtpClient` can now have 
 An older logging callback system has been preserved but renamed. It provides an easy way to consume FTP logging events if you don't want to use the new `ILogger` system.
 
 - `client.OnLogEvent` renamed to `client.LegacyLogger`
+
+The older logging settings have been preserved:
 - `FtpTrace.LogIP` renamed to `client.Config.LogHost`
 - `FtpTrace.LogUserName` renamed to `client.Config.LogCredentials`
 - `FtpTrace.LogPassword` renamed to `client.Config.LogCredentials`
