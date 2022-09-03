@@ -169,6 +169,7 @@ The full list of changes are given below:
 | FtpTrace.LogIP                         | client.Config.LogHost                         |
 | FtpTrace.LogUserName                   | client.Config.LogCredentials                  |
 | FtpTrace.LogPassword                   | client.Config.LogCredentials                  |
+| FtpTrace.LogFunctions                  | **(removed)**  |
 | client.OnLogEvent                      | client.LegacyLogger                           |
 | client.LogToConsole                    | client.Config.LogToConsole                    |
 | client.InternetProtocolVersions        | client.Config.InternetProtocolVersions        |
