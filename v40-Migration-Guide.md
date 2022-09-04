@@ -168,8 +168,8 @@ The full list of changes are given below:
 | client.PlainTextEncryption             | **(removed)**  |
 | FtpTrace.LogFunctions                  | **(removed)**  |
 | FtpTrace.LogIP                         | client.Config.LogHost                         |
-| FtpTrace.LogUserName                   | client.Config.LogCredentials                  |
-| FtpTrace.LogPassword                   | client.Config.LogCredentials                  |
+| FtpTrace.LogUserName                   | client.Config.LogUserName                     |
+| FtpTrace.LogPassword                   | client.Config.LogPassword                     |
 | FtpTrace.LogToConsole                  | client.Config.LogToConsole                    |
 | client.OnLogEvent                      | client.LegacyLogger                           |
 | client.InternetProtocolVersions        | client.Config.InternetProtocolVersions        |
@@ -240,8 +240,8 @@ An older logging callback system has been preserved but renamed. It provides an 
 
 The older logging settings have been preserved:
 - `FtpTrace.LogIP` renamed to `client.Config.LogHost`
-- `FtpTrace.LogUserName` renamed to `client.Config.LogCredentials`
-- `FtpTrace.LogPassword` renamed to `client.Config.LogCredentials`
+- `FtpTrace.LogUserName` renamed to `client.Config.LogUserName`
+- `FtpTrace.LogPassword` renamed to `client.Config.LogPassword`
 
 ### Removed
 
