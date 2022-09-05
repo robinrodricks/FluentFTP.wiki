@@ -1,5 +1,7 @@
 # <img src="https://github.com/robinrodricks/FluentFTP/raw/master/.github/logo-new.png" height="50"> Documentation
 
+### [v40 Migration Guide](https://github.com/robinrodricks/FluentFTP/wiki/v40-Migration-Guide)
+
 ### 1. Connect to your FTP server
 
 - [Automatic Connection](/robinrodricks/FluentFTP/wiki/Automatic-Connection) - Automatically connecting to an FTP/FTPS server by detecting correct connection settings.
@@ -57,8 +59,6 @@
 - [Contributing](/robinrodricks/FluentFTP/wiki/Contributing) - FAQs on using Github and creating pull requests
 
 ### 5. API documentation
-
-- [v40 Migration Guide](https://github.com/robinrodricks/FluentFTP/wiki/v40-Migration-Guide) - Migrating from older releases to v40+
 
 - [Classes](/robinrodricks/FluentFTP/wiki/Classes) - All the API classes in FluentFTP
 
