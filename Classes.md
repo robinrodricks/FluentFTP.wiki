@@ -1,13 +1,24 @@
 ### FtpClient classes
 
-- [FtpClient](https://github.com/robinrodricks/FluentFTP/wiki/Class-FtpClient)
-  - FtpClientProxy
-    - FtpClientHttp11Proxy
-    - FtpClientUserAtHostProxy
-    - FtpClientSocks4Proxy
-    - FtpClientSocks4aProxy
-    - FtpClientSocks5Proxy
-    - FtpClientBlueCoatProxy
+- BaseFtpClient
+
+  - FtpClient
+    - FtpClientProxy
+      - FtpClientHttp11Proxy
+      - FtpClientUserAtHostProxy
+      - FtpClientSocks4Proxy
+      - FtpClientSocks4aProxy
+      - FtpClientSocks5Proxy
+      - FtpClientBlueCoatProxy
+  
+  - AsyncFtpClient
+    - AsyncFtpClientProxy
+      - AsyncFtpClientHttp11Proxy
+      - AsyncFtpClientUserAtHostProxy
+      - AsyncFtpClientSocks4Proxy
+      - AsyncFtpClientSocks4aProxy
+      - AsyncFtpClientSocks5Proxy
+      - AsyncFtpClientBlueCoatProxy
 
 ### Rule classes
 
@@ -38,8 +49,3 @@
   - [FtpMissingSocketException](https://github.com/robinrodricks/FluentFTP/wiki/Class-FtpMissingSocketException)
   - [FtpListParseException](https://github.com/robinrodricks/FluentFTP/wiki/Class-FtpListParseException)
   - [FtpSecurityNotAvailableException](https://github.com/robinrodricks/FluentFTP/wiki/Class-FtpSecurityNotAvailableException)
-
-### Command and control streams
-
-- [FtpSocketStream](https://github.com/robinrodricks/FluentFTP/wiki/Class-FtpSocketStream)
-  - [FtpDataStream](https://github.com/robinrodricks/FluentFTP/wiki/Class-FtpDataStream)
