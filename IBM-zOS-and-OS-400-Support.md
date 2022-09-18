@@ -352,6 +352,10 @@ if (entry.Type == FtpFileSystemObjectType.Directory)
 
 One of the big stumbling blocks for accessing IBM OS/400 FTP servers is that, in a similar fashion to z/OS servers, there are a number of different listing formats that can be configured.
 
-Most users in the past have probably used the `library/filename` format, which is more or less the default on these systems.
+Beyond the somewhat strange naming schemes and the capability to directly access databases instead of just files, there is significantly less complexity to handle.
+
+Most users in the past have probably used the `library/filename` format, which is more or less the default on these systems. Currently **FluentFTP** will not set `Fullname` correctly in this mode. Users will use `FtpListOptions.Nopath`, having navigated directly to the library where they plan to list files and up/download files.
+
+If you want to have more control:
 
 Consider reading [this](https://www.ibm.com/docs/en/i/7.2?topic=ssw_ibm_i_72/rzaiq/rzaiqsitet.htm) and perhaps using the `SITE` command to set `LISTFMT` to `1`. In some cases this can improve your `GetListing` experience.
