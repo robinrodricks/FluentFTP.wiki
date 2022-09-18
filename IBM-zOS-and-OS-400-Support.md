@@ -350,3 +350,8 @@ if (entry.Type == FtpFileSystemObjectType.Directory)
 
 # OS/400 Section
 
+One of the big stumbling blocks for accessing IBM OS/400 FTP servers is that, in a similar fashion to z/OS servers, there are a number of different listing formats that can be configured.
+
+Most users in the past have probably used the `library/filename` format, which is more or less the default on these systems.
+
+Consider reading [this](https://www.ibm.com/docs/en/i/7.2?topic=ssw_ibm_i_72/rzaiq/rzaiqsitet.htm) and perhaps using the `SITE` command to set `LISTFMT` to `1`. In some cases this can improve your `GetListing` experience.
