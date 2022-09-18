@@ -5,6 +5,8 @@ All credits for the development and testing of our excellent IBM z/OS API go to 
 
 z/OS, also historically known as MVS, is only one of IBM's four mainframe operating systems (z/OS, z/VM, z/VSE, z/TPF).
 
+# z/OS Section
+
 ## API
 
 ### GetFileSize()
@@ -341,3 +343,6 @@ if (entry.Type == FtpFileSystemObjectType.Directory)
 	}
 }
 ```
+
+# OS/400 Section
+
