@@ -42,7 +42,7 @@
 
 - [Troubleshooting](/robinrodricks/FluentFTP/wiki/Troubleshooting) - Common issues and how to fix them
 
-- [Commonly asked questions](https://github.com/robinrodricks/FluentFTP/issues?q=label%3Afaq+is%3Aclosed) - Issues that have already been solved.
+- [Commonly asked questions](/robinrodricks/FluentFTP/issues?q=label%3Afaq+is%3Aclosed) - Issues that have already been solved.
 
 - [Timeouts](/robinrodricks/FluentFTP/wiki/Timeouts) - Modifying the default timeouts for FTP operations
 
@@ -50,13 +50,15 @@
 
 - [FTP Support Table](/robinrodricks/FluentFTP/wiki/FTP-Support) - The FTP commands supported by FluentFTP
 
-- [Notes](https://github.com/robinrodricks/FluentFTP/blob/master/NOTES.md) - Old notes and info
-
 ### 4. Testing and contributing
 
-- [Automated Testing](https://github.com/robinrodricks/FluentFTP/wiki/Automated-Testing) - How to run the automated test suite and supported servers
+- [Automated Testing](/robinrodricks/FluentFTP/wiki/Automated-Testing) - How to run the automated test suite and supported servers
 
 - [Contributing](/robinrodricks/FluentFTP/wiki/Contributing) - FAQs on using Github and creating pull requests
+
+- [Future Plans](/robinrodricks/FluentFTP/wiki/Future-Plans) - Important features that are planned for future releases
+
+- [Notes](/robinrodricks/FluentFTP/blob/master/NOTES.md) - Old notes and info
 
 ### 5. API documentation
 
