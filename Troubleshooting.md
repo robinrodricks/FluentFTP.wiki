@@ -159,3 +159,4 @@ You will see (if you turn on logging):
  -----------------------------------------
  226 Transfer complete
 ```
+`items.Name` and `items.Fullname` should be correct.
