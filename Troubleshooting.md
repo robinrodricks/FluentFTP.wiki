@@ -14,6 +14,7 @@
   - [Many commands don't work on Windows CE](#trouble_windowsce)
   - [After successfully transfering a single file with OpenWrite/OpenAppend, the subsequent files fail with some random error, like "Malformed PASV response"](#trouble_getreply)
   - [SSL Negotiation is very slow during FTPS login](#trouble_ssl)
+  - [Full paths cause trouble in API calls on special servers](#trouble_paths)
 
 
 --------------------------------------------------------
@@ -110,4 +111,51 @@ Try reducing the polling interval to ensure that the connection does not time-ou
 
 ```cs
 client.SocketPollInterval = 1000;
+```
+
+--------------------------------------------------------
+<a name="trouble_paths"></a>
+**Path, (file)Name, Fullname problems**
+
+In general, if you are having problems with using paths in the API calls (which then use these paths in various FTP subcommands to the server), the problems could by caused by
+
+1. the server encountering difficulties parsing the path
+or
+2. FluentFTP encountering difficulties parsing the path or the returned information.
+
+In most cases, you can use the following technique as a workaround, but we encourage you to report these cases so the we can evaluate handling them in a special way.
+
+Always try: (example uses a really truly horrible path)
+
+```
+string path = "/home/mike/test/[].folder/diag rams/old"
+FTP_Sess.SetWorkingDirectory(path);
+```
+This will get you the place where you want to work. If even that fails, report it.
+Then you do the listing. Once again, if that does not produce the desired information, please report.
+```
+FtpListItem[] items = FTP_Sess.GetListing("", FtpListOption.ForceList | FtpListOption.NoPath);
+```
+
+You will see (if you turn on logging):
+```
+>         SetWorkingDirectory("/home/mike/[].folder/dia grams/old")
+ CWD /home/mike/[].folder/dia grams/old
+ 250 CWD command successful
+>         GetListing("", ForceList, NoPath)
+ PWD
+ 257 "/home/mike/[].folder/dia grams/old" is the current directory
+ TYPE I
+ 200 Type set to I
+ EPSV
+ 229 Entering Extended Passive Mode (|||4058|)
+ LIST
+ 150 Opening BINARY mode data connection for file list
+ +---------------------------------------+
+ -rw-r--r--   1 mike     mike       132480 Sep 19 12:04 test1
+ -rw-r--r--   1 mike     mike       132480 Sep 19 12:04 test2
+ -rw-r--r--   1 mike     mike       132480 Sep 19 12:04 test3
+ -rw-r--r--   1 root     root            6 Sep 18 15:17 te st.bin
+ -----------------------------------------
+ 226 Transfer complete
 ```
