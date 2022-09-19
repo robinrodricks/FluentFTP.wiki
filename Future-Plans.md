@@ -1,4 +1,9 @@
-# Future Plans
+### Implemented
+
+- See list of all [implemented enhancements](https://github.com/robinrodricks/FluentFTP/issues?q=is%3Aissue+label%3Aenhancement+label%3Afixed+).
+- See major enhancements in [v40](https://github.com/robinrodricks/FluentFTP/wiki/v40-Migration-Guide).
+
+### Planned
 
 Features that are planned for future releases.
 
