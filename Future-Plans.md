@@ -11,13 +11,13 @@ Features that are hotly demanded and prioritized for future releases.
 - [Upload() verification and multiple stream upload ](https://github.com/robinrodricks/FluentFTP/issues/433)
 - [How to get progress when uploading multiple files with UploadFiles?](https://github.com/robinrodricks/FluentFTP/issues/241)
 - [GetListing problem with a pathname containing whitespaces and a server only supporting LIST](https://github.com/robinrodricks/FluentFTP/issues/755)
+- [Powershell - How to upload entire local directory recursively](https://github.com/robinrodricks/FluentFTP/issues/915)
 
 ### Planned
 
 Features that are planned for future releases.
 
 - [Add support for integration tests against Fubar Server](https://github.com/robinrodricks/FluentFTP/issues/955)
-- [Powershell - How to upload entire local directory recursively](https://github.com/robinrodricks/FluentFTP/issues/915)
 - [UploadFileAsync with Overwrite](https://github.com/robinrodricks/FluentFTP/issues/890)
 - [DownloadDirectoryAsync not downloading relativly but always with full file name](https://github.com/robinrodricks/FluentFTP/issues/852)
 - [Reconnection leads to loss of WorkingDirectory](https://github.com/robinrodricks/FluentFTP/issues/850)
