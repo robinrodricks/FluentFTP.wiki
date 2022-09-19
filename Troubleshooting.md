@@ -131,7 +131,7 @@ Always try: (example uses a really truly horrible path)
 string path = "/home/mike/test/[].folder/diag rams/old"
 FTP_Sess.SetWorkingDirectory(path);
 ```
-This will get you the place where you want to work. If even that fails, report it.
+This will get you to the place where you want to work. If even that fails, report it.
 Then you do the listing. Once again, if that does not produce the desired information, please report.
 ```
 FtpListItem[] items = FTP_Sess.GetListing("", FtpListOption.ForceList | FtpListOption.NoPath);
