@@ -7,11 +7,21 @@
 
 Features that are hotly demanded and prioritized for future releases.
 
+#### Events
+
 - [Any event triggered to catch the disconnect events of connected FtpClient?](https://github.com/robinrodricks/FluentFTP/issues/727)
+
+#### Upload/Download
+
 - [Upload() verification and multiple stream upload ](https://github.com/robinrodricks/FluentFTP/issues/433)
 - [How to get progress when uploading multiple files with UploadFiles?](https://github.com/robinrodricks/FluentFTP/issues/241)
-- [GetListing problem with a pathname containing whitespaces and a server only supporting LIST](https://github.com/robinrodricks/FluentFTP/issues/755)
 - [Powershell - How to upload entire local directory recursively](https://github.com/robinrodricks/FluentFTP/issues/915)
+
+#### GetListing path handling
+
+- [GetListing problem with a pathname containing whitespaces and a server only supporting LIST](https://github.com/robinrodricks/FluentFTP/issues/755)
+- [GetListing sometimes lists content of CWD instead of specified directory](https://github.com/robinrodricks/FluentFTP/issues/263)
+- [GetListing() does not work with square brackets](https://github.com/robinrodricks/FluentFTP/issues/101)
 
 ### Planned
 
