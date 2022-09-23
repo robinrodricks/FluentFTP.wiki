@@ -23,7 +23,7 @@ IAsyncResult
 <a name='M-FluentFTP-FtpClient-BeginEmptyDirectory-System-String,FluentFTP-FtpListOption,System-AsyncCallback,System-Object-'></a>
 ### BeginEmptyDirectory(path,options,callback,state)
 
-Begins an asynchronous operation to delete the contenst of the specified directory.
+Begins an asynchronous operation to delete the contents of the specified directory.
 
 ##### Returns
 
@@ -89,7 +89,7 @@ Deletes the contents of the specified directory.
 <a name='M-FluentFTP-FtpClient-EmptyDirectoryAsync-System-String,System-Threading-CancellationToken-'></a>
 ### EmptyDirectoryAsync(path,token)
 
-Asynchronously removes a directory and all its contents.
+Asynchronously removes the contents of a directory.
 
 ##### Parameters
 
@@ -104,7 +104,7 @@ Asynchronously removes a directory and all its contents.
 <a name='M-FluentFTP-FtpClient-EmptyDirectoryAsync-System-String,FluentFTP-FtpListOption,System-Threading-CancellationToken-'></a>
 ### EmptyDirectoryAsync(path,options,token)
 
-Asynchronously removes a directory and all its contents.
+Asynchronously removes the contents of a directory.
 
 ##### Parameters
 
