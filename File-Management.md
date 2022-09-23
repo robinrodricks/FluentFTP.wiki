@@ -13,6 +13,8 @@
   - **[CreateDirectory](https://github.com/robinrodricks/FluentFTP/wiki/Class-FtpClient-CreateDirectory)**() - Creates a directory on the server. If the parent directories do not exist they are also created.
   
   - **[DeleteDirectory](https://github.com/robinrodricks/FluentFTP/wiki/Class-FtpClient-DeleteDirectory)**() - Deletes the specified directory on the server. If it is not empty then all subdirectories and files are recursively deleted.
+
+  - **[EmptyDirectory](https://github.com/robinrodricks/FluentFTP/wiki/Class-FtpClient-EmptyDirectory)**() - Empties the specified directory on the server recursively without removing it.
   
   - **[MoveDirectory](https://github.com/robinrodricks/FluentFTP/wiki/Class-FtpClient-MoveDirectory)**() - Moves a directory from one place to another on the server. The destination directory is deleted before moving if `FtpExists.Overwrite` is used. Only throws exceptions for critical errors.
 
