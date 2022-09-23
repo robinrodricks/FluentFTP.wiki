@@ -1,4 +1,4 @@
-﻿## FtpClient.UploadFiles()
+﻿## FtpClient.DeleteDirectory()
 
 <a name='M-FluentFTP-FtpClient-BeginDeleteDirectory-System-String,System-AsyncCallback,System-Object-'></a>
 ### BeginDeleteDirectory(path,callback,state)
