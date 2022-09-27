@@ -22,7 +22,7 @@ See the [full issue](https://github.com/robinrodricks/FluentFTP/issues/823) for 
 
 | Framework         | NOOP works? | SSL Buffering | NOOP Responses from Server                                                            |
 | ----------------- | ----------- | ------------- | ------------------------------------------------------------------------------------- |
-| NET 4.7 | Yes         | Any           | 200,200,200,200,200,200,200,200,200,200,200,200,226                                   |
-| NET 4.7 | Yes         | Turned off    | 200,200,200,200,200,200,200,200,200,200,200,200,226                                   |
+| NET 4.7           | Yes         | Any           | 200,200,200,200,200,200,200,200,200,200,200,200,226                                   |
+| NET 4.7           | Yes         | Turned off    | 200,200,200,200,200,200,200,200,200,200,200,200,226                                   |
 | .NET 6+           | Yes         | Any           | 226,200,200,200,200,200,200,200,200,200,200,200,200                                   |
 | .NET 6+           | No          | Turned off    | 200 and then failure because the server is not sending all NOOP responses right away. |
