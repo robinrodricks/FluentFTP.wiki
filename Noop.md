@@ -35,7 +35,9 @@ You might want to read:
 
 [Essay on Keep Alive Techniques in general (proftpd)](http://www.proftpd.org/docs/howto/KeepAlives.html) (here, read the section on FTP Keep Alive in detail).
 
-A synopsis would be: Being able to solve problems where your control connection is being dropped because of a too long idle state really depends on many factors. There are a lot of places in between the client and server where this can happen, it can happen on the server too. 
+**A synopsis would be:**
+
+Being able to solve problems where your control connection is being dropped because of a too long idle state really depends on many factors. There are a lot of places in between the client and server where this can happen, it can happen on the server too. 
 
 The servers configuration might discourage keep alives, depending on its configuration.
 
