@@ -33,4 +33,12 @@ You might want to read:
 
 [Essay on NOOP handling of different servers](https://lists.apache.org/thread/xzpclw1015qncvczt8hg3nom2p5vtcf5)
 
-[Essay on Keep Alive Techniques in general (proftpd)](http://www.proftpd.org/docs/howto/KeepAlives.html) (here, read the section on FTP Keep Alive in detail.
+[Essay on Keep Alive Techniques in general (proftpd)](http://www.proftpd.org/docs/howto/KeepAlives.html) (here, read the section on FTP Keep Alive in detail).
+
+A synopsis would be: Being able to solve problems where your control connection is being dropped because of a too long idle state really depends on many factors. There are a lot of places in between the client and server where this can happen, it can happen on the server too. 
+
+The servers configuration might discourage keep alives, depending on its configuration.
+
+The way a server reacts to keep alive tests (such as NOOP) will differ not only by its configuration - different servers are programmed differently.
+
+Last but not least, we see different behaviour on the client side, depending on encryption, ssl protocol and the underlying .NET frameworks.
