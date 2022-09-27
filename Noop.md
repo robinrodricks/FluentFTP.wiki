@@ -9,7 +9,9 @@ Certain FTP servers require `NOOP` commands to be sent periodically to keep the 
 
 ## What settings are required to enable NOOP support?
 
-Currently if you need to reliably use NOOPs, you need to either turn off encryption for best results or try .NET Framework, which will sometimes glitch with v40+. Also, your experience will vary depending on the server type and its configuration.
+Currently if you need to reliably use NOOPs, you need to either turn off encryption for best results or try .NET Framework, which will sometimes glitch with v40+.
+
+Also, your experience will vary depending on the server type and its configuration.
 
 
 ## What is the current status of NOOP support?
