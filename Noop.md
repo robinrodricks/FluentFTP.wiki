@@ -33,4 +33,4 @@ You might want to read:
 
 [Essay on NOOP handling of different servers](https://lists.apache.org/thread/xzpclw1015qncvczt8hg3nom2p5vtcf5)
 
-[Essay on Keep Alive Techniques in general (proftpd)](http://www.proftpd.org/docs/howto/KeepAlives.html)
+[Essay on Keep Alive Techniques in general (proftpd)](http://www.proftpd.org/docs/howto/KeepAlives.html) (here, read the section on FTP Keep Alive in detail.
