@@ -26,3 +26,11 @@ See the [full issue](https://github.com/robinrodricks/FluentFTP/issues/823) for 
 | NET 4.7           | Yes         | Turned off    | 200,200,200,200,200,200,200,200,200,200,200,200,226                                   |
 | .NET 6+           | Yes         | Any           | 226,200,200,200,200,200,200,200,200,200,200,200,200                                   |
 | .NET 6+           | No          | Turned off    | 200 and then failure because the server is not sending all NOOP responses right away. |
+
+## Some additional information from the web
+
+You might want to read:
+
+[Essay on NOOP handling of different servers](https://lists.apache.org/thread/xzpclw1015qncvczt8hg3nom2p5vtcf5)
+
+[Essay on Keep Alive Techniques in general (proftpd)](http://www.proftpd.org/docs/howto/KeepAlives.html)
