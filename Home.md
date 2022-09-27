@@ -36,6 +36,8 @@
 
 - [Timezone Conversion](/robinrodricks/FluentFTP/wiki/Timezone-Conversion) - Controls how FTP timestamps are converted
 
+- [Noop](/robinrodricks/FluentFTP/wiki/Noop) - Controls how the FTP NOOP commands are sent to the server
+
 ### 3. Logging and troubleshooting
 
 - [Logging](/robinrodricks/FluentFTP/wiki/Logging) - Logging for debugging or production use
