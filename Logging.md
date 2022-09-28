@@ -69,6 +69,6 @@ client.Logger = new LoggerConfiguration()
 
 Use these settings to control what data is included in the logs:
 
-  - `FtpTrace.LogUserName` - Log FTP user names?
-  - `FtpTrace.LogPassword` - Log FTP passwords?
-  - `FtpTrace.LogHost` - Log FTP server host/IP addresses?
+  - client.**Config.LogUserName** - Log FTP user names?
+  - client.**Config.LogPassword** - Log FTP passwords?
+  - client.**Config.LogHost** - Log FTP server host/IP addresses?
