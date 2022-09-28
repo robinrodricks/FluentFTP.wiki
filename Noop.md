@@ -4,7 +4,7 @@ Certain FTP servers require `NOOP` commands to be sent periodically to keep the 
 
 ## Settings
 
-  - **Config.NoopInterval** - Time to wait (in milliseconds) between sending NOOP commands to keep the control socket alive during long file transfers. Setting this interval too low will have a negative impact on performance. Setting this interval to 0 disables NOOP commands altogether. Increase this setting if you are getting timeouts during file transfers. [Read the PR notes for suggested values for this property.](https://github.com/robinrodricks/FluentFTP/pull/504) **Default:** 0 (Disabled).
+  - **Config.NoopInterval** - Time to wait (in milliseconds) between sending NOOP commands to keep the control socket alive during long file transfers. Setting this interval too low will have a negative impact on performance. Setting this interval to 0 disables NOOP commands altogether. Increase this setting if you are getting timeouts during file transfers. See FAQ entry below for suggested values. **Default:** 0 (Disabled).
 
 
 ## What settings are required to enable NOOP support?
@@ -27,15 +27,7 @@ See the [full issue](https://github.com/robinrodricks/FluentFTP/issues/823) for 
 | .NET 6+           | Yes         | Any           | 226,200,200,200,200,200,200,200,200,200,200,200,200                                   |
 | .NET 6+           | No          | Turned off    | 200 and then failure because the server is not sending all NOOP responses right away. |
 
-## Some additional information from the web
-
-You might want to read:
-
-[Essay on NOOP handling of different servers](https://lists.apache.org/thread/xzpclw1015qncvczt8hg3nom2p5vtcf5)
-
-[Essay on Keep Alive Techniques in general (proftpd)](http://www.proftpd.org/docs/howto/KeepAlives.html) (here, read the section on FTP Keep Alive in detail).
-
-**A synopsis would be:**
+## Why do we need to send NOOP commands?
 
 Being able to solve problems where your control connection is being dropped because of a too long idle state really depends on many factors. There are a lot of places in between the client and server where this can happen, it can happen on the server too. 
 
@@ -44,3 +36,22 @@ The servers configuration might discourage keep alives, depending on its configu
 The way a server reacts to keep alive tests (such as NOOP) will differ not only by its configuration - different servers are programmed differently.
 
 Last but not least, we see different behaviour on the client side, depending on encryption, ssl protocol and the underlying .NET frameworks.
+
+References:
+1. [NOOP handling of different servers](https://lists.apache.org/thread/xzpclw1015qncvczt8hg3nom2p5vtcf5)
+2. [Keep Alive Techniques in general (proftpd)](http://www.proftpd.org/docs/howto/KeepAlives.html) (here, read the section on FTP Keep Alive in detail).
+
+
+## How do I set the NoopInternal property?
+
+It seems that the AzureVM router or firewall does not respect TCP Keep-Alive on the control socket (port 21). When large file transfers runs on data socket (20 or passive) there is no traffic on the control socket and it breaks for us after ~280s (perhaps 240s). Before mentioned workaround setting `EnableThreadSafeDataConnections = true`  simply caused the exception from the broken connection to be discarded, pretending all was fine and opening a new control socket.
+
+The NOOP command responds something like '200 NOOP command successful.' and is typically used by a FTP UI client to keep the control socket alive in-between commands, so it is a good candidate for using also **during** long-running command executios (i.e. RETR/STOR). However the https://tools.ietf.org/html/rfc959 neither suggests that nor against it.
+
+Indeed, googling shows that it has been proven in battle, with some odd complaints (see link to smartftp.com some comments back) that it could potentially cause file transfers to abort (remains to be proven) or make FTP servers behave strangely like not responding 200 (that is what I can see from IIS) or respond at the end of the file transfer (have no such evidence, but pull request attempted to cope with that in a rudimentary manner).
+
+Suggested usage for `NoopInterval` (in milliseconds) from our experience;
+- 0 (default) if you can get away with it do not fiddle with it, keeping in mind that sending commands during command execution might not be by the book for all FTP server implementations out there
+- firewall timeout divided by 2, if you can determine the timeout by transferring files 10MB, 50MB, 100MB, 500MB, 1GB, 5GB
+- 30000 or 45000 or 90000 (corresponding to 30s, 45s or 90s) would make sense
+- not something like 1000 or 5000, that would be nonsensical because any socket must survive 5s silence, problem should be sought elsewhere like in the firewall
