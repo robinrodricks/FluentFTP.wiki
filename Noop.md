@@ -29,6 +29,8 @@ See the [full issue](https://github.com/robinrodricks/FluentFTP/issues/823) for 
 
 ## Why do we need to send NOOP commands?
 
+NOOP commands are a way to keep-alive the FTP control connection. Failure to send these periodically results in **`Timed out trying to read data from the socket stream!`** errors.
+
 Being able to solve problems where your control connection is being dropped because of a too long idle state really depends on many factors. There are a lot of places in between the client and server where this can happen, it can happen on the server too. 
 
 The servers configuration might discourage keep alives, depending on its configuration.
