@@ -4,7 +4,7 @@ Certain FTP servers require `NOOP` commands to be sent periodically to keep the 
 
 ## Settings
 
-  - **Config.NoopInterval** - Time to wait (in milliseconds) between sending NOOP commands to keep the control socket alive during long file transfers. Setting this interval too low will have a negative impact on performance. Setting this interval to 0 disables NOOP commands altogether. Increase this setting if you are getting timeouts during file transfers. See FAQ entry below for suggested values. **Default:** 0 (Disabled).
+  - **Config.NoopInterval** - Time to wait (in milliseconds) between sending NOOP commands to keep the control socket alive during long file transfers. Setting this interval too low will have a negative impact on performance. Setting this interval to 0 disables NOOP commands altogether. Increase this setting if you are getting timeouts during file transfers. See FAQ entry below for suggested values. **Default:** 0 (Disabled). Do not set this to be less than 15 seconds.
 
 
 ## What settings are required to enable NOOP support?
