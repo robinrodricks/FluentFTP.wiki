@@ -172,6 +172,8 @@ The full list of changes are given below:
 | FtpTrace.LogPassword                   | client.Config.LogPassword                     |
 | FtpTrace.LogToConsole                  | client.Config.LogToConsole                    |
 | client.OnLogEvent                      | client.LegacyLogger                           |
+| client.BulkListing                     | client.Config.BulkListing                     |
+| client.BulkListingLength               | client.Config.BulkListingLength               |
 | client.ActivePorts                     | client.Config.ActivePorts                     |
 | client.ClientCertificates              | client.Config.ClientCertificates              |
 | client.ConnectTimeout                  | client.Config.ConnectTimeout                  |
