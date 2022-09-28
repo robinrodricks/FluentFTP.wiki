@@ -22,8 +22,6 @@ See the [full issue](https://github.com/robinrodricks/FluentFTP/issues/823) for 
 
 | Framework            | NOOP plain text | NOOP encrypted | Comments                                                         |
 | -------------------- | --------------- | -------------- | ---------------------------------------------------------------- |
-| .NET Core 3.1        | unknown         | unknown        |                                                                  |
-| .NET 5.0             | unknown         | unknown        |                                                                  |
 | .NET 6.0+            | works           | fails          |                                                                  |
 | .NET Framework 4.7+  | works           | works          |                                                                  |
 
