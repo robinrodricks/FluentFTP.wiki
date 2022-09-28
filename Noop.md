@@ -16,13 +16,15 @@ Also, your experience will vary depending on the server type and its configurati
 
 ## What is the current status of NOOP support?
 
-Tested against server: **Proftpd**.
+Tested against server: **Proftpd**. Other servers: Currently **Unknown**
+
+master 2022/09/29 d35eb5f16c9767f0ef96b8c5a34569ec92f0570e
 
 See the [full issue](https://github.com/robinrodricks/FluentFTP/issues/823) for more info.
 
 | Framework            | NOOP plain text | NOOP encrypted          |
 | -------------------- | --------------- | ----------------------- |
-| .NET 6.0+            | works           | fails  |
+| .NET 6.0+            | works           | works                   |
 | .NET Framework 4.7+  | works           | works                   |
 
 Please note that if you turn on the NOOP feature, SSL Buffering will be forcibly turned **off**.
