@@ -23,27 +23,27 @@
 
 ### To increase file transfer speed
   
-  - **TransferChunkSize** - Chunk size (in bytes) used during upload/download of files. **Default:** 65536 (65 KB).
+  - **Config.TransferChunkSize** - Chunk size (in bytes) used during upload/download of files. **Default:** 65536 (65 KB).
 
-  - **LocalFileBufferSize** - Buffer size (in bytes) used for reading and writing files on the local file system. **Default:** 4096 (4 KB).
+  - **Config.LocalFileBufferSize** - Buffer size (in bytes) used for reading and writing files on the local file system. **Default:** 4096 (4 KB).
 
 ### To limit file transfer speed
   
-  - **UploadRateLimit** - Rate limit for uploads (in kbyte/s), honored by [high level API](#highlevel). **Default:** 0 (Unlimited).
+  - **Config.UploadRateLimit** - Rate limit for uploads (in kbyte/s), honored by [high level API](#highlevel). **Default:** 0 (Unlimited).
   
-  - **DownloadRateLimit** - Rate limit for downloads (in kbyte/s), honored by [high level API](#highlevel). **Default:** 0 (Unlimited).
+  - **Config.DownloadRateLimit** - Rate limit for downloads (in kbyte/s), honored by [high level API](#highlevel). **Default:** 0 (Unlimited).
   
 ### To configure transfer methods
 
-  - **UploadDataType** - Upload files in ASCII or Binary mode? **Default:** `FtpDataType.Binary`.
+  - **Config.UploadDataType** - Upload files in ASCII or Binary mode? **Default:** `FtpDataType.Binary`.
   
-  - **DownloadDataType** - Download files in ASCII or Binary mode? **Default:** `FtpDataType.Binary`.
+  - **Config.DownloadDataType** - Download files in ASCII or Binary mode? **Default:** `FtpDataType.Binary`.
 
   - **DownloadZeroByteFiles** - If zero-byte files should be downloaded or not. **Default:** true.
 
-  - **RetryAttempts** - The retry attempts allowed when a verification failure occurs during download or upload. **Default:** 1.
+  - **Config.RetryAttempts** - The retry attempts allowed when a verification failure occurs during download or upload. **Default:** 1.
   
-  - **NoopInterval** - See [Noop](https://github.com/robinrodricks/FluentFTP/wiki/Noop).
+  - **Config.NoopInterval** - See [Noop](https://github.com/robinrodricks/FluentFTP/wiki/Noop).
 
 ## Examples 
 
