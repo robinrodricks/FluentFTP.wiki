@@ -60,4 +60,4 @@ Suggested usage for `NoopInterval` (in milliseconds) from our experience;
 
 References:
 
-1. (Original author comments from the PR that implemented Noop)[https://github.com/robinrodricks/FluentFTP/pull/504]
+1. [Original author comments from the PR that implemented Noop](https://github.com/robinrodricks/FluentFTP/pull/504)
