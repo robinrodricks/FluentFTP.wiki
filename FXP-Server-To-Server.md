@@ -10,7 +10,7 @@
 
   - **Config.FXPDataType** - Controls if the FXP methods use Binary or ASCII mode. **Default:** Binary.
 
-  - **Config.FXPProgressInterval** - Controls how often the progress reports are sent during an FXP file transfer.* *Default:** 1000 (1 second).
+  - **Config.FXPProgressInterval** - Controls how often the progress reports are sent during an FXP file transfer. **Default:** 1000 (1 second).
 
 ## How does FXP transfer work?
 
