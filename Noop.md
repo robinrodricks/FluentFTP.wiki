@@ -22,7 +22,7 @@ See the [full issue](https://github.com/robinrodricks/FluentFTP/issues/823) for 
 
 | Framework            | NOOP plain text | NOOP encrypted          |
 | -------------------- | --------------- | ----------------------- |
-| .NET 6.0+            | works           | works most of the time  |
+| .NET 6.0+            | works           | fails  |
 | .NET Framework 4.7+  | works           | works                   |
 
 Please note that if you turn on the NOOP feature, SSL Buffering will be forcibly turned **off**.
