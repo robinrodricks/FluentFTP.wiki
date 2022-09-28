@@ -44,7 +44,7 @@ References:
 2. [Keep Alive Techniques in general (proftpd)](http://www.proftpd.org/docs/howto/KeepAlives.html) (here, read the section on FTP Keep Alive in detail).
 
 
-## How do I set the NoopInternal property?
+## How do I set the NoopInterval property?
 
 It seems that the AzureVM router or firewall does not respect TCP Keep-Alive on the control socket (port 21). When large file transfers runs on data socket (20 or passive) there is no traffic on the control socket and it breaks for us after ~280s (perhaps 240s). Before mentioned workaround setting `EnableThreadSafeDataConnections = true`  simply caused the exception from the broken connection to be discarded, pretending all was fine and opening a new control socket.
 
@@ -57,3 +57,7 @@ Suggested usage for `NoopInterval` (in milliseconds) from our experience;
 - firewall timeout divided by 2, if you can determine the timeout by transferring files 10MB, 50MB, 100MB, 500MB, 1GB, 5GB
 - 30000 or 45000 or 90000 (corresponding to 30s, 45s or 90s) would make sense
 - not something like 1000 or 5000, that would be nonsensical because any socket must survive 5s silence, problem should be sought elsewhere like in the firewall
+
+References:
+
+1. (Original author comments from the PR that implemented Noop)[https://github.com/robinrodricks/FluentFTP/pull/504]
