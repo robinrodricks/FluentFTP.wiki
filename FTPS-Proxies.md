@@ -1,6 +1,6 @@
 ## API
 
-### Sync API
+### Sync Proxies
 
   - **new FtpClientSocks5Proxy**() - Creates a new FTP client to connect to an FTP server using a SOCKS5 proxy.
 
@@ -14,7 +14,7 @@
   
   - **new FtpClientBlueCoatProxy**() - Creates a new FTP client to connect to an FTP server using the BlueCoat proxy.
 
-### Async API
+### Async Proxies
 
   - **new AsyncFtpClientSocks5Proxy**() - Creates a new FTP client to connect to an FTP server using a SOCKS5 proxy.
 
