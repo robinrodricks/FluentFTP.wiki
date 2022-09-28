@@ -41,7 +41,7 @@
 
   - **DownloadZeroByteFiles** - If zero-byte files should be downloaded or not. **Default:** true.
 
-  - **Config.RetryAttempts** - The retry attempts allowed when a verification failure occurs during download or upload. **Default:** 1.
+  - **Config.RetryAttempts** - Retry attempts allowed when a verification failure occurs during download or upload. **Default:** 1.
   
   - **Config.NoopInterval** - See [Noop](https://github.com/robinrodricks/FluentFTP/wiki/Noop).
 
