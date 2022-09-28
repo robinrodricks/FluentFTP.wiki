@@ -27,7 +27,7 @@ See the [full issue](https://github.com/robinrodricks/FluentFTP/issues/823) for 
 | .NET 6.0+            | works           | works                   |
 | .NET Framework 4.7+  | works           | works                   |
 
-Please note that if you turn on the NOOP feature, SSL Buffering will be forcibly turned **off**.
+Please note that if you turn on the NOOP feature, SSL Buffering on the **control** connection will be forcibly turned **off**.
 
 _If NOOP handling fails, what kind of failure are we talking about?_ The incorrect handling of `200...` responses to the NOOP command will typically cause the **next** command in a sequence to fail. The `RETR` or `STOR` command that was using the NOOP commands to keep it alive will typically end successfully.
 
