@@ -27,6 +27,8 @@ See the [full issue](https://github.com/robinrodricks/FluentFTP/issues/823) for 
 
 Please note that if you turn on the NOOP feature, SSL Buffering will be forcibly turned **off**.
 
+_If NOOP handling fails, what kind of failure are we talking about?_ The incorrect handling of `200...` responses to the NOOP command will typically cause the **next** command in a sequence to fail. The `RETR` or `STOR` command that was using the NOOP commands to keep it alive will typically end successfully.
+
 ## Why do we need to send NOOP commands?
 
 NOOP commands are a way to keep-alive the FTP control connection. Failure to send these periodically results in **`Timed out trying to read data from the socket stream!`** errors.
