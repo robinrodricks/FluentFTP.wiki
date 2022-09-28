@@ -20,10 +20,10 @@ Tested against server: **Proftpd**.
 
 See the [full issue](https://github.com/robinrodricks/FluentFTP/issues/823) for more info.
 
-| Framework            | NOOP plain text | NOOP encrypted | Comments                                                         |
-| -------------------- | --------------- | -------------- | ---------------------------------------------------------------- |
-| .NET 6.0+            | works           | fails          |                                                                  |
-| .NET Framework 4.7+  | works           | works          |                                                                  |
+| Framework            | NOOP plain text | NOOP encrypted          |
+| -------------------- | --------------- | ----------------------- |
+| .NET 6.0+            | works           | fails often             |
+| .NET Framework 4.7+  | works           | works                   |
 
 Please note that if you turn on the NOOP feature, SSL Buffering will be forcibly turned **off**.
 
