@@ -41,7 +41,7 @@ client.Config.LogToConsole = true;
 ```
 Alternatively:
 - You can hook onto `client.LegacyLogger` to get a callback every time a message is logged in the context of an individual `FtpClient` instance.
-- You can set any ILogger compatible logger such as 
+- You can set any ILogger compatible logger into `client.Logger`
 
 
 <a name="faq_logfile"></a>
