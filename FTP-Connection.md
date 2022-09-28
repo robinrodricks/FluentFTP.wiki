@@ -38,24 +38,24 @@
 
 *You can [automatically detect FTP connection settings](https://github.com/robinrodricks/FluentFTP/wiki/Automatic-Connection#faq_autoconnect) that work with your server.*
 
-  - **EncryptionMode** - Type of Encryption to use. **Default:** FtpEncryptionMode.None.
+  - **Config.EncryptionMode** - Type of Encryption to use. **Default:** FtpEncryptionMode.None.
     - `Auto` connects in plaintext FTP and then attempts to upgrade to FTPS (TLS) if supported by the server.
     - `Explicit` (TLS) connects in FTP and upgrades to FTPS, throws an exception if encryption is not supported.
     - `Implicit` (SSL) directly connects in FTPS assuming the control connection is encrypted.
     - `None` uses plaintext FTP.
 
-  - **SslProtocols** - Encryption protocols to use. **Default:** _Varying settings by platform_.
+  - **Config.SslProtocols** - Encryption protocols to use. **Default:** _Varying settings by platform_.
   
-  - **DataConnectionType** - Active or Passive connection. **Default:** FtpDataConnectionType.AutoPassive (tries EPSV then PASV then gives up)
+  - **Config.DataConnectionType** - Active or Passive connection. **Default:** FtpDataConnectionType.AutoPassive (tries EPSV then PASV then gives up)
+  
+  - **Config.InternetProtocolVersions** - Whether to use IPV4 and/or IPV6 when making a connection. All addresses returned during name resolution are tried until a successful connection is made. **Default:** Any.
   
   - **Encoding** - Text encoding (ASCII or UTF8) used when talking with the server. ASCII is default, but upon connection, we switch to UTF8 if supported by the server. Manually setting this value overrides automatic detection. **Default:** Auto.
-  
-  - **InternetProtocolVersions** - Whether to use IPV4 and/or IPV6 when making a connection. All addresses returned during name resolution are tried until a successful connection is made. **Default:** Any.
   
   
 ### FTPS Certificate Validation settings
   
-  - **ClientCertificates** - X509 client certificates to be used in SSL authentication process. [Learn more.](#faq_certs)
+  - **Config.ClientCertificates** - X509 client certificates to be used in SSL authentication process. [Learn more.](#faq_certs)
   
   - **ValidateCertificate** - Event is fired to validate SSL certificates. If this event is not handled and there are errors validating the certificate the connection will be aborted.
   
@@ -66,52 +66,52 @@
   
 ### Advanced FTPS settings
   
-  - **DataConnectionEncryption** - Indicates if data channel transfers should be encrypted. **Default:** true.
+  - **Config.DataConnectionEncryption** - Indicates if data channel transfers should be encrypted. **Default:** true.
   
-  - **SslBuffering** - Whether to use SSL Buffering to speed up data transfer during FTP operations. Turn this off if you are having random issues with FTPS/SSL file transfer. **Default:** FtpsBuffering.Auto.
+  - **Config.SslBuffering** - Whether to use SSL Buffering to speed up data transfer during FTP operations. Turn this off if you are having random issues with FTPS/SSL file transfer. **Default:** FtpsBuffering.Auto.
   
-  - **PlainTextEncryption** - Disable encryption immediately after connecting with FTPS, using the CCC command. This is useful when you have a FTP firewall that requires plaintext FTP, but your server mandates FTPS connections. **Default:** false.
+  - **Config.PlainTextEncryption** - Disable encryption immediately after connecting with FTPS, using the CCC command. This is useful when you have a FTP firewall that requires plaintext FTP, but your server mandates FTPS connections. **Default:** false.
 
 
 ### Shared Hosting settings
   
-  - **SendHost** - Send the HOST command immediately after the handshake. Useful when you are using shared hosting and you need to inform the FTP server which domain you want to connect to. **Default:** false.
+  - **Config.SendHost** - Send the HOST command immediately after the handshake. Useful when you are using shared hosting and you need to inform the FTP server which domain you want to connect to. **Default:** false.
   
-  - **SendHostDomain** - Controls which domain is sent with the HOST command. If this is null, then the Host parameter of the FTP client is sent. **Default:** null.
+  - **Config.SendHostDomain** - Controls which domain is sent with the HOST command. If this is null, then the Host parameter of the FTP client is sent. **Default:** null.
   
   
 ### Active FTP settings
 
-  - **ActivePorts** - List of ports to try using for Active FTP data connections, or null to automatically select a port. **Default:** null.
+  - **Config.ActivePorts** - List of ports to try using for Active FTP data connections, or null to automatically select a port. **Default:** null.
   
   - **AddressResolver** - Delegate used for resolving local address, used for active data connections. This can be used in case you're behind a router, but port forwarding is configured to forward the ports from your router to your internal IP. In that case, we need to send the router's IP instead of our internal IP.
 
 
 ### Passive FTP settings
 
-  - **PassiveBlockedPorts** - List of ports blocked for Passive FTP data connections (PASV and EPSV), or null if all ports are allowed. Useful when your FTP server has certain ports that are blocked or used for other purposes. **Default:** null.
+  - **Config.PassiveBlockedPorts** - List of ports blocked for Passive FTP data connections (PASV and EPSV), or null if all ports are allowed. Useful when your FTP server has certain ports that are blocked or used for other purposes. **Default:** null.
   
-  - **PassiveMaxAttempts** - Maximum number of passive connections made in order to find a working port for Passive Data Connection (PASV and EPSV). Only used if `PassiveBlockedPorts` is non-null. **Default:** 100.
+  - **Config.PassiveMaxAttempts** - Maximum number of passive connections made in order to find a working port for Passive Data Connection (PASV and EPSV). Only used if `PassiveBlockedPorts` is non-null. **Default:** 100.
   
 
 ### Socket settings
 
-  - **SocketLocalIp** - The local socket will be bound to the given local IP/interface. This is useful if you have several usable public IP addresses and want to use a particular one to connect to the remote FTP server. Meaning that the FTP server would see you coming from the interface you choose, instead of the interface holding the default route that is selected by the OS. **Default:** null.
+  - **Config.SocketLocalIp** - The local socket will be bound to the given local IP/interface. This is useful if you have several usable public IP addresses and want to use a particular one to connect to the remote FTP server. Meaning that the FTP server would see you coming from the interface you choose, instead of the interface holding the default route that is selected by the OS. **Default:** null.
 
+  - **Config.SocketKeepAlive** - Set `SocketOption.KeepAlive` on all future stream sockets. **Default:** false.
+  
   - **SocketLocalEndPoint** - _Read-only._ Returns the local client `EndPoint` used to make the FTP connection. **Default:** null.
 
   - **SocketRemoteEndPoint** - _Read-only._ Returns the remote server `EndPoint` used to receive the FTP connection. **Default:** null.
   
-  - **SocketKeepAlive** - Set `SocketOption.KeepAlive` on all future stream sockets. **Default:** false.
-  
 
 ### Advanced settings
   
-  - **StaleDataCheck** - Check if there is stale (unrequested data) sitting on the socket or not. In some cases the control connection may time out but before the server closes the connection it might send a 4xx response that was unexpected and can cause synchronization errors with transactions. To avoid this problem the Execute() method checks to see if there is any data available on the socket before executing a command. **Default:** true.
+  - **Config.StaleDataCheck** - Check if there is stale (unrequested data) sitting on the socket or not. In some cases the control connection may time out but before the server closes the connection it might send a 4xx response that was unexpected and can cause synchronization errors with transactions. To avoid this problem the Execute() method checks to see if there is any data available on the socket before executing a command. **Default:** true.
   
-  - **DisconnectWithQuit** - Send a QUIT FTP command before we disconnect from the server. **Default:** true.
+  - **Config.DisconnectWithQuit** - Send a QUIT FTP command before we disconnect from the server. **Default:** true.
 
-  - **DisconnectWithShutdown** - Send a Shutdown signal on the SSL socket stream before we disconnect from the server. **Default:** false.
+  - **Config.DisconnectWithShutdown** - Send a Shutdown signal on the SSL socket stream before we disconnect from the server. **Default:** false.
   
 
   
