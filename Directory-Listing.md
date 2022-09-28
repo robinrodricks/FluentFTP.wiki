@@ -39,21 +39,19 @@
 
 ## Settings
 
-  - **ListingParser** - File listing parser to be used. Automatically calculated based on the type of the server, unless changed. File listing parsing has improved in 2017, but to use the older parsing routines please use `FtpParser.Legacy`. **Default:** `FtpParser.Auto`.
+  - **Config.ListingParser** - File listing parser to be used. Automatically calculated based on the type of the server, unless changed. **Default:** `FtpParser.Auto`.
 
-  - **ListingCustomParser** - Custom file listing parser method to be used. Automatically switches `ListingParser` to `FtpParser.Custom` when set. **Default:** `null`.
+  - **Config.ListingCustomParser** - Custom file listing parser method to be used. Automatically switches `ListingParser` to `FtpParser.Custom` when set. **Default:** `null`.
   
-  - **ListingCulture** - Culture used to parse file listings. **Default:** `CultureInfo.InvariantCulture`.
+  - **Config.ListingCulture** - Culture used to parse file listings. **Default:** `CultureInfo.InvariantCulture`.
 
-  - **ListingDataType** - Download file listings in ASCII or Binary mode? Default: `FtpDataType.Binary`.
+  - **Config.ListingDataType** - Download file listings in ASCII or Binary mode? Default: `FtpDataType.Binary`.
   
+  - **Config.BulkListing** - If true, increases performance of GetListing by reading multiple lines of the file listing at once. If false then GetListing will read file listings line-by-line. If GetListing is having issues with your server, set it to false. **Default:** true.
+  
+  - **Config.BulkListingLength** - Bytes to read during GetListing. Only honored if BulkListing is true. **Default:** 128.
+
   - **RecursiveList** - Uses predefined logic to check if your server supports a recursive LIST command. Set this to `true` if you are sure your server supports recursive listing. (`LIST -R`).
-  
-  - **BulkListing** - If true, increases performance of GetListing by reading multiple lines of the file listing at once. If false then GetListing will read file listings line-by-line. If GetListing is having issues with your server, set it to false. **Default:** true.
-  
-  - **BulkListingLength** - Bytes to read during GetListing. Only honored if BulkListing is true. **Default:** 128.
-
-  - **MaximumDereferenceCount** - The maximum depth of recursion that `DereferenceLink()` will follow symbolic links before giving up. **Default:** 20.
   
 
 
