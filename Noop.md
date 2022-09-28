@@ -20,12 +20,12 @@ Tested against server: **Proftpd**.
 
 See the [full issue](https://github.com/robinrodricks/FluentFTP/issues/823) for more info.
 
-| Framework         | NOOP works? | SSL Buffering | NOOP Responses from Server                                                            |
-| ----------------- | ----------- | ------------- | ------------------------------------------------------------------------------------- |
-| NET 4.7           | Yes         | Any           | 200,200,200,200,200,200,200,200,200,200,200,200,226                                   |
-| NET 4.7           | Yes         | Turned off    | 200,200,200,200,200,200,200,200,200,200,200,200,226                                   |
-| .NET 6+           | Yes         | Any           | 226,200,200,200,200,200,200,200,200,200,200,200,200                                   |
-| .NET 6+           | No          | Turned off    | 200 and then failure because the server is not sending all NOOP responses right away. |
+| Framework         | NOOP works? | SSL Encryption | NOOP Responses from Server                                                            |
+| ----------------- | ----------- | -------------- |  ------------------------------------------------------------------------------------- |
+| NET 4.7           | Yes         | No             | 200,200,200,200,200,200,200,200,200,200,200,200,226                                   |
+| NET 4.7           | Yes         | Yes            | 200,200,200,200,200,200,200,200,200,200,200,200,226                                   |
+| .NET 6+           | Yes         | No             | 226,200,200,200,200,200,200,200,200,200,200,200,200                                   |
+| .NET 6+           | No          | Yes            | 200 and then failure because the server is not sending all NOOP responses right away. |
 
 ## Why do we need to send NOOP commands?
 
