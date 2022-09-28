@@ -8,7 +8,9 @@
 
  - All the [file transfer settings](https://github.com/robinrodricks/FluentFTP/wiki/File-Transfer#settings) are also applicable for FXP transfers.
 
-  - **FXPDataType** - Controls if the FXP methods use Binary or ASCII mode. **Default:** Binary.
+  - **Config.FXPDataType** - Controls if the FXP methods use Binary or ASCII mode. **Default:** Binary.
+
+  - **Config.FXPProgressInterval** - Controls how often the progress reports are sent during an FXP file transfer.* *Default:** 1000 (1 second).
 
 ## How does FXP transfer work?
 
