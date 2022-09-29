@@ -30,6 +30,14 @@ All credits for the development and testing of our excellent NOOP support go to 
 | .NET 6.0+            | works           | works                   |
 | .NET Framework 4.7+  | works           | works                   |
 
+
+**IBM z/OS CS FTP Server**
+
+| Framework            | NOOP plain text | NOOP encrypted          |
+| -------------------- | --------------- | ----------------------- |
+| .NET 6.0+            | works           | works                   |
+| .NET Framework 4.7+  | works           | works                   |
+
 Other servers: Currently **Unknown**.
 
 See the [full issue](https://github.com/robinrodricks/FluentFTP/issues/823) for more info.
