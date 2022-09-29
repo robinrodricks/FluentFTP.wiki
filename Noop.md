@@ -1,6 +1,6 @@
 Certain FTP servers require `NOOP` commands to be sent periodically to keep the connection alive. FluentFTP supports sending a `NOOP` command at the specified interval.
 
-Please note that if you turn on the NOOP feature, SSL Buffering on the **control** connection will be forcibly turned **off**.
+Please note that if you turn on the NOOP feature, SSL Buffering on the **control** connection will be forcibly turned **off**. The data connection will still have SSL Buffering without issues.
 
 All credits for the development and testing of our excellent NOOP support go to [Michael Stiemke](https://github.com/FanDjango) and [Carl Krig](https://github.com/aliquid).
 
