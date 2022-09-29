@@ -1,4 +1,8 @@
-Certain FTP servers require `NOOP` commands to be sent periodically to keep the connection alive. FluentFTP supports sending a NOOP command at the specified interval.
+Certain FTP servers require `NOOP` commands to be sent periodically to keep the connection alive. FluentFTP supports sending a `NOOP` command at the specified interval.
+
+Please note that if you turn on the NOOP feature, SSL Buffering on the **control** connection will be forcibly turned **off**.
+
+All credits for the development and testing of our excellent NOOP support go to [Michael Stiemke](https://github.com/FanDjango) and [Carl Krig](https://github.com/aliquid).
 
 
 
@@ -16,20 +20,20 @@ Also, your experience will vary depending on the server type and its configurati
 
 ## What is the current status of NOOP support?
 
-Tested against server: **Proftpd**. Other servers: Currently **Unknown**
-
-master 2022/09/29 d35eb5f16c9767f0ef96b8c5a34569ec92f0570e
-
-See the [full issue](https://github.com/robinrodricks/FluentFTP/issues/823) for more info.
-
 | Framework            | NOOP plain text | NOOP encrypted          |
 | -------------------- | --------------- | ----------------------- |
 | .NET 6.0+            | works           | works                   |
 | .NET Framework 4.7+  | works           | works                   |
 
-Please note that if you turn on the NOOP feature, SSL Buffering on the **control** connection will be forcibly turned **off**.
+Tested against server **Proftpd** as of 2022/09/29 with release v41.
 
-_If NOOP handling fails, what kind of failure are we talking about?_ The incorrect handling of `200...` responses to the NOOP command will typically cause the **next** command in a sequence to fail. The `RETR` or `STOR` command that was using the NOOP commands to keep it alive will typically end successfully.
+Other servers: Currently **Unknown**.
+
+See the [full issue](https://github.com/robinrodricks/FluentFTP/issues/823) for more info.
+
+## If NOOP handling fails, what does it result in?
+
+The incorrect handling of `200...` responses to the NOOP command will typically cause the **next** command in a sequence to fail. The `RETR` or `STOR` command that was using the NOOP commands to keep it alive will typically end successfully.
 
 ## Why do we need to send NOOP commands?
 
