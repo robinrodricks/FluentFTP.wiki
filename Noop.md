@@ -20,12 +20,22 @@ Also, your experience will vary depending on the server type and its configurati
 
 ## What is the current status of NOOP support?
 
+2022/09/29 with release v41:
+
+**proftpd**
+
 | Framework            | NOOP plain text | NOOP encrypted          |
 | -------------------- | --------------- | ----------------------- |
 | .NET 6.0+            | works           | works                   |
 | .NET Framework 4.7+  | works           | works                   |
 
-Tested against server **Proftpd** and **vsftpd** as of 2022/09/29 with release v41.
+
+**vsftpd**
+
+| Framework            | NOOP plain text | NOOP encrypted          |
+| -------------------- | --------------- | ----------------------- |
+| .NET 6.0+            | works           | fails                   |
+| .NET Framework 4.7+  | works           | works                   |
 
 Other servers: Currently **Unknown**.
 
