@@ -34,7 +34,7 @@ Also, your experience will vary depending on the server type and its configurati
 
 | Framework            | NOOP plain text | NOOP encrypted          |
 | -------------------- | --------------- | ----------------------- |
-| .NET 6.0+            | works           | fails                   |
+| .NET 6.0+            | works           | works                   |
 | .NET Framework 4.7+  | works           | works                   |
 
 Other servers: Currently **Unknown**.
