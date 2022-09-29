@@ -30,6 +30,12 @@ All credits for the development and testing of our excellent NOOP support go to 
 | .NET 6.0+            | works           | works                   |
 | .NET Framework 4.7+  | works           | works                   |
 
+**bftpd**
+
+| Framework            | NOOP plain text | NOOP encrypted          |
+| -------------------- | --------------- | ----------------------- |
+| .NET 6.0+            | works           |                         |
+| .NET Framework 4.7+  | works           |                         |
 
 **IBM z/OS CS FTP Server**
 
