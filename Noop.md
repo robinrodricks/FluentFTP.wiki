@@ -11,16 +11,9 @@ All credits for the development and testing of our excellent NOOP support go to 
   - **Config.NoopInterval** - Time to wait (in milliseconds) between sending NOOP commands to keep the control socket alive during long file transfers. Setting this interval too low will have a negative impact on performance. Setting this interval to 0 disables NOOP commands altogether. Increase this setting if you are getting timeouts during file transfers. See FAQ entry below for suggested values. **Default:** 0 (Disabled). Do not set this to be less than 15 seconds.
 
 
-## What settings are required to enable NOOP support?
-
-Currently if you need to reliably use NOOPs, you need to either turn off encryption for best results or try .NET Framework, which will sometimes glitch with v40+.
-
-Also, your experience will vary depending on the server type and its configuration.
-
-
 ## What is the current status of NOOP support?
 
-2022/09/29 with release v41:
+2022/09/29 with FluentFTP release v41:
 
 **proftpd**
 
@@ -43,7 +36,9 @@ See the [full issue](https://github.com/robinrodricks/FluentFTP/issues/823) for 
 
 ## If NOOP handling fails, what does it result in?
 
-The incorrect handling of `200...` responses to the NOOP command will typically cause the **next** command in a sequence to fail. The `RETR` or `STOR` command that was using the NOOP commands to keep it alive will typically end successfully.
+The incorrect handling of `200...` responses to the NOOP command will typically cause the **next** command **after** the file transfer command to fail. The `RETR` or `STOR` command that was using the NOOP commands to keep it alive will typically end successfully.
+
+As a workaround, you can disconnect the session after the file transfer and reconnect to continue.
 
 ## Why do we need to send NOOP commands?
 
