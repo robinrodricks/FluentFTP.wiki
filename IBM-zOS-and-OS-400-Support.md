@@ -198,8 +198,9 @@ stat
 ...
 ```
 
+**FluentFTP** will attempt to configure these settings on connection automatically if it detects the IBM CS FTP z/OS server. 
 
-**FluentFTP** will attempt to configure these settings on connection automatically if it detects the IBM CS FTP z/OS server.
+It will also try to set `SITE LISTLEVEL=0` (if supported) to get away from any `SITE LISTLEVEL=1` that might be active, and then if supported, try to set `SITE LISTLEVEL=2`, again if supported.
 
 In case your IBM CS FTP server reports that is supports features like `SIZE`, `MDTM` and `UTF8`, this is fine but be aware that these features are only relevant to FTP actions against unix (HFS) files.
 
@@ -351,9 +352,9 @@ if (entry.Type == FtpFileSystemObjectType.Directory)
 ## Accessing the JES2 internal reader to submit batch jobs and how to list and retrieve job output
 
 When `SITE FILETYPE=JES` is active, a
-`STOR filename` will upload a jcl file from your client system to the host and submit this as a job.
-`LIST` will list the job output queue, from which you can select a job output to download to your client system
-`RETR jobname.n` will then download the jobs output file number _n_.
+* `STOR filename` will upload a jcl file from your client system to the host and submit this as a job.
+* `LIST` will list the job output queue, from which you can select a job output to download to your client system
+* `RETR jobname.n` will then download the jobs output file number _n_.
 
 Here is an example:
 
