@@ -348,7 +348,7 @@ if (entry.Type == FtpFileSystemObjectType.Directory)
 }
 ```
 
-## Accessing the JES2 internal reader submit jobs and how to retrieve job output
+## Accessing the JES2 internal reader to submit batch jobs and how to list and retrieve job output
 
 When `SITE FILETYPE=JES` is active, a
 `STOR filename` will upload a jcl file from your client system to the host and submit this as a job.
@@ -368,15 +368,13 @@ The `LastReply` object after the upload will look like this:
 
 ![image](https://user-images.githubusercontent.com/51046875/193289175-e75931d3-8366-4170-a2f2-312e3ba32808.png)
 
-You see, in the `InfoMessages`, there is `250-It is known to JES as JOBnnnnn`.
+You will see, in the `InfoMessages`, there is `250-It is known to JES as JOBnnnnn`.
 
 So then you do:
 
 ```
 FtpStatus Jest = FTP_Sess.DownloadFile("D:\\temp\\JES\\LISTCAT.OUT.1", "JOB00061.1", FtpLocalExists.Overwrite, FtpVerify.None);
 ```
-
-Works like a charm.
 
 Here is the complete log of the process:
 ```
