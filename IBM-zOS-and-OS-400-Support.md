@@ -200,7 +200,7 @@ stat
 
 **FluentFTP** will attempt to configure these settings on connection automatically if it detects the IBM CS FTP z/OS server. 
 
-It will also try to set `SITE LISTLEVEL=0` (if supported) to get away from any `SITE LISTLEVEL=1` that might be active, and then if supported, try to set `SITE LISTLEVEL=2`, again if supported.
+It will also try to set `SITE LISTLEVEL=0` (if supported) to get away from any `SITE LISTLEVEL=1` that might be active, and then if supported, try to set `SITE LISTLEVEL=2`, again if supported. Once again, you can check the current setting yourself by issuing a `STAT` command.
 
 In case your IBM CS FTP server reports that is supports features like `SIZE`, `MDTM` and `UTF8`, this is fine but be aware that these features are only relevant to FTP actions against unix (HFS) files.
 
