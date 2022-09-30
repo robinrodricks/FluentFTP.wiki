@@ -7,7 +7,7 @@ z/OS, also historically known as MVS, is only one of IBM's four mainframe operat
 
 Contents:
 * z/OS Section
-* OS/400 Section
+* [OS/400 Section](https://github.com/robinrodricks/FluentFTP/wiki/IBM-zOS-and-OS-400-Support#os400-section)
 
 # z/OS Section
 
