@@ -351,7 +351,7 @@ if (entry.Type == FtpFileSystemObjectType.Directory)
 
 ## Accessing the JES2 internal reader to submit batch jobs and how to list and retrieve job output
 
-When `SITE FILETYPE=JES` is active, a
+When `SITE FILETYPE=JES` is active (as opposed to `SITE FILETYPE=SEQ`), a
 * `STOR filename` will upload a jcl file from your client system to the host and submit this as a job.
 * `LIST` will list the job output queue, from which you can select a job output to download to your client system
 * `RETR jobname.n` will then download the jobs output file number _n_.
