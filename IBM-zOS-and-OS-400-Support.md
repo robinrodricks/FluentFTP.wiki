@@ -348,6 +348,79 @@ if (entry.Type == FtpFileSystemObjectType.Directory)
 }
 ```
 
+## Accessing the JES2 internal reader submit jobs and how to retrieve job output
+
+When `SITE FILETYPE=JES` is active, a
+`STOR filename` will upload a jcl file from your client system to the host and submit this as a job.
+`LIST` will list the job output queue, from which you can select a job output to download to your client system
+`RETR jobname.n` will then download the jobs output file number _n_.
+
+Here is an example:
+
+```
+FTP_Sess.Config.DownloadDataType = FtpDataType.ASCII;
+FTP_Sess.Execute("SITE FILETYPE=JES");
+FTP_Sess.UploadFile("D:\\temp\\JES\\LISTCAT", "LISTCAT", FtpRemoteExists.NoCheck, false, FtpVerify.None);
+```
+assuming you have a file on your system with some jcl. This upload will transfer the jcl from the file to the JES2 internal reader and submit the job.
+
+The `LastReply` object after the upload will look like this:
+
+![image](https://user-images.githubusercontent.com/51046875/193289175-e75931d3-8366-4170-a2f2-312e3ba32808.png)
+
+You see, in the `InfoMessages`, there is `250-It is known to JES as JOBnnnnn`.
+
+So then you do:
+
+```
+FtpStatus Jest = FTP_Sess.DownloadFile("D:\\temp\\JES\\LISTCAT.OUT.1", "JOB00061.1", FtpLocalExists.Overwrite, FtpVerify.None);
+```
+
+Works like a charm.
+
+Here is the complete log of the process:
+```
+Command:  SITE FILETYPE=JES
+Status:   Waiting for response to: SITE FILETYPE=JES
+Response: 200 SITE command was accepted
+>         UploadFile("D:\temp\JES\LISTCAT", "LISTCAT", NoCheck, False, None)
+>         OpenWrite("LISTCAT", ASCII)
+>         OpenPassiveDataStream(AutoPassive, "STOR LISTCAT", 0)
+Command:  EPSV
+Status:   Waiting for response to: EPSV
+Response: 229 Entering Extended Passive Mode (|||1913|)
+Status:   Connecting to ***:1913
+Command:  STOR LISTCAT
+Status:   Waiting for response to: STOR LISTCAT
+Response: 125 Sending Job to JES internal reader FIXrecfm 80
+Status:   Disposing FtpSocketStream...
+Status:   Waiting for a response
+Response: 250-It is known to JES as JOB00060
+Response: 250 Transfer completed successfully.
+>         DownloadFile("D:\temp\JES\LISTCAT.OUT.1", "JOB00061.1", Overwrite, None)
+>         OpenRead("JOB00061.1", ASCII, 0, 0)
+Command:  TYPE A
+Status:   Waiting for response to: TYPE A
+Response: 200 Representation type is Ascii NonPrint
+>         OpenPassiveDataStream(AutoPassive, "RETR JOB00061.1", 0)
+Command:  EPSV
+Status:   Waiting for response to: EPSV
+Response: 229 Entering Extended Passive Mode (|||1915|)
+Status:   Connecting to ***:1915
+Command:  RETR JOB00060.1
+Status:   Waiting for response to: RETR JOB00061.1
+Response: 125 Sending data set BFSYS.BFSYSA.JOB00061.D0000002.JESMSGLG
+Status:   Disposing FtpSocketStream...
+Status:   Waiting for a response
+Response: 250 Transfer completed successfully.
+```
+You can also do:
+```
+FtpListItem[] jesList = FTP_Sess.GetListing("LIST", FtpListOption.ForceList | FtpListOption.NoPath | FtpListOption.NoImage);
+var listLine = jesList[0].Input;
+```
+which would give you in `listLine`: `"BFSYSA   JOB00069 BFSYS    OUTPUT A        RC=0004 4 spool files "`. Parsing that will tell you there are 4 files, `JOB00061.1` through `JOB00061.4` that you could retrieve.
+
 # OS/400 Section
 
 One of the big stumbling blocks for accessing IBM OS/400 FTP servers is that, in a similar fashion to z/OS servers, there are a number of different listing formats that can be configured.
