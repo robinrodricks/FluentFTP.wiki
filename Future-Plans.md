@@ -32,7 +32,6 @@ Features that are planned for future releases.
 - [DownloadDirectoryAsync not downloading relativly but always with full file name](https://github.com/robinrodricks/FluentFTP/issues/852)
 - [Reconnection leads to loss of WorkingDirectory](https://github.com/robinrodricks/FluentFTP/issues/850)
 - [DownloadDirectory may not work on custom systems due to internal FileListing](https://github.com/robinrodricks/FluentFTP/issues/772)
-- [Access FTP Responses on data transfer connection during DownloadFile and UploadFile](https://github.com/robinrodricks/FluentFTP/issues/747)
 - [General issues with UserAtHost proxy](https://github.com/robinrodricks/FluentFTP/issues/724)
 - [Add “stopPosition” in “Download” method](https://github.com/robinrodricks/FluentFTP/issues/690)
 - [FluentFTP gets out of sync when server sends "150 Opening BINARY mode data connection for file list" response](https://github.com/robinrodricks/FluentFTP/issues/669)
