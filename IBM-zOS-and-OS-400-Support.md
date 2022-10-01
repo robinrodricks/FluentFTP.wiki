@@ -359,7 +359,8 @@ When `SITE FILETYPE=JES` is active (as opposed to `SITE FILETYPE=SEQ`), a
 Here is an example:
 
 ```
-FTP_Sess.Config.DownloadDataType = FtpDataType.ASCII;
+FTP_Sess.Config.ListingDataType = FtpDataType.ASCII;
+FTP_Sess.Config.UploadDataType = FtpDataType.ASCII;
 FTP_Sess.Execute("SITE FILETYPE=JES");
 FTP_Sess.UploadFile("D:\\temp\\JES\\LISTCAT", "LISTCAT", FtpRemoteExists.NoCheck, false, FtpVerify.None);
 ```
@@ -374,6 +375,8 @@ You will see, in the `InfoMessages`, there is `250-It is known to JES as JOBnnnn
 So then you do:
 
 ```
+FTP_Sess.Config.ListingDataType = FtpDataType.ASCII;
+FTP_Sess.Config.DownloadDataType = FtpDataType.ASCII;
 FtpStatus Jest = FTP_Sess.DownloadFile("D:\\temp\\JES\\LISTCAT.OUT.1", "JOB00061.1", FtpLocalExists.Overwrite, FtpVerify.None);
 ```
 
@@ -415,6 +418,7 @@ Response: 250 Transfer completed successfully.
 ```
 You can also do:
 ```
+FTP_Sess.Config.ListingDataType = FtpDataType.ASCII;
 FtpListItem[] jesList = FTP_Sess.GetListing("LIST", FtpListOption.ForceList | FtpListOption.NoPath | FtpListOption.NoImage);
 var listLine = jesList[0].Input;
 ```
