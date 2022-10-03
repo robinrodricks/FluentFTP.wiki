@@ -38,6 +38,6 @@ General success or failure of the last command executed
 The type of response received from the last command executed
 
 <a name='P-FluentFTP-FtpReply-Command'></a>
-### Type
+### Command
 
 The command that provoked this reply, if available.
