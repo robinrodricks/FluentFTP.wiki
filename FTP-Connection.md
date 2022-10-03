@@ -28,7 +28,9 @@
   
   - **IsClone** - Checks if this control connection is a clone. **Default:** false.
   
-  - **LastReply** - Returns the last `FtpReply` received from the server.
+  - **LastReply** - Returns the last `FtpReply` object received from the server.
+
+  - **LastReplies** - Returns the last 5 `FtpReply` objects received from the server.
 
   - **InternetProtocol** - Returns the current internet protocol (IPV4 or IPV6) used to connect. Returns `FtpIpVersion.Unknown` before connection.
 
