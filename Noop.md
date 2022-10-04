@@ -88,3 +88,58 @@ Suggested usage for `NoopInterval` (in milliseconds) from past experience;
 References:
 
 1. [Original author comments from the PR that implemented Noop](https://github.com/robinrodricks/FluentFTP/pull/504)
+
+## Why do I see many NOOP commands in sequence?
+
+If you see a log like the following, and you don't want it, you can filter out **Verbose** messages. 
+
+```
+Command:  NOOP
+Command:  NOOP
+Command:  NOOP
+Command:  NOOP
+Command:  NOOP
+Command:  NOOP
+Command:  NOOP
+Command:  NOOP
+Command:  NOOP
+Status:   Disposing FtpSocketStream...
+Status:   Waiting for a response
+Skipped:  200 Noop ok.
+Skipped:  200 Noop ok.
+Skipped:  200 Noop ok.
+Skipped:  200 Noop ok.
+Skipped:  200 Noop ok.
+Skipped:  200 Noop ok.
+Skipped:  200 Noop ok.
+Skipped:  200 Noop ok.
+Skipped:  200 Noop ok.
+Skipped:  200 Noop ok.
+Status:   Waiting - 8 seconds left
+Status:   Waiting - 7 seconds left
+Status:   Waiting - 6 seconds left
+Status:   Waiting - 5 seconds left
+Status:   Waiting - 4 seconds left
+Status:   Waiting - 3 seconds left
+Status:   Waiting - 2 seconds left
+Status:   Waiting - 1 seconds left
+Status:   Waiting - 0 seconds left
+Status:   GetReply(...) sequence: 226,200,200,200,200,200,200,200,200,200,200
+```
+
+This means a data transfer was running, then finished. While it was running, `NOOP` commands were being issued. At the end of the transfer, we are then `Waiting for a response` and dispose the socket stream.
+
+Because NOOPs had benn issued we then go into the "pick up the pending responses loop". There is a 226 (which need not be the first one in the sequence, mind you), there are any number of responses to the `NOOP`, whose spelling may also be different from server to server. The 10 second wait is from the [apache recommendation in this discussion](https://lists.apache.org/thread/xzpclw1015qncvczt8hg3nom2p5vtcf5) , it only happens if someone used NOOPs.
+
+The whole thing actually only happens if someone caused one or more NOOPs to be issued. If **not** we would be in a blocking wait for the 226 or any fail messages and not in a 10 second loop.
+
+If you request a NOOP every 30 seconds, but the transfer is over after 15 seconds, no NOOP would have been issued, therefore we would be in the non-NOOP **blocking mode**.
+
+If you disable NOOPs entirely, the same is true, non-NOOP **blocking mode**.
+
+If any number of NOOPs had been issued, you would go into the "10 second timer loop mode" (**non-blocking**) which picks up any number of errant 200 NOOP OK messages and also picks up the **one** important success/failure message that tells us about the status of the finished transfer.
+
+The recommendation, mentioned above:
+
+> I think that what we need to do is to collect (#NOOPs + 1) responses at the end with a read timeout 10s, filter out 500 and 200 and the remaining status will be 226 or an
+error status.
