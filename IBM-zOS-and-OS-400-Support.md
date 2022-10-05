@@ -5,11 +5,19 @@ All credits for the development and testing of our excellent IBM z/OS API go to 
 
 z/OS, also historically known as MVS, is only one of IBM's four mainframe operating systems (z/OS, z/VM, z/VSE, z/TPF).
 
-Contents:
-* z/OS Section
-* [OS/400 Section](https://github.com/robinrodricks/FluentFTP/wiki/IBM-zOS-and-OS-400-Support#os400-section)
+# IBM OS/400
 
-# z/OS Section
+One of the big stumbling blocks for accessing IBM OS/400 FTP servers is that, in a similar fashion to z/OS servers, there are a number of different listing formats that can be configured.
+
+Beyond the somewhat strange naming schemes and the capability to directly access databases instead of just files, there is significantly less complexity to handle.
+
+Most users in the past have probably used the `library/filename` format, which is more or less the default on these systems. Currently **FluentFTP** will not set `Fullname` correctly in this mode. Users will use `FtpListOptions.Nopath`, having navigated directly to the library where they plan to list files and up/download files.
+
+If you want to have more control:
+
+Consider reading [this](https://www.ibm.com/docs/en/i/7.2?topic=ssw_ibm_i_72/rzaiq/rzaiqsitet.htm) and perhaps using the `SITE` command to set `LISTFMT` to `1`. In some cases this can improve your `GetListing` experience.
+
+# IBM z/OS
 
 ## API
 
@@ -423,15 +431,3 @@ FtpListItem[] jesList = FTP_Sess.GetListing("LIST", FtpListOption.ForceList | Ft
 var listLine = jesList[0].Input;
 ```
 which would give you in `listLine`: `"BFSYSA   JOB00069 BFSYS    OUTPUT A        RC=0004 4 spool files "`. Parsing that will tell you there are 4 files, `JOB00061.1` through `JOB00061.4` that you could retrieve.
-
-# OS/400 Section
-
-One of the big stumbling blocks for accessing IBM OS/400 FTP servers is that, in a similar fashion to z/OS servers, there are a number of different listing formats that can be configured.
-
-Beyond the somewhat strange naming schemes and the capability to directly access databases instead of just files, there is significantly less complexity to handle.
-
-Most users in the past have probably used the `library/filename` format, which is more or less the default on these systems. Currently **FluentFTP** will not set `Fullname` correctly in this mode. Users will use `FtpListOptions.Nopath`, having navigated directly to the library where they plan to list files and up/download files.
-
-If you want to have more control:
-
-Consider reading [this](https://www.ibm.com/docs/en/i/7.2?topic=ssw_ibm_i_72/rzaiq/rzaiqsitet.htm) and perhaps using the `SITE` command to set `LISTFMT` to `1`. In some cases this can improve your `GetListing` experience.
