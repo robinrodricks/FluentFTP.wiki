@@ -29,7 +29,7 @@ _**Note:** You don't need to download these projects manually, everything you ne
 | **Bftpd**      	| Created by FluentFTP team.     		| 
 | **glFTPd**      	| https://github.com/jonathanbower/docker-glftpd		| 
 | **FileZilla**     | https://github.com/jlesage/docker-filezilla     		| 
-| **ProFTPD**      	| https://github.com/kibatic/docker-proftpd     		| 
+| **ProFTPD**      	| Created by FluentFTP team.     		| 
 | **PureFTPd**      | https://github.com/stilliard/docker-pure-ftpd	| 
 | **PyFtpdLib**      | https://github.com/andriykohut/docker-pyftpdlib	| 
 | **CrushFTP**      | https://github.com/MarkusMcNugen/docker-CrushFTP     		| 
