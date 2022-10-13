@@ -63,3 +63,15 @@ https://github.com/robinrodricks/FluentFTP/blob/master/FluentFTP.Xunit/Docker/Do
 6. Each type of container can then add additional options in their `Configure` method
 7. We then use the test container data to start a docker container using the [Testcontainers library](https://github.com/testcontainers/testcontainers-dotnet)
 8. After running the tests we run a system command to shut down the docker container 
+
+## How do I reduce the space used by Docker on my development machine?
+
+Docker on Windows takes up a lot of space due to [this issue](https://github.com/microsoft/WSL/issues/4699). WSL2 virtual disks are "dynamic" `.vhdx` images, which means they:
+
+* Are allocated to a maximum size
+* Are initialized with just a few kilobytes of structural data
+* Grow dynamically as data is added, up to their maximum allocated size
+
+If you're willing to wipe all of your docker data, open the **Docker Desktop** client, click the bug icon in the top bar, and then click **Clean/Purge data**.
+
+See this [stackoverflow answer](https://stackoverflow.com/questions/70946140/docker-desktop-wsl-ext4-vhdx-too-large) for more details.
