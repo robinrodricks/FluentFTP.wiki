@@ -26,6 +26,7 @@ _**Note:** You don't need to download these projects manually, everything you ne
 | Server      		| Original Project	| 
 |---------------	|-----------		|
 | **VsFTPd**      	| Created by FluentFTP team.     		| 
+| **Bftpd**      	| Created by FluentFTP team.     		| 
 | **glFTPd**      	| https://github.com/jonathanbower/docker-glftpd		| 
 | **FileZilla**     | https://github.com/jlesage/docker-filezilla     		| 
 | **ProFTPD**      	| https://github.com/kibatic/docker-proftpd     		| 
