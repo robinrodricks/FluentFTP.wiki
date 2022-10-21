@@ -25,10 +25,10 @@ _**Note:** You don't need to download these projects manually, everything you ne
 
 | Server      		| Original Project	| 
 |---------------	|-----------		|
-| **VsFTPd**      	| Created by FluentFTP team.     		| 
-| **Bftpd**      	| Created by FluentFTP team.     		| 
-| **ProFTPD**      	| Created by FluentFTP team.     		| 
-| **glFTPd**      	| https://github.com/jonathanbower/docker-glftpd		| 
+| **VsFTPd**      	| Created by FluentFTP team in [this PR](https://github.com/robinrodricks/FluentFTP/pull/1005/files).     	| 
+| **Bftpd**      	| Created by FluentFTP team in [this PR](https://github.com/robinrodricks/FluentFTP/pull/1010/files).     	| 
+| **ProFTPD**      	| Created by FluentFTP team in [this PR](https://github.com/robinrodricks/FluentFTP/pull/1008/files).     	| 
+| **glFTPd**      	| Created by FluentFTP team in [this PR](https://github.com/robinrodricks/FluentFTP/pull/1012/files).		| 
 | **FileZilla**     | https://github.com/jlesage/docker-filezilla     		| 
 | **PureFTPd**      | https://github.com/stilliard/docker-pure-ftpd	| 
 | **PyFtpdLib**      | https://github.com/andriykohut/docker-pyftpdlib	| 
