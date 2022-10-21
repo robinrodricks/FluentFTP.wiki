@@ -29,10 +29,8 @@ _**Note:** You don't need to download these projects manually, everything you ne
 | **Bftpd**      	| Created by FluentFTP team in [this PR](https://github.com/robinrodricks/FluentFTP/pull/1010/files).     	| 
 | **ProFTPD**      	| Created by FluentFTP team in [this PR](https://github.com/robinrodricks/FluentFTP/pull/1008/files).     	| 
 | **glFTPd**      	| Created by FluentFTP team in [this PR](https://github.com/robinrodricks/FluentFTP/pull/1012/files).		| 
-| **FileZilla**     | https://github.com/jlesage/docker-filezilla     		| 
 | **PureFTPd**      | https://github.com/stilliard/docker-pure-ftpd	| 
 | **PyFtpdLib**      | https://github.com/andriykohut/docker-pyftpdlib	| 
-| **CrushFTP**      | https://github.com/MarkusMcNugen/docker-CrushFTP     		| 
 
 ## How do I run the test suite?
 
