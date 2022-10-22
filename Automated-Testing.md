@@ -25,11 +25,11 @@ _**Note:** You don't need to download these projects manually, everything you ne
 
 | Server      		| Credits	| 
 |---------------	|-----------		|
-| **VsFTPd**      	| Created by FluentFTP team in [this PR](https://github.com/robinrodricks/FluentFTP/pull/1005/files).     	| 
-| **Bftpd**      	| Created by FluentFTP team in [this PR](https://github.com/robinrodricks/FluentFTP/pull/1010/files).     	| 
-| **ProFTPD**      	| Created by FluentFTP team in [this PR](https://github.com/robinrodricks/FluentFTP/pull/1008/files).     	| 
-| **glFTPd**      	| Created by FluentFTP team in [this PR](https://github.com/robinrodricks/FluentFTP/pull/1012/files).		| 
-| **FileZilla**      	| Created by FluentFTP team in [this PR](https://github.com/robinrodricks/FluentFTP/pull/1016/files).		| 
+| **VsFTPd**      	| **self-made** Created by FluentFTP team in [this PR](https://github.com/robinrodricks/FluentFTP/pull/1005/files).     	| 
+| **Bftpd**      	| **self-made** Created by FluentFTP team in [this PR](https://github.com/robinrodricks/FluentFTP/pull/1010/files).     	| 
+| **ProFTPD**      	| **self-made** Created by FluentFTP team in [this PR](https://github.com/robinrodricks/FluentFTP/pull/1008/files).     	| 
+| **glFTPd**      	| **self-made** Created by FluentFTP team in [this PR](https://github.com/robinrodricks/FluentFTP/pull/1012/files).		| 
+| **FileZilla**      	| **self-made** Created by FluentFTP team in [this PR](https://github.com/robinrodricks/FluentFTP/pull/1016/files).		| 
 | **PureFTPd**      | https://github.com/stilliard/docker-pure-ftpd	| 
 | **PyFtpdLib**      | https://github.com/andriykohut/docker-pyftpdlib	| 
 
