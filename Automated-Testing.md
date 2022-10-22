@@ -85,6 +85,6 @@ The docker build batch file will build **all** the available images. Although **
 
 You might want to use "REM" to comment out images that you do not want to use or that you already have built. You might want to "totally rebuild" from scratch in some cases and you might want to see more explicit progress reports when building test images. Look up the possible options for `docker rebuild` and the possible commands to prune or delete existing caches or images.
 
-Read up especially on `docker builder prune --all -f` and `docker image prune -f` commands.
+Read up especially on `docker builder prune --all -f` and `docker image prune -f` commands and perhaps include these in the build `.bat` file.
 
 The builds for **our self-made** images contain a preliminary step that tries to identify the _closest, most up to date and hi-bandwidth_ mirror for debian bullseye and sets that in the `etc/apt/source.list`. If you have problems, disable that behavior in the Dockerfiles.
