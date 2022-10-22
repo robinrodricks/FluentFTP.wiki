@@ -44,7 +44,7 @@ _**Note:** You don't need to download these projects manually, everything you ne
 
 ### Steps
 1. Open Docker Desktop to make sure it is running properly on your system.
-2. Run the `Build.bat` or `Build.sh` script inside the `FluentFTP.Dockers` folder to create the docker images.
+2. Run the `Build.bat` or `Build.sh` script inside the `FluentFTP.Dockers` folder to create the docker images. See below for tips.
 3. Run all the tests inside the `FluentFTP.Tests` project. It will automatically start and stop the docker FTP servers as required.
 
 
@@ -73,9 +73,16 @@ Docker on Windows takes up a lot of space due to [this issue](https://github.com
 
 If you're willing to wipe all of your docker data, open the **Docker Desktop** client, click the bug icon in the top bar, and then click **Clean/Purge data**.
 
+See this [stackoverflow answer](https://stackoverflow.com/questions/70946140/docker-desktop-wsl-ext4-vhdx-too-large) for more details.
+
 Consider using Docker Desktop (Windows) and adding the "Disk Usage" extension by Docker official and cleaning up with this:
 
 ![image](https://user-images.githubusercontent.com/51046875/197363606-2d0e756e-e83c-4d1b-90f8-88734068047a.png)
 
+## Running the "Docker Builds"
 
-See this [stackoverflow answer](https://stackoverflow.com/questions/70946140/docker-desktop-wsl-ext4-vhdx-too-large) for more details.
+The docker build batch file will build **all** the available images. Although **our** own images have been optimised to build _as fast as possible_, some of the other images might take a while to finish.
+
+You might want to use "REM" to comment out images that you do not want to use or that you already have built. You might want to "totally rebuild" from scratch in some cases and you might want to see more explicit progress reports when build test images. Look up the possible options for `docker rebuild` and the possible commands to prune or delete existing caches or images.
+
+The builds for **our own** images contain a preliminary step that tries to identify the _closest, most up to date and hi-bandwidth_ mirror for debian bullseye and sets that in the `etc/apt/source.list`. If you have problems, disable that behavior in the Dockerfiles.
