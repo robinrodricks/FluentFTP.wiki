@@ -73,4 +73,9 @@ Docker on Windows takes up a lot of space due to [this issue](https://github.com
 
 If you're willing to wipe all of your docker data, open the **Docker Desktop** client, click the bug icon in the top bar, and then click **Clean/Purge data**.
 
+Consider using Docker Desktop (Windows) and adding the "Disk Usage" extension by Docker official and cleaning up with this:
+
+![image](https://user-images.githubusercontent.com/51046875/197363606-2d0e756e-e83c-4d1b-90f8-88734068047a.png)
+
+
 See this [stackoverflow answer](https://stackoverflow.com/questions/70946140/docker-desktop-wsl-ext4-vhdx-too-large) for more details.
