@@ -93,6 +93,6 @@ The builds for **our self-made** images contain a preliminary step that tries to
 
 The [docker build batch file](https://github.com/robinrodricks/FluentFTP/blob/master/FluentFTP.Dockers/Build.bat) will build all the available images. Although our self-made images have been optimised to build _as fast as possible_, some of the other, public images might take a while to finish - especially when loading/installing from distro/repos that are far away.
 
-Typically, these images will be built once, only the developers of such an image will value a speedy build process when they do many iterations. Be prepared for a (_sometimes very_) long running build process depending on the bandwidth of the source repo mirrors.  
+Typically, these images will be built once, only the developers of such an image will value a speedy build process when they do many iterations. Be prepared for a very long running build process depending on the bandwidth of the source repo mirrors.  
 
 You might want to use "REM" to comment out images that you do not want to use or that you already have built. You might want to "totally rebuild" from scratch in some cases and you might want to see more explicit progress reports when building test images. Look up the possible options for `docker build` and the possible commands to prune or delete existing caches or images.
