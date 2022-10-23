@@ -63,16 +63,22 @@ https://github.com/robinrodricks/FluentFTP/blob/master/FluentFTP.Xunit/Docker/Do
 
 ## How do I reduce the space used by Docker on my development machine?
 
+### Rationale
 Docker on Windows takes up a lot of space due to [this issue](https://github.com/microsoft/WSL/issues/4699). WSL2 virtual disks are "dynamic" `.vhdx` images, which means they:
 
 * Are allocated to a maximum size
 * Are initialized with just a few kilobytes of structural data
 * Grow dynamically as data is added, up to their maximum allocated size
 
-If you're willing to wipe all of your docker data, open the **Docker Desktop** client, click the bug icon in the top bar, and then click **Clean/Purge data**.
-
 See this [stackoverflow answer](https://stackoverflow.com/questions/70946140/docker-desktop-wsl-ext4-vhdx-too-large) for more details.
 
+### Purge data
+If you're willing to wipe all of your docker data, open the **Docker Desktop** client, click the bug icon in the top bar, and then click **Clean/Purge data**.
+
+### Purge commands
+Consider using `docker builder prune --all -f` and `docker image prune -f` commands. Although Docker tries to handle caching of build steps correctly, there are _many_ cases where you would fare better when "_starting from scratch_". It is not so easy to convince Docker to forgo its cached layers, so use these commands when needed.
+
+### Disk usage extension
 If you are using Docker Desktop, you can add the [Disk Usage extension](https://hub.docker.com/extensions/docker/disk-usage-extension#!) to clean up unused disk space.
 
 ![image](https://user-images.githubusercontent.com/51046875/197363606-2d0e756e-e83c-4d1b-90f8-88734068047a.png)
@@ -90,5 +96,3 @@ The docker build batch file will build **all** the available images. Although **
 Typically, these images will be built **once**, only the developers of such an image will value a speedy build process when they do many iterations. Be prepared for a (_sometimes very_) long running build process depending on the bandwidth of the source repo mirrors.  
 
 You might want to use "REM" to comment out images that you do not want to use or that you already have built. You might want to "totally rebuild" from scratch in some cases and you might want to see more explicit progress reports when building test images. Look up the possible options for `docker build` and the possible commands to prune or delete existing caches or images.
-
-Read up especially on `docker builder prune --all -f` and `docker image prune -f` commands and perhaps include these in the build `.bat` file. Why would you want to use these commands? Although Docker tries to handle caching of build steps correctly, there are (_many_) cases where you would fare better when "_starting from scratch_". It is not so easy to convince Docker to forgo its stored (cached) layers, so beware and judiciously use these commands when needed.
