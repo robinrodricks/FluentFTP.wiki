@@ -23,15 +23,15 @@ The supported servers are listed below.
 
 _**Note:** You don't need to download these projects manually, everything you need is in the FluentFTP repo._
 
-| Server      		| Credits	| 
+| Server      		| Type | Credits	| 
 |---------------	|-----------		|
-| **VsFTPd**      	| **self-made** Initially created by FluentFTP team in [this PR](https://github.com/robinrodricks/FluentFTP/pull/1005/files).     	| 
-| **Bftpd**      	| **self-made** Initially created by FluentFTP team in [this PR](https://github.com/robinrodricks/FluentFTP/pull/1010/files).     	| 
-| **ProFTPD**      	| **self-made** Initially created by FluentFTP team in [this PR](https://github.com/robinrodricks/FluentFTP/pull/1008/files).     	| 
-| **glFTPd**      	| **self-made** Initially created by FluentFTP team in [this PR](https://github.com/robinrodricks/FluentFTP/pull/1012/files).		| 
-| **FileZilla**      	| **self-made** Initially created by FluentFTP team in [this PR](https://github.com/robinrodricks/FluentFTP/pull/1016/files).		| 
-| **PureFTPd**      | https://github.com/stilliard/docker-pure-ftpd	| 
-| **PyFtpdLib**      | https://github.com/andriykohut/docker-pyftpdlib	| 
+| **VsFTPd**      	| self-made | Created by the FluentFTP team in [this PR](https://github.com/robinrodricks/FluentFTP/pull/1005/files).     	| 
+| **Bftpd**      	| self-made | Created by the FluentFTP team in [this PR](https://github.com/robinrodricks/FluentFTP/pull/1010/files).     	| 
+| **ProFTPD**      	| self-made | Created by the FluentFTP team in [this PR](https://github.com/robinrodricks/FluentFTP/pull/1008/files).     	| 
+| **glFTPd**      	| self-made | Created by the FluentFTP team in [this PR](https://github.com/robinrodricks/FluentFTP/pull/1012/files).		| 
+| **FileZilla**      	| self-made | Created by the FluentFTP team in [this PR](https://github.com/robinrodricks/FluentFTP/pull/1016/files).		| 
+| **PureFTPd**      | Third-party | https://github.com/stilliard/docker-pure-ftpd	| 
+| **PyFtpdLib**      | Third-party | https://github.com/andriykohut/docker-pyftpdlib	| 
 
 ## How do I run the test suite?
 
