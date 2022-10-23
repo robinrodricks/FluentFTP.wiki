@@ -77,7 +77,13 @@ If you are using Docker Desktop, you can add the [Disk Usage extension](https://
 
 ![image](https://user-images.githubusercontent.com/51046875/197363606-2d0e756e-e83c-4d1b-90f8-88734068047a.png)
 
-## Running the "Docker Builds"
+## What are the design philosophies behind the containerized servers?
+
+Our **self-made** images are **all** based on **debian:bullseye**-slim for consistancy and common behaviour and the Dockerfiles run `bash`, have a common structure and lend themselves to modifications.
+
+The builds for **our self-made** images contain a preliminary step that tries to identify the _closest, most up to date and hi-bandwidth_ mirror for debian bullseye and sets that in the `etc/apt/source.list` of the building step. If you have problems, disable that behaviour in the Dockerfiles and use the standard "http://deb.debian.org/debian" url for debian bullseye.
+
+## How do I improve docker image build time?
 
 The docker build batch file will build **all** the available images. Although **our self-made** images have been optimised to build _as fast as possible_, some of the other, public images might take a while to finish - especially when loading/installing from distro/repos that are **far away**.
 
@@ -86,7 +92,3 @@ Typically, these images will be built **once**, only the developers of such an i
 You might want to use "REM" to comment out images that you do not want to use or that you already have built. You might want to "totally rebuild" from scratch in some cases and you might want to see more explicit progress reports when building test images. Look up the possible options for `docker build` and the possible commands to prune or delete existing caches or images.
 
 Read up especially on `docker builder prune --all -f` and `docker image prune -f` commands and perhaps include these in the build `.bat` file. Why would you want to use these commands? Although Docker tries to handle caching of build steps correctly, there are (_many_) cases where you would fare better when "_starting from scratch_". It is not so easy to convince Docker to forgo its stored (cached) layers, so beware and judiciously use these commands when needed.
-
-Our **self-made** images are **all** based on **debian:bullseye**-slim for consistancy and common behaviour and the Dockerfiles run `bash`, have a common structure and lend themselves to modifications by you, if needed. 
-
-The builds for **our self-made** images contain a preliminary step that tries to identify the _closest, most up to date and hi-bandwidth_ mirror for debian bullseye and sets that in the `etc/apt/source.list` of the building step. If you have problems, disable that behaviour in the Dockerfiles and use the standard "http://deb.debian.org/debian" url for debian bullseye.
