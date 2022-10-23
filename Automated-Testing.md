@@ -25,11 +25,11 @@ _**Note:** You don't need to download these projects manually, everything you ne
 
 | Server      		| Type      | Credits	| 
 |---------------	|-----------|----------	|
-| **VsFTPd**      	| Self-made | Created by the FluentFTP team in [this PR](https://github.com/robinrodricks/FluentFTP/pull/1005/files).     	| 
-| **Bftpd**      	| Self-made | Created by the FluentFTP team in [this PR](https://github.com/robinrodricks/FluentFTP/pull/1010/files).     	| 
-| **ProFTPD**      	| Self-made | Created by the FluentFTP team in [this PR](https://github.com/robinrodricks/FluentFTP/pull/1008/files).     	| 
-| **glFTPd**      	| Self-made | Created by the FluentFTP team in [this PR](https://github.com/robinrodricks/FluentFTP/pull/1012/files).		| 
-| **FileZilla**      	| Self-made | Created by the FluentFTP team in [this PR](https://github.com/robinrodricks/FluentFTP/pull/1016/files).		| 
+| **VsFTPd**      	| First-party | Created by the FluentFTP team in [this PR](https://github.com/robinrodricks/FluentFTP/pull/1005/files).     	| 
+| **Bftpd**      	| First-party | Created by the FluentFTP team in [this PR](https://github.com/robinrodricks/FluentFTP/pull/1010/files).     	| 
+| **ProFTPD**      	| First-party | Created by the FluentFTP team in [this PR](https://github.com/robinrodricks/FluentFTP/pull/1008/files).     	| 
+| **glFTPd**      	| First-party | Created by the FluentFTP team in [this PR](https://github.com/robinrodricks/FluentFTP/pull/1012/files).		| 
+| **FileZilla**      	| First-party | Created by the FluentFTP team in [this PR](https://github.com/robinrodricks/FluentFTP/pull/1016/files).		| 
 | **PureFTPd**      | Third-party | https://github.com/stilliard/docker-pure-ftpd	| 
 | **PyFtpdLib**      | Third-party | https://github.com/andriykohut/docker-pyftpdlib	| 
 
@@ -85,13 +85,15 @@ If you are using Docker Desktop, you can add the [Disk Usage extension](https://
 
 ## What are the design philosophies behind the containerized servers?
 
-Our **self-made** images are **all** based on **debian:bullseye**-slim for consistancy and common behaviour and the Dockerfiles run `bash`, have a common structure and lend themselves to modifications.
+Our First-party images are all based on **debian:bullseye**-slim for consistancy and common behaviour and the Dockerfiles run `bash`, have a common structure and lend themselves to modifications.
 
-The builds for **our self-made** images contain a preliminary step that tries to identify the _closest, most up to date and hi-bandwidth_ mirror for debian bullseye and sets that in the `etc/apt/source.list` of the building step. If you have problems, disable that behaviour in the Dockerfiles and use the standard "http://deb.debian.org/debian" url for debian bullseye.
+The builds for our First-party images contain a preliminary step that tries to identify the _closest, most up to date and hi-bandwidth_ mirror for debian bullseye and sets that in the `etc/apt/source.list` of the building step. If you have problems, disable that behaviour in the Dockerfiles and use the standard "http://deb.debian.org/debian" url for debian bullseye.
 
 ## How do I improve docker image build time?
 
-The [docker build batch file](https://github.com/robinrodricks/FluentFTP/blob/master/FluentFTP.Dockers/Build.bat) will build all the available images. Although our self-made images have been optimised to build _as fast as possible_, some of the other, public images might take a while to finish - especially when loading/installing from distro/repos that are far away.
+The [docker build batch file](https://github.com/robinrodricks/FluentFTP/blob/master/FluentFTP.Dockers/Build.bat) will build all the available images.
+
+Although our First-party images have been optimised to build _as fast as possible_, some of the other, public images might take a while to finish - especially when loading/installing from distro/repos that are far away.
 
 Typically, these images will be built once, only the developers of such an image will value a speedy build process when they do many iterations. Be prepared for a very long running build process depending on the bandwidth of the source repo mirrors.  
 
