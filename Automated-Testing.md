@@ -73,12 +73,9 @@ If you're willing to wipe all of your docker data, open the **Docker Desktop** c
 
 See this [stackoverflow answer](https://stackoverflow.com/questions/70946140/docker-desktop-wsl-ext4-vhdx-too-large) for more details.
 
-Consider using Docker Desktop (Windows) and adding the "Disk Usage" extension by Docker official and cleaning up with this:
+If you are using Docker Desktop, you can add the [Disk Usage extension](https://hub.docker.com/extensions/docker/disk-usage-extension#!) to clean up unused disk space.
 
 ![image](https://user-images.githubusercontent.com/51046875/197363606-2d0e756e-e83c-4d1b-90f8-88734068047a.png)
-
-
-Of course, if you are using Docker on your dev machine for other purposes than only FluentFTP testing, you will already be aware of the considerations when removing Docker data.
 
 ## Running the "Docker Builds"
 
