@@ -15,8 +15,6 @@ All credits for the development of our excellent integration test system go to [
 
 ## Supported Servers
 
-**You can help! Please [file an issue](https://github.com/robinrodricks/FluentFTP/issues/new) if you can develop or find docker images for more FTP servers!**
-
 We have an extensive automated test suite that tests FluentFTP against these servers. We use docker to locally manage containerized FTP servers that are used for testing.
 
 The supported servers are listed below. 
@@ -32,6 +30,8 @@ _**Note:** You don't need to download these projects manually, everything you ne
 | **FileZilla**      	| First-party | Created by the FluentFTP team in [this PR](https://github.com/robinrodricks/FluentFTP/pull/1016/files).		| 
 | **PureFTPd**      | Third-party | https://github.com/stilliard/docker-pure-ftpd	| 
 | **PyFtpdLib**      | Third-party | https://github.com/andriykohut/docker-pyftpdlib	| 
+
+**You can help! Please [file an issue](https://github.com/robinrodricks/FluentFTP/issues/new) if you can develop or find docker images for more FTP servers!**
 
 ## How do I run the test suite?
 
