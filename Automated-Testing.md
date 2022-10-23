@@ -93,7 +93,8 @@ The builds for our First-party images contain a preliminary step that tries to i
 
 The [docker build batch file](https://github.com/robinrodricks/FluentFTP/blob/master/FluentFTP.Dockers/Build.bat) will build all the available images.
 
-Although our First-party images have been optimised to build _as fast as possible_, some of the other, public images might take a while to finish - especially when loading/installing from distro/repos that are far away.
+- First-party containers have been optimised to build _as fast as possible
+- Third-party containers might take a while to build, especially when loading/installing from distro/repos that are far away.
 
 Typically, these images will be built once, only the developers of such an image will value a speedy build process when they do many iterations. Be prepared for a very long running build process depending on the bandwidth of the source repo mirrors.  
 
