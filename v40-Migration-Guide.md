@@ -182,7 +182,7 @@ The full list of changes are given below:
 | client.DataConnectionReadTimeout       | client.Config.DataConnectionReadTimeout       |
 | client.DataConnectionType              | client.Config.DataConnectionType              |
 | client.DisconnectWithQuit              | client.Config.DisconnectWithQuit              |
-| client.DisconnectWithShutdown          | client.Config.DisconnectWithShutdown          |
+| client.DisconnectWithShutdown          | **(removed)**  |
 | client.DownloadDataType                | client.Config.DownloadDataType                |
 | client.DownloadDirectoryDeleteExcluded | client.Config.DownloadDirectoryDeleteExcluded |
 | client.DownloadRateLimit               | client.Config.DownloadRateLimit               |
