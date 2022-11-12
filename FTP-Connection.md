@@ -113,7 +113,18 @@
   
   - **Config.DisconnectWithQuit** - Send a QUIT FTP command before we disconnect from the server. **Default:** true.
 
+### Connection Timeout settings
 
+  - **Config.ConnectTimeout** - set the length of time milliseconds to wait for a connection succeed before giving up. The default
+is 0 = disable, use system default timeout.
+
+**Note**: This can be used to force a lower timeout than the system default, but if you want to increase the timeout (i.e. to more than 21 seconds as is usually set in MS Windows) you have to change the TCP settings of the underlying operating system. To change this, you can use the following PowerShell command (running the PowerShell prompt as admin):
+
+`Set-NetTCPSetting -SettingName InternetCustom -MaxSynRetransmissions 4`
+
+The default value is 2, which yields an effective TCP connection timeout of about 21 seconds. A value of 3 increases the timeout to about 40 seconds, and 4 to about 90 seconds.
+
+Refer to: [learn.microsoft](https://learn.microsoft.com/en-us/previous-versions/windows/it-pro/windows-server-2003/cc739819(v=ws.10)?redirectedfrom=MSDN) and look for "TcpInitialRTT", "TcpMaxConnectRetransmissions" and "TcpMaxConnectResponseRetransmissions".
   
 
 ## Examples
