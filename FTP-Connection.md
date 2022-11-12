@@ -113,8 +113,6 @@
   
   - **Config.DisconnectWithQuit** - Send a QUIT FTP command before we disconnect from the server. **Default:** true.
 
-  - **Config.DisconnectWithShutdown** - Send a Shutdown signal on the SSL socket stream before we disconnect from the server. **Default:** false.
-  
 
   
 
