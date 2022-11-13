@@ -319,9 +319,9 @@ client.Credentials = new NetworkCredential("anonymous", "anonymous");
 <a name="faq_timeoutwindows"></a>
 ## How do I change the connection timeout on Windows?
 
-If your client machine is Windows, then you can use `ConnectTimeout` to set a value up to 12000 = 12 seconds.
+If your client machine is Windows, then you can use `ConnectTimeout` to set a timeout value that is shorter than the default of your Windows OS.
 
-If you want to use higher values that than, you need to change the operating system settings. The default OS timeout for TCP connections is 12 seconds on Windows.
+If you want to use higher values that than, you need to change the operating system settings. The default OS timeout for TCP connections is 21 seconds on Windows.
 
 To increase this timeout you need to run the following PowerShell command in Admin mode:
 ```powershell
@@ -333,5 +333,7 @@ The last parameter controls the timeout value:
 - `2` = ~21 seconds
 - `3` = ~40 seconds
 - `4` = ~90 seconds
+
+The maximum value is 8.
 
 [Learn more at this page](https://learn.microsoft.com/en-us/previous-versions/windows/it-pro/windows-server-2003/cc739819(v=ws.10)?redirectedfrom=MSDN), and look for `TcpInitialRTT`, `TcpMaxConnectRetransmissions` and `TcpMaxConnectResponseRetransmissions` which are relevant to this issue.
