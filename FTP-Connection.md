@@ -115,16 +115,7 @@
 
 ### Connection Timeout settings
 
-  - **Config.ConnectTimeout** - set the length of time milliseconds to wait for a connection succeed before giving up. The default
-is 0 = disable, use system default timeout.
-
-**Note**: This can be used to force a lower timeout than the system default, but if you want to increase the timeout (i.e. to more than 21 seconds as is usually set in MS Windows) you have to change the TCP settings of the underlying operating system. To change this, you can use the following PowerShell command (running the PowerShell prompt as admin):
-
-`Set-NetTCPSetting -SettingName InternetCustom -MaxSynRetransmissions 4`
-
-The default value is 2, which yields an effective TCP connection timeout of about 21 seconds. A value of 3 increases the timeout to about 40 seconds, and 4 to about 90 seconds.
-
-Refer to: [learn.microsoft](https://learn.microsoft.com/en-us/previous-versions/windows/it-pro/windows-server-2003/cc739819(v=ws.10)?redirectedfrom=MSDN) and look for "TcpInitialRTT", "TcpMaxConnectRetransmissions" and "TcpMaxConnectResponseRetransmissions".
+  - **Config.ConnectTimeout** - Duration to wait for a sucessfull FTP connection to be established before giving up with a `TimeoutException`. [See this FAQ when connecting from Windows machines](#faq_timeoutwindows). **Default:** 0 (use system default timeout).
   
 
 ## Examples
@@ -324,3 +315,23 @@ Do NOT set the `Credentials` property, so we can login anonymously. Or you can m
 ```cs
 client.Credentials = new NetworkCredential("anonymous", "anonymous");
 ```
+
+<a name="faq_timeoutwindows"></a>
+## How do I change the connection timeout on Windows?
+
+If your client machine is Windows, then you can use `ConnectTimeout` to set a value upto 12000 = 12 seconds.
+
+If you want to use higher values that than, you need to change the operating system settings. The default OS timeout for TCP connections is 12 seconds on Windows.
+
+To increase this timeout you need to run the following PowerShell command in Admin mode:
+```powershell
+Set-NetTCPSetting -SettingName InternetCustom -MaxSynRetransmissions 4
+```
+
+The last parameter controls the timeout value:
+
+- `2` = ~21 seconds
+- `3` = ~40 seconds
+- `4` = ~90 seconds
+
+[Learn more at this page](https://learn.microsoft.com/en-us/previous-versions/windows/it-pro/windows-server-2003/cc739819(v=ws.10)?redirectedfrom=MSDN), and look for `TcpInitialRTT`, `TcpMaxConnectRetransmissions` and `TcpMaxConnectResponseRetransmissions` which are relevant to this issue.
