@@ -117,6 +117,9 @@
 
   - **Config.ConnectTimeout** - Duration to wait for a sucessfull FTP connection to be established before giving up with a `TimeoutException`. [See this FAQ when connecting from Windows machines](#faq_timeoutwindows). **Default:** 0 (use system default timeout).
   
+### Very long runnung Ssl Control Connections
+
+ - **Config.MaxSslReadLines** - (See also issue #1030) Perform an automatic reconnect on the control connection if the ReadLine count exceeds this value. ** Default: ** 0 (feature disabled).
 
 ## Examples
 
