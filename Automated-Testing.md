@@ -29,7 +29,8 @@ _**Note:** You don't need to download these projects manually, everything you ne
 | **glFTPd**      	| First-party | Created by the FluentFTP team in [this PR](https://github.com/robinrodricks/FluentFTP/pull/1012/files).		| 
 | **FileZilla**      	| First-party | Created by the FluentFTP team in [this PR](https://github.com/robinrodricks/FluentFTP/pull/1016/files).		| 
 | **PureFTPd**      | First-party | Created by the FluentFTP team in [this PR](https://github.com/robinrodricks/FluentFTP/pull/1022/files).		|
-| **PyFtpdLib**      | Third-party | Created by [Andrii Kohut](https://github.com/andriykohut/docker-pyftpdlib).	| 
+| **Apache FTP**      	| First-party | Created by the FluentFTP team in [this PR](https://github.com/robinrodricks/FluentFTP/pull/1063/files).     	|
+| **PyFtpdLib**      | Third-party | Created by [Andrii Kohut](https://github.com/andriykohut/docker-pyftpdlib).	|  
 
 **You can help! Please [file an issue](https://github.com/robinrodricks/FluentFTP/issues/new) if you can develop or find docker images for more FTP servers!**
 
