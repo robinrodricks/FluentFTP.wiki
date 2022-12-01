@@ -70,6 +70,8 @@
   
   - **Config.DataConnectionEncryption** - Indicates if data channel transfers should be encrypted. **Default:** true.
   
+  - **Config.SslAutoReconnectCount** - Number of commands after which we automatically reconnect to the FTP server. Required to fix an [`IOException` edge case on FTPS connections](https://github.com/robinrodricks/FluentFTP/issues/1030). ** Default: ** 750.
+ 
   - **Config.SslBuffering** - Whether to use SSL Buffering to speed up data transfer during FTP operations. Turn this off if you are having random issues with FTPS/SSL file transfer. **Default:** FtpsBuffering.Auto.
   
   - **Config.PlainTextEncryption** - Disable encryption immediately after connecting with FTPS, using the CCC command. This is useful when you have a FTP firewall that requires plaintext FTP, but your server mandates FTPS connections. **Default:** false.
@@ -107,19 +109,17 @@
   - **SocketRemoteEndPoint** - _Read-only._ Returns the remote server `EndPoint` used to receive the FTP connection. **Default:** null.
   
 
+### Connection Timeout settings
+
+  - **Config.ConnectTimeout** - Duration to wait for a successful FTP connection to be established before giving up with a `TimeoutException`. [See this FAQ when connecting from Windows machines](#faq_timeoutwindows). **Default:** 0 (use system default timeout).
+  
+
 ### Advanced settings
   
   - **Config.StaleDataCheck** - Check if there is stale (unrequested data) sitting on the socket or not. In some cases the control connection may time out but before the server closes the connection it might send a 4xx response that was unexpected and can cause synchronization errors with transactions. To avoid this problem the Execute() method checks to see if there is any data available on the socket before executing a command. **Default:** true.
   
   - **Config.DisconnectWithQuit** - Send a QUIT FTP command before we disconnect from the server. **Default:** true.
 
-### Connection Timeout settings
-
-  - **Config.ConnectTimeout** - Duration to wait for a sucessfull FTP connection to be established before giving up with a `TimeoutException`. [See this FAQ when connecting from Windows machines](#faq_timeoutwindows). **Default:** 0 (use system default timeout).
-  
-### Very long running SSL Control Connections
-
- - **Config.MaxSslReadLines** - (See also issue #1030) Perform an automatic reconnect on the control connection if the ReadLine count exceeds this value. ** Default: ** 0 (feature disabled).
 
 ## Examples
 
