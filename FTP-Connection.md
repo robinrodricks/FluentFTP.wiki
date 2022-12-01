@@ -70,7 +70,7 @@
   
   - **Config.DataConnectionEncryption** - Indicates if data channel transfers should be encrypted. **Default:** true.
   
-  - **Config.SslAutoReconnectCount** - Number of commands after which we automatically reconnect to the FTP server. Required to fix an [`IOException` edge case on FTPS connections](https://github.com/robinrodricks/FluentFTP/issues/1030). ** Default: ** 750.
+  - **Config.SslSessionLength** - Number of FTP responses after which we automatically reconnect to the FTP server. Only honored for SSL connections. Required to fix an [`IOException` edge case on FTPS connections](https://github.com/robinrodricks/FluentFTP/issues/1030). Set it to 0 to disable automatic reconnection. ** Default: ** 750.
  
   - **Config.SslBuffering** - Whether to use SSL Buffering to speed up data transfer during FTP operations. Turn this off if you are having random issues with FTPS/SSL file transfer. **Default:** FtpsBuffering.Auto.
   
