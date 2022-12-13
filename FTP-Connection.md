@@ -74,8 +74,6 @@
  
   - **Config.SslBuffering** - Whether to use SSL Buffering to speed up data transfer during FTP operations. Turn this off if you are having random issues with FTPS/SSL file transfer. **Default:** FtpsBuffering.Auto.
   
-  - **Config.PlainTextEncryption** - Disable encryption immediately after connecting with FTPS, using the CCC command. This is useful when you have a FTP firewall that requires plaintext FTP, but your server mandates FTPS connections. **Default:** false.
-
 
 ### Shared Hosting settings
   
@@ -213,19 +211,6 @@ client.ValidateCertificate += new FtpSslValidation(delegate (FtpClient c, FtpSsl
         throw new Exception("Invalid certificate : " + e.PolicyErrors);
     }
 });
-```
-
-
-
-<a name="faq_ccc"></a>
-## How do I connect with FTPS and then switch back down to plaintext FTP?
-
-This is useful when you have a FTP firewall that requires plaintext FTP, but your server mandates FTPS connections. We use the CCC command to instruct the server to revert back to FTP.
-
-Set this option before calling Connect() or any other method on the FtpClient class.
-
-```cs
-client.PlainTextEncryption = true;
 ```
 
 
