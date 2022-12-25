@@ -238,7 +238,7 @@ using FluentFTP;          // from NuGet package FluentFTP
 using FluentFTP.Logging;  // from NuGet package FluentFTP.Logging
 
 var client = new FtpClient();
-client.Logger = new MELALogAdapter(new Log4NetLogger())
+client.Logger = new FtpLogAdapter(new Log4NetLogger())
 ```
 
 ### Renamed
