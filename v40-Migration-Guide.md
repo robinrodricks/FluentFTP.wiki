@@ -219,6 +219,7 @@ The full list of changes are given below:
 | client.UploadRateLimit                 | client.Config.UploadRateLimit                 |
 
 
+<a name="logging"/>
 ## 6. Use the new Logging system
 
 ### New
