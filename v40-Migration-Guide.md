@@ -225,12 +225,21 @@ The full list of changes are given below:
 
 ### New
 
-A new logging system has been introduced, wherein each `FtpClient` can now have its own logger assigned which can directly utilize any logger that implements the industry-standard [`ILogger`](https://docs.microsoft.com/en-us/dotnet/api/microsoft.extensions.logging.ilogger?view=dotnet-plat-ext-6.0) interface.
+A new logging system has been introduced, wherein each `FtpClient` can now have its own logger assigned which can directly utilize any logger that implements a custom `IFtpLogger` interface. A sister package called [FluentFTP.Logging](https://www.nuget.org/packages/FluentFTP.Logging) helps you integrate this with the industry-standard MELA [`ILogger`](https://docs.microsoft.com/en-us/dotnet/api/microsoft.extensions.logging.ilogger?view=dotnet-plat-ext-6.0) interface.
 
-- `client.Logger` allows you to specify any `ILogger` using the industry-standard [MELA logging system](Microsoft.Extensions.Logging.Abstractions).
+- `client.Logger` allows you to specify any `IFtpLogger`, which can be linked to the industry-standard [MELA logging system](Microsoft.Extensions.Logging.Abstractions).
 - You can also pass an `ILogger` instance in any client constructor
 - You can reassign the `client.Logger` at any time
 - You can set `client.Logger` to null to disable logging
+
+#### Example code
+```cs
+using FluentFTP;          // from NuGet package FluentFTP
+using FluentFTP.Logging;  // from NuGet package FluentFTP.Logging
+
+var client = new FtpClient();
+client.Logger = new MELALogAdapter(new Log4NetLogger())
+```
 
 ### Renamed
 
