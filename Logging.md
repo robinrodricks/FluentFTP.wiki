@@ -1,12 +1,12 @@
 ## API
 
-### Logging methods
+### Modern Logger
 
-*Modern*
+  - client.**Logger** - A custom `IFtpLogger` instance, which can be used with [`FluentFTP.Logging`](https://www.nuget.org/packages/FluentFTP.Logging) to connect to the industry-standard [`ILogger`](https://docs.microsoft.com/en-us/dotnet/api/microsoft.extensions.logging.ilogger?view=dotnet-plat-ext-6.0) instance that can in turn integrate with [any .NET logging framework](#faq_framework). See the diagram below for a visual explanation.
 
-  - client.**Logger** - An industry-standard [`ILogger`](https://docs.microsoft.com/en-us/dotnet/api/microsoft.extensions.logging.ilogger?view=dotnet-plat-ext-6.0) instance that can integrate with [any .NET logging framework](#faq_framework) to log messages.
+![logging diagram](https://github.com/robinrodricks/FluentFTP/raw/master/.github/logging.png)
 
-*Legacy*
+### Legacy Logger
 
   - client.**LegacyLogger** - A property of `FtpClient`. Assign this to a callback that will be fired every time a message is logged.
 
@@ -55,12 +55,17 @@ You can use any logging provided to help you log to a file. You then have to set
 
 *Usage:*
 ```cs
+using FluentFTP;          // from NuGet package FluentFTP
+using FluentFTP.Logging;  // from NuGet package FluentFTP.Logging
+
 var builder = WebApplication.CreateBuilder(args);
 
-client.Logger = new LoggerConfiguration()
+var logger = new LoggerConfiguration()
     .MinimumLevel.Debug()
     .WriteTo.File("logs/Net6Tester.txt", rollingInterval: RollingInterval.Day)
     .CreateLogger();
+
+client.Logger = new FtpLogAdapter(logger);
 ```
 
 
