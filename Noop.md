@@ -172,7 +172,7 @@ At the end of transmission it sends the transmission status (usually 226)
 
 ### BulletProof FTP Server
 
-During a transmission Pure-FTPd replies to NOOPs immediately with:
+During a transmission BulletProof-FTP replies to NOOPs immediately with:
 200 NOOP command successful.
 
 If there was at least one NOOP and the command is STOR, the transmission status is not sent.
