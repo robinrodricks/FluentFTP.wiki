@@ -70,7 +70,7 @@
   
   - **Config.DataConnectionEncryption** - Indicates if data channel transfers should be encrypted. **Default:** true.
   
-  - **Config.SslSessionLength** - See [Auto Reconnection](https://github.com/robinrodricks/FluentFTP/wiki/Auto-Reconnection)
+  - **Config.SslSessionLength** - See [Auto Reconnection](https://github.com/robinrodricks/FluentFTP/wiki/Automatic-Reconnection).
  
   - **Config.SslBuffering** - Whether to use SSL Buffering to speed up data transfer during FTP operations. Turn this off if you are having random issues with FTPS/SSL file transfer. **Default:** FtpsBuffering.Auto.
   
