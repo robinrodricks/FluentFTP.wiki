@@ -350,4 +350,4 @@ We noticed that the underlying SSL stream gets "corrupted" (goes into a unrecove
 
 It is always enabled and does not require configuration as such. It is configured by the setting `Config.SslSessionLength` ([docs above](#advanced-ftps-settings)).
 
-![reconnect diagram](https://github.com/robinrodricks/FluentFTP/raw/master/.github/reconnect.png)
+![reconnect diagram](https://github.com/robinrodricks/FluentFTP/raw/master/.github/auto-reconnect.png)
