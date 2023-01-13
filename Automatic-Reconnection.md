@@ -9,7 +9,7 @@
 At various intervals, we need to reconnect to the FTP server automatically.
 
 - The FTP server has disconnected us in-between a file transfer, so we need to reconnect and resume the file transfer.
-- We predict that the FTPS connection will get corrupted due to OS bugs, and we disconnect and reconnect on our own.
+- We predict that the FTPS connection will get corrupted due to OS bugs, so to prevent this, we preemptively disconnect and reconnect on our own.
 
 ### FTP Server disconnects midway
 
