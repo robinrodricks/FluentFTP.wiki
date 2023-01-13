@@ -325,3 +325,25 @@ The last parameter controls the timeout value:
 The maximum value is 8.
 
 [Learn more at this page](https://learn.microsoft.com/en-us/previous-versions/windows/it-pro/windows-server-2003/cc739819(v=ws.10)?redirectedfrom=MSDN), and look for `TcpInitialRTT`, `TcpMaxConnectRetransmissions` and `TcpMaxConnectResponseRetransmissions` which are relevant to this issue.
+
+<a name="faq_autoreconnect"></a>
+## How does automatic reconnection work?
+
+At various intervals, we need to reconnect to the FTP server automatically.
+
+- **Case 1** - The FTP server has disconnect us in-between a file transfer, so we need to reconnect and resume the file transfer.
+- **Case 2** - We predict that the FTPS connection will get corrupted due to OS bugs, and we disconnect and reconnect on our own.
+
+### FTP Server disconnects midway
+
+This happens during upload and download, and is handled within [`UploadFileInternal`](https://github.com/robinrodricks/FluentFTP/blob/master/FluentFTP/Client/SyncClient/UploadFileInternal.cs) ([async](https://github.com/robinrodricks/FluentFTP/blob/master/FluentFTP/Client/AsyncClient/UploadFileInternal.cs)) and [`DownloadFileInternal`](https://github.com/robinrodricks/FluentFTP/blob/master/FluentFTP/Client/SyncClient/DownloadFileInternal.cs) ([async](https://github.com/robinrodricks/FluentFTP/blob/master/FluentFTP/Client/AsyncClient/DownloadFileInternal.cs)). These functions detect if the FTP connection was lost and automatically try to reconnect and resume the transfer.
+
+It is always enabled and does not require configuration as such.
+
+### FTP Connection gets corrupted
+
+This is only needed and enabled for FTPS/SSL connections and not for plaintext FTP.
+
+We noticed that the underlying SSL stream gets "corrupted" (goes into a unrecoverable state) after around 900 FTP responses are received from the server. So we developed this system to bypass this limitation.
+
+It is always enabled and does not require configuration as such. It is configured by the setting `Config.SslSessionLength` ([docs above](#advanced-ftps-settings)).
