@@ -1,6 +1,6 @@
 ## Settings
 
-  - **Config.SslSessionLength** - Number of FTP responses after which we automatically reconnect to the FTP server. Only honored for SSL connections, and ignored for plaintext FTP connections. Required to fix an [`IOException` edge case on FTPS connections](https://github.com/robinrodricks/FluentFTP/issues/1030). Set it to 0 to disable automatic reconnection. **Default:** 750.
+  - **Config.SslSessionLength** - Number of FTP responses after which we automatically reconnect to the FTP server. Only honored for SSL connections, and ignored for plaintext FTP connections. Set it to 0 to disable automatic reconnection. **Default:** 750.
  
 
 <a name="faq_autoreconnect"></a>
@@ -23,7 +23,7 @@ It is always enabled and does not require configuration as such.
 
 This is only needed and enabled for FTPS/SSL connections and not for plaintext FTP.
 
-We noticed that the underlying SSL stream gets "corrupted" (goes into a unrecoverable state) after around 900 FTP responses are received from the server. So we developed this system to bypass this limitation: we count the FTP responses received, and then pre-emptively disconnect and reconnect to the FTP server.
+We noticed that the underlying SSL stream gets "corrupted" (goes into a unrecoverable state and throws an [`IOException`](https://github.com/robinrodricks/FluentFTP/issues/1030)) after around 900 FTP responses are received from the server. So we developed this system to bypass this limitation: we count the FTP responses received, and then pre-emptively disconnect and reconnect to the FTP server.
 
 It is always enabled and does not require configuration as such. But you can modify its behavior using the setting `Config.SslSessionLength` ([docs above](#advanced-ftps-settings)).
 
