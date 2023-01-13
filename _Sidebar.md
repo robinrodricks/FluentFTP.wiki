@@ -11,8 +11,9 @@
 
 ### [Features](/robinrodricks/FluentFTP/wiki)
 
-- [Auto Connection](/robinrodricks/FluentFTP/wiki/Automatic-Connection)
 - [FTP Connection](/robinrodricks/FluentFTP/wiki/FTP-Connection)
+- [Auto Connection](/robinrodricks/FluentFTP/wiki/Automatic-Connection)
+- [Auto Reconnection](/robinrodricks/FluentFTP/wiki/Automatic-Reconnection)
 - [FTPS Proxies](/robinrodricks/FluentFTP/wiki/FTPS-Proxies)
 - [Custom Servers](/robinrodricks/FluentFTP/wiki/Custom-Servers)
 - [Server Information](/robinrodricks/FluentFTP/wiki/Server-Information)
