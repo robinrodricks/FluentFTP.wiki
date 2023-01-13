@@ -1,6 +1,6 @@
 ## Settings
 
-  - **Config.SslSessionLength** - Number of FTP responses after which we automatically reconnect to the FTP server. Only honored for SSL connections. Required to fix an [`IOException` edge case on FTPS connections](https://github.com/robinrodricks/FluentFTP/issues/1030). Set it to 0 to disable automatic reconnection. ** Default: ** 750.
+  - **Config.SslSessionLength** - Number of FTP responses after which we automatically reconnect to the FTP server. Only honored for SSL connections. Required to fix an [`IOException` edge case on FTPS connections](https://github.com/robinrodricks/FluentFTP/issues/1030). Set it to 0 to disable automatic reconnection. **Default:** 750.
  
 
 <a name="faq_autoreconnect"></a>
