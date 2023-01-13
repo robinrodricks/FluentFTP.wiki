@@ -336,7 +336,9 @@ At various intervals, we need to reconnect to the FTP server automatically.
 
 ### FTP Server disconnects midway
 
-This happens during upload and download, and is handled within `UploadFileInternal` ([sync](https://github.com/robinrodricks/FluentFTP/blob/master/FluentFTP/Client/SyncClient/UploadFileInternal.cs)/[async](https://github.com/robinrodricks/FluentFTP/blob/master/FluentFTP/Client/AsyncClient/UploadFileInternal.cs)) and `DownloadFileInternal` ([sync](https://github.com/robinrodricks/FluentFTP/blob/master/FluentFTP/Client/SyncClient/DownloadFileInternal.cs)/[async](https://github.com/robinrodricks/FluentFTP/blob/master/FluentFTP/Client/AsyncClient/DownloadFileInternal.cs)). These functions detect if the FTP connection was lost and automatically try to reconnect and resume the transfer.
+This happens during upload and download, and is handled within `UploadFileInternal` ([sync](https://github.com/robinrodricks/FluentFTP/blob/master/FluentFTP/Client/SyncClient/UploadFileInternal.cs)/[async](https://github.com/robinrodricks/FluentFTP/blob/master/FluentFTP/Client/AsyncClient/UploadFileInternal.cs)) and `DownloadFileInternal` ([sync](https://github.com/robinrodricks/FluentFTP/blob/master/FluentFTP/Client/SyncClient/DownloadFileInternal.cs)/[async](https://github.com/robinrodricks/FluentFTP/blob/master/FluentFTP/Client/AsyncClient/DownloadFileInternal.cs)).
+
+These functions detect if the FTP connection was lost and automatically try to reconnect and resume the transfer.
 
 It is always enabled and does not require configuration as such.
 
