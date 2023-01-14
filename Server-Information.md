@@ -16,35 +16,7 @@
 <a name="faq_servertype"></a>
 ### How do I detect the type of server I'm connecting to?
 
-You can read `ServerType` to get the exact type of FTP server software that you've connected to. We dynamically detect the FTP server software based on the welcome message it sends when you've just connected to it. We can currently detect:
-
-- PureFTPd
-- VsFTPd
-- ProFTPD
-- WuFTPd
-- FileZilla Server
-- OpenVMS
-- Windows Server/IIS
-- Windows CE
-- GlobalScape EFT
-- HP NonStop/Tandem
-- Serv-U
-- Cerberus
-- CrushFTP
-- glFTPd
-- Homegate FTP
-- BFTPd
-- FTP2S3 Gateway
-- XLight
-- Solaris FTP
-- [IBM z/OS](https://github.com/robinrodricks/FluentFTP/wiki/IBM-zOS-and-OS-400-Support)
-- FritzBox
-- WS_FTP
-- PyFtpdLib
-- Titan FTP
-- ABB IDAL
-- Rumpus
-- Apache FTP
+You can read `ServerType` to get the exact type of FTP server software that you've connected to. We dynamically detect the FTP server software based on the welcome message it sends when you've just connected to it. We can currently detect all the servers in [this list](https://github.com/robinrodricks/FluentFTP#server-support).
 
 You can also read `ServerOS` to get the operating system of the FTP server you've connected to. We can detect:
 
