@@ -52,6 +52,8 @@ Server-specific functionality supported:
 
 Azure is difficult to detect because it does not identify itself in the welcome message, something that is customary and followed by all other server types. Azure is indistinguishable from Windows/IIS FTP servers.
 
-Therefore we are forced to use the domain name as a hint that the server is hosted on Azure. All Azure FTP services will have this in the domain name: `azurewebsites.windows.net`, and so we use this to detect if the FTP server is running on Azure or not.
+Therefore we are forced to use the domain name as a hint that the server is hosted on Azure.
+
+All Azure FTP services will have this in the domain name: `azurewebsites.windows.net`, and so we use this to detect if the FTP server is running on Azure or not.
 
 Azure FTP services are notorious for being slow, and therefore we have to increase our internal timeouts and auto-retry file transfer operations. All this configuration is done automatically by `ConnectModule`.
