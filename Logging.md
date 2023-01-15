@@ -16,10 +16,24 @@
   
   - client.**Config.LogHost** - Include server IP addresses in logs? **Default:** false.
   
+     - Example log message if this is `true`: `Status:   Connecting to 123.123.123.123:21`
+     - Example log message if this is `false`: `Status:   Connecting to ***.***.***.***:21`
+  
   - client.**Config.LogUserName** - Include FTP usernames in logs? **Default:** false.
   
+     - Example log message if this is `true`: `Response: 331 Password required for jason_admin`
+     - Example log message if this is `false`: `Response: 331 Password required for ***`
+
   - client.**Config.LogPassword** - Include FTP passwords in logs? **Default:** false.
 
+     - Example log message if this is `true`: `Command:  PASS supersecretST@nKS`
+     - Example log message if this is `false`: `Command:  PASS ***`
+
+  - client.**Config.LogDurations** - Include durations of each command in the logs? **Default:** true.
+
+     - Example log message if this is `true`: `Response: 150 File not found [5 sec]`
+     - Example log message if this is `false`: `Response: 150 File not found`
+  
 
 <a name="faq_framework"></a>
 ## Which logging frameworks can I use with FluentFTP?
