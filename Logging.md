@@ -45,6 +45,8 @@ You can use any logging framework that creates a [MELA ILogger](https://docs.mic
 - [Log4Net](https://logging.apache.org/log4net/) ([GitHub repo](https://github.com/huorswords/Microsoft.Extensions.Logging.Log4Net.AspNetCore))
 - [PLogger](https://www.nuget.org/packages/InvertedSoftware.PLogger.Core/) ([GitHub repo](https://github.com/invertedsoftware/InvertedSoftware.PLogger.Core))
 
+You can even use other frameworks not listed here, but then you will have to write a small wrapper function yourself.
+
 
 <a name="faq_trace"></a>
 ## How do I trace FTP commands for debugging?
