@@ -29,7 +29,7 @@
      - Example log message if this is `true`: `Command:  PASS supersecretST@nKS`
      - Example log message if this is `false`: `Command:  PASS ***`
 
-  - client.**Config.LogDurations** - Include durations of each command in the logs? **Default:** true.
+  - client.**Config.LogDurations** - Include FTP command roundtrip duration in the logs? **Default:** true.
 
      - Example log message if this is `true`: `Response: 150 File not found [5 sec]`
      - Example log message if this is `false`: `Response: 150 File not found`
