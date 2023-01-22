@@ -22,6 +22,4 @@ client.Execute(..);                  // execute whatever command here, you can a
 client.Config.ReadTimeout = 10000;   // 10 seconds timeout
 ```
 
-Reason: `stream.ReadLine` is only called in 3 places for Execute, and all of them honor `Config.ReadTimeout`
-
-![image](https://user-images.githubusercontent.com/6797866/213860941-927cc990-0bc7-4edb-9c9c-da8936f8480d.png)
+Reason: `stream.ReadLine` is only called in 3 places for Execute, and all of them honor `Config.ReadTimeout`.
