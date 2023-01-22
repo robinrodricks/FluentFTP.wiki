@@ -16,10 +16,10 @@
 
 Just set `Config.ReadTimeout` before calling `Execute` for your FTP command and then set it back to whatever you want. It should work. 
 
-```
-client.Config.ReadTimeout = 100;   // 100 ms timeout
-client.Execute(..);                // execute whatever command here, you can also use high level API
-client.Config.ReadTimeout = 10000; // 10 seconds timeout
+```cs
+client.Config.ReadTimeout = 100;     // 100 ms timeout
+client.Execute(..);                  // execute whatever command here, you can also use high level API
+client.Config.ReadTimeout = 10000;   // 10 seconds timeout
 ```
 
 Reason: `stream.ReadLine` is only called in 3 places for Execute, and all of them honor `Config.ReadTimeout`
