@@ -14,7 +14,7 @@
 
 ## How to execute an FTP command with a different timeout?
 
-Just set `Config.ReadTimeout` before calling `Execute` for your FTP command and then set it back to whatever you want. It should work. 
+Just set `Config.ReadTimeout` before executing your FTP command and then set it back to whatever you want.
 
 ```cs
 client.Config.ReadTimeout = 100;     // 100 ms timeout
