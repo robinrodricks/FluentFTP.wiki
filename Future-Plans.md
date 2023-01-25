@@ -47,6 +47,5 @@ Features that are planned for future releases.
 - [More checks for folder upload and download](https://github.com/robinrodricks/FluentFTP/issues/529)
 - [Create API for parameter startpos in Upload method](https://github.com/robinrodricks/FluentFTP/issues/456)
 - [Implement XDUPE to eliminate duplicate files in a folder](https://github.com/robinrodricks/FluentFTP/issues/430)
-- [Upload() method does not have Retry implemented](https://github.com/robinrodricks/FluentFTP/issues/177)
 - [Use transfer compression (ZLIB) to improve speeds](https://github.com/robinrodricks/FluentFTP/issues/93)
 - [Handle edge cases of failure for RETR command](https://github.com/robinrodricks/FluentFTP/issues/51)
