@@ -21,7 +21,6 @@ Features that are hotly demanded and prioritized for future releases.
 
 - [GetListing problem with a pathname containing whitespaces and a server only supporting LIST](https://github.com/robinrodricks/FluentFTP/issues/755)
 - [GetListing sometimes lists content of CWD instead of specified directory](https://github.com/robinrodricks/FluentFTP/issues/263)
-- [GetListing() does not work with square brackets](https://github.com/robinrodricks/FluentFTP/issues/101)
 
 ### Planned
 
