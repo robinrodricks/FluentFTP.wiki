@@ -30,7 +30,6 @@ Features that are planned for future releases.
 - [Add support for integration tests against Fubar Server](https://github.com/robinrodricks/FluentFTP/issues/955)
 - [UploadFileAsync with Overwrite](https://github.com/robinrodricks/FluentFTP/issues/890)
 - [DownloadDirectoryAsync not downloading relativly but always with full file name](https://github.com/robinrodricks/FluentFTP/issues/852)
-- [Reconnection leads to loss of WorkingDirectory](https://github.com/robinrodricks/FluentFTP/issues/850)
 - [DownloadDirectory may not work on custom systems due to internal FileListing](https://github.com/robinrodricks/FluentFTP/issues/772)
 - [General issues with UserAtHost proxy](https://github.com/robinrodricks/FluentFTP/issues/724)
 - [Add “stopPosition” in “Download” method](https://github.com/robinrodricks/FluentFTP/issues/690)
