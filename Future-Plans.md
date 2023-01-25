@@ -39,7 +39,6 @@ Features that are planned for future releases.
 - [Verifying Files from FTP to PC](https://github.com/robinrodricks/FluentFTP/issues/639)
 - [UploadDirectory with FtpFolderSyncMode.Update reads all the remote folders and files](https://github.com/robinrodricks/FluentFTP/issues/616)
 - [AutoConnectAsync is actually synchronous](https://github.com/robinrodricks/FluentFTP/issues/606)
-- [How to limit connects in PASV model by DownloadDirectory?](https://github.com/robinrodricks/FluentFTP/issues/605)
 - [Search by file pattern functionality in FtpClient](https://github.com/robinrodricks/FluentFTP/issues/602)
 - [Upload Directory Mirror does not remove source nonexist directories](https://github.com/robinrodricks/FluentFTP/issues/601)
 - [Upload files with replacement with newer ones](https://github.com/robinrodricks/FluentFTP/issues/596)
