@@ -48,3 +48,4 @@ Features that are planned for future releases.
 - [Implement XDUPE to eliminate duplicate files in a folder](https://github.com/robinrodricks/FluentFTP/issues/430)
 - [Use transfer compression (ZLIB) to improve speeds](https://github.com/robinrodricks/FluentFTP/issues/93)
 - [Handle edge cases of failure for RETR command](https://github.com/robinrodricks/FluentFTP/issues/51)
+- [Support recursive listing/deletes on vsftpd](https://github.com/robinrodricks/FluentFTP/issues/1151)
