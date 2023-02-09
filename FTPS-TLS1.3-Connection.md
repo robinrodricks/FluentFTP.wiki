@@ -47,20 +47,6 @@ FluentFTP is powered by the [.NET SslStream](https://learn.microsoft.com/en-us/d
 Therefore we included support for GnuTLS, a C++ library that supports TLS.13 and also supports much more secure authentication methods. This also fixes long-standing issues like [session resume failures](https://github.com/robinrodricks/FluentFTP/issues?q=+label%3A%22SSL+Session+Resume%22) on TLS1.2, and other things.
 
 
-<a name="faq_package"></a>
-## Why is GnuTLS packaged seperately?
-
-We publish GnuTLS as a separate Nuget because it adds dependencies on C++ library DLLs:
-
-- libgnutls-30.dll
-- libgcc_s_seh-1.dll
-- libgmp-10.dll
-- libhogweed-6.dll
-- libnettle-8.dll
-- libwinpthread-1.dll
-- zlib1.dll
-
-
 <a name="faq_how"></a>
 ## How do I connect with TLS 1.3?
 To use GnuTLS to connect to your FTP server:
@@ -83,3 +69,17 @@ client.Config.CustomStreamConfig = new FtpGnuConfig(){
 All further code then transparently uses `GnuTlsStream` instead of `SslStream` for FTPS communications.
 
 All FTPS operations and API can be used as usual with no further changes to your code.
+
+
+<a name="faq_package"></a>
+## Why is GnuTLS packaged seperately?
+
+We publish GnuTLS as a separate Nuget because it adds dependencies on C++ library DLLs:
+
+- libgnutls-30.dll
+- libgcc_s_seh-1.dll
+- libgmp-10.dll
+- libhogweed-6.dll
+- libnettle-8.dll
+- libwinpthread-1.dll
+- zlib1.dll
