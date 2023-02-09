@@ -1,6 +1,6 @@
 ## Settings
 
-All these settings are properties of the `FtpClient` object.
+_All these settings are properties of the `FtpClient` object._
 
 - **Config.CustomStream** - Set this option to `typeof(GnuTlsStream)` to activate the GnuTLS package in your FTP client.
 
@@ -9,7 +9,7 @@ All these settings are properties of the `FtpClient` object.
 
 ## GnuTLS Settings
 
-All these settings are properties of the `GnuConfig` object.
+_All these settings are properties of the `GnuConfig` object._
 
 ### Encryption Settings
 
