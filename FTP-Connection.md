@@ -48,7 +48,7 @@
 
   - **Config.SslProtocols** - Encryption protocols to use. **Default:** _Varying settings by platform_.
   
-  - **Config.DataConnectionType** - Active or Passive connection. **Default:** FtpDataConnectionType.AutoPassive (tries EPSV then PASV then gives up)
+  - **Config.DataConnectionType** - Active or Passive connection. **Default:** `FtpDataConnectionType.AutoPassive` (tries EPSV then PASV then gives up)
   
   - **Config.InternetProtocolVersions** - Whether to use IPV4 and/or IPV6 when making a connection. All addresses returned during name resolution are tried until a successful connection is made. **Default:** Any.
   
@@ -72,7 +72,7 @@
   
   - **Config.SslSessionLength** - See [Auto Reconnection](https://github.com/robinrodricks/FluentFTP/wiki/Automatic-Reconnection).
  
-  - **Config.SslBuffering** - Whether to use SSL Buffering to speed up data transfer during FTP operations. Turn this off if you are having random issues with FTPS/SSL file transfer. **Default:** FtpsBuffering.Auto.
+  - **Config.SslBuffering** - Whether to use SSL Buffering to speed up data transfer during FTP operations. Turn this off if you are having random issues with FTPS/SSL file transfer. **Default:** `FtpsBuffering.Auto`.
   
 
 ### Shared Hosting settings
