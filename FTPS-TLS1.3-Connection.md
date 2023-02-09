@@ -1,4 +1,4 @@
-FluentFTP by default is powered by the [.NET SslStream](https://learn.microsoft.com/en-us/dotnet/api/system.net.security.sslstream?view=net-7.0), which does not support TLS 1.3.
+FluentFTP is normally powered by the [.NET SslStream](https://learn.microsoft.com/en-us/dotnet/api/system.net.security.sslstream?view=net-7.0), which does not support TLS 1.3.
 
 Therefore we included support for [GnuTLS](https://gnutls.org/), a C library that supports TLS.13 and also supports much more secure authentication methods.
 
