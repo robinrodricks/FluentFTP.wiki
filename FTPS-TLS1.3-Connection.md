@@ -23,7 +23,7 @@ _All these settings are properties of the `GnuConfig` object._
 
 - **HandshakeTimeout** - How long to wait for a handshake before giving up, in milliseconds. Set to zero to disable. **Default:** 5000.
 
-- **SpecialOptions** - Additional options to configure GnuTLS protocol handling. Not normally needed. **Default:** null.
+- **AdvancedOptions** - Additional options to configure GnuTLS protocol handling. Not normally needed. **Default:** null.
 
 ### Logging Settings
 
