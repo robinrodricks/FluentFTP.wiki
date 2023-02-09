@@ -7,7 +7,7 @@
 
 ## Settings
 
-- **FtpGnuConfig.LogLevel** - GnuTLS will add its own log messages to the FluentFTP log. Select the maximum verbosity of the GnuTLS messages, which are all added to the FluentFTP log with severity "verbose". The allowed values are 0-99. **Default:** 1
+- **FtpGnuConfig.LogLevel** - GnuTLS will add its own log messages to the FluentFTP log. Select the maximum verbosity of the GnuTLS messages, which are all added to the FluentFTP log with severity "verbose". Allowed values are 0-99. **Default:** 1
 
 Value | Effect
 -----------|--------
