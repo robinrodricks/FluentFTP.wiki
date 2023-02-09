@@ -10,6 +10,8 @@
 
 - [FTP Connection](/robinrodricks/FluentFTP/wiki/FTP-Connection) - Manually connecting to an FTP/FTPS server.
 
+- [FTPS TLS1.3 Connection](/robinrodricks/FluentFTP/wiki/FTPS-TLS1.3-Connection) - Connecting to an FTPS server using the latest TLS 1.3 protocol.
+
 - [FTPS Proxies](/robinrodricks/FluentFTP/wiki/FTPS-Proxies) - Connecting to an FTP/FTPS server through a Proxy.
 
 - [Custom Servers](/robinrodricks/FluentFTP/wiki/Custom-Servers) - How to handle custom FTP servers which behave differently.
