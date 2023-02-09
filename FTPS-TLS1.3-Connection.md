@@ -48,6 +48,13 @@ Therefore we included support for GnuTLS, a C++ library that supports TLS.13 and
 
 We publish GnuTLS as a separate library because it adds dependencies on C++ library DLLs:
 
+- libgnutls-30.dll
+- libgcc_s_seh-1.dll
+- libgmp-10.dll
+- libhogweed-6.dll
+- libnettle-8.dll
+- libwinpthread-1.dll
+- zlib1.dll
 
 ## How do I connect with TLS 1.3?
 To use GnuTLS to connect to your FTP server:
