@@ -1,8 +1,8 @@
-FluentFTP is normally powered by the [.NET SslStream](https://learn.microsoft.com/en-us/dotnet/api/system.net.security.sslstream?view=net-7.0), which does not support TLS 1.3.
+FluentFTP is normally powered by the [.NET SslStream](https://learn.microsoft.com/en-us/dotnet/api/system.net.security.sslstream?view=net-7.0), which does not support [TLS 1.3](https://www.cloudflare.com/learning/ssl/why-use-tls-1.3/).
 
 Therefore we included support for [GnuTLS](https://gnutls.org/), a C library that supports TLS 1.3 and also supports much more secure authentication methods.
 
-This also fixes long-standing issues like [session resume failures](https://github.com/robinrodricks/FluentFTP/issues?q=+label%3A%22SSL+Session+Resume%22) on TLS1.2, and other things.
+This also fixes long-standing issues like [session resume failures](https://github.com/robinrodricks/FluentFTP/issues?q=+label%3A%22SSL+Session+Resume%22) on TLS 1.2, and other things.
 
 All credits for the development and testing of our GnuTLS FTP stream go to [Michael Stiemke](https://github.com/FanDjango).
 
