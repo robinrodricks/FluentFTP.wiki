@@ -1,27 +1,48 @@
-## API
-
-- client.CustomStream 
-
-- client.CustomStreamConfig 
-
-
 ## Settings
 
-- **FtpGnuConfig.LogLevel** - GnuTLS will add its own log messages to the FluentFTP log. Select the maximum verbosity of the GnuTLS messages, which are all added to the FluentFTP log with severity "verbose". Allowed values are 0-99. **Default:** 1
+- **Config.CustomStream** - Set this option to `typeof(GnuTlsStream)` to activate the GnuTLS package in your FTP client.
+
+- **Config.CustomStreamConfig** - Set this to an instance of `GnuConfig` to configure the GnuTLS connection settings.
+
+
+## GnuTLS Settings
+
+All these settings are properties of the `GnuConfig` object.
+
+### Encryption Settings
+
+- **SecuritySuite** - Which security suite to use as a starting point. The suite enables a fully pre-configured configuration, which is then manually modified using `SecurityOptions`. **Default:** `GnuSuite.Normal`.
+
+- **SecurityOptions** - Additional options to add to the basic security suite specified by `SecuritySuite`. **Default:** null.
+
+- **SecurityProfile** - Which security profile to use. Not normally needed. If you set this, you don't need to set individual `SecurityOptions`. **Default:** `GnuProfile.None`
+
+### Connection Settings
+
+- **HandshakeTimeout** - How long to wait for a handshake before giving up, in milliseconds. Set to zero to disable. **Default:** 5000.
+
+- **SpecialOptions** - Additional options to configure GnuTLS protocol handling. Not normally needed. **Default:** null.
+
+### Logging Settings
+
+- **LogMessages** - Additional debug information. This is a bitwise flags value, so you can combine multiple values using the OR `|` operator. **Default:** None.
+
+- **LogLength** - In case of a catastrophic failure, how many messages at maximum verbosity should be output prior to termination. **Default:** 150.
+
+- **LogLevel** - Select the maximum verbosity of the GnuTLS messages which are logged with serverity "verbose". Allowed values are 0-99. **Default:** 1.
 
 Value | Effect
 -----------|--------
-0 | to suppress GnuTls related messages entirely
-1 | to see messages originating in the GnuTls wrapper, (labelled "Interop"). If you use a value of 1 or higher, you can further filter log messages of severity 1 (from the GnuTls wrapper, labelled "interop") by using the `DebugInformation` enum described next.
-3 to 99 | to add messages from GnuTls processes (labelled "Internal").
+0 | To suppress GnuTls related messages entirely
+1 | To see messages originating in the GnuTls wrapper (labelled "Interop"). You can further customize which messages are logged using the `LogMessages` option.
+3 to 99 | To add messages from GnuTls processes (labelled "Internal"). You can further customize which messages are logged using the `LogMessages` option.
 
-- **FtpGnuConfig.LogDebugInformation** - Additional debug information. This is a bitwise flags value, so you can combine multiple values using the OR `|` operator. **Default:** `None`
 
-- **FtpGnuConfig.LogBuffSize** - In case of a catastrophic failure, how many messages at maximum verbosity should be output prior to termination. **Default:** 150
+## Examples
 
-- **FtpGnuConfig.HandshakeTimeout** - Set the GnuTLS handshake timeout in milliseconds. Set to zero to disable. **Default:** 5000
+### C#
 
-- **FtpGnuConfig.Priority** - Priority string to be used for FTPS connections. This is a special value honored by GnuTLS. See [this section](#faq_priority) for more details. **Default:** empty string (uses automatic config).
+- [ConnectFTPSGnuTLS.cs](https://github.com/robinrodricks/FluentFTP/blob/master/FluentFTP.CSharpExamples/ConnectFTPSGnuTLS.cs)
 
 
 <a name="faq_what"></a>
@@ -43,13 +64,10 @@ To use GnuTLS to connect to your FTP server:
 
 ```cs
 using FluentFTP.GnuTLS;
-using FluentFTP.GnuTLS.Core;
 ...
-client.Config.CustomStream = typeof(FtpGnuTlsStream);
-client.Config.CustomStreamConfig = new FtpGnuConfig(){
-   LogLevel = 1,
-   Priority = "NORMAL:-VERS-ALL:+VERS-TLS1.3:%NO_TICKETS_TLS12",
-   HandshakeTimeout = 5000,
+client.Config.CustomStream = typeof(GnuTlsStream);
+client.Config.CustomStreamConfig = new GnuConfig(){ // optional configuration
+   SecuritySuite = GnuSuite.Secure128
 };
 ```
 
@@ -70,24 +88,3 @@ We publish GnuTLS as a separate Nuget because it adds dependencies on C++ librar
 - libnettle-8.dll
 - libwinpthread-1.dll
 - zlib1.dll
-
-
-<a name="faq_priority"></a>
-## How do I set the GnuTLS priority?
-
-Value | Effect
------------|--------
-`""` | uses GnuTLS default settings
-String that starts with `+` or `-` | GnuTLS default ciphers will be modified by your entry.
-Any other string | GnuTLS default settings are overridden by your configuration
-
-Example Value | Effect
------------|--------
-`-VERS-TLS1.3` or add `:-VERS-TLS1.3` | To disable TLS 1.3
-`NORMAL:-VERS-ALL:+VERS-TLS1.3` | To be documented
-`NORMAL:-VERS-ALL:+VERS-TLS1.3:%NO_TICKETS` | To be documented
-`NORMAL:-VERS-ALL:+VERS-TLS1.3:%NO_TICKETS_TLS12` | To be documented
-`NORMAL:-VERS-ALL:+VERS-TLS1.3:%NO_SESSION_HASH` | To be documented
-`SECURE256:+SECURE128:-ARCFOUR-128:-3DES-CBC:-MD5:+SIGN-ALL:-SIGN-RSA-MD5:+CTYPE-X509:-VERS-SSL3.0` | To be documented
-
- To learn more about this, you can read the section on "priority strings" in the GnuTLS documentation (currently chapter 6.10 for GnuTLS 3.7.7).
