@@ -21,7 +21,7 @@ Value | Effect
 
 - **FtpGnuConfig.HandshakeTimeout** - Set the GnuTLS handshake timeout in milliseconds. Set to zero to disable. **Default:** 5000
 
-- **FtpGnuConfig.Priority** - Priority string to be used for FTPS connections. This is a special value honored by GnuTLS. See [this section](#faq_priority) for more details. To learn more about this, you can read the section on "priority strings" in the GnuTLS documentation (currently chapter 6.10 for GnuTLS 3.7.7). **Default:** empty string (uses automatic config).
+- **FtpGnuConfig.Priority** - Priority string to be used for FTPS connections. This is a special value honored by GnuTLS. See [this section](#faq_priority) for more details. **Default:** empty string (uses automatic config).
 
 
 <a name="faq_what"></a>
@@ -87,3 +87,5 @@ Example Value | Effect
 `NORMAL:-VERS-ALL:+VERS-TLS1.3:%NO_TICKETS_TLS12` | To be documented
 `NORMAL:-VERS-ALL:+VERS-TLS1.3:%NO_SESSION_HASH` | To be documented
 `SECURE256:+SECURE128:-ARCFOUR-128:-3DES-CBC:-MD5:+SIGN-ALL:-SIGN-RSA-MD5:+CTYPE-X509:-VERS-SSL3.0` | To be documented
+
+ To learn more about this, you can read the section on "priority strings" in the GnuTLS documentation (currently chapter 6.10 for GnuTLS 3.7.7).
