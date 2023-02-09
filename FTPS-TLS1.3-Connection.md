@@ -1,6 +1,8 @@
 ## API
 
-### Connection API
+- client.CustomStream 
+
+- client.CustomStreamConfig 
 
 
 ## Settings
