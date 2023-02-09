@@ -21,22 +21,7 @@ Value | Effect
 
 - **FtpGnuConfig.HandshakeTimeout** - Set the GnuTLS handshake timeout in milliseconds. Set to zero to disable. **Default:** 5000
 
-- **FtpGnuConfig.Priority** - Priority string to be used for FTPS connections. This is a special value honored by GnuTLS. To learn more about this, you can read the section on "priority strings" in the GnuTLS documentation (currently chapter 6.10 for GnuTLS 3.7.7). **Default:** empty string (uses automatic config).
-
-Value | Effect
------------|--------
-`""` | uses GnuTLS default settings
-String that starts with `+` or `-` | GnuTLS default ciphers will be modified by your entry.
-Any other string | GnuTLS default settings are overridden by your configuration
-
-Example Value | Effect
------------|--------
-`-VERS-TLS1.3` or add `:-VERS-TLS1.3` | To disable TLS 1.3
-`NORMAL:-VERS-ALL:+VERS-TLS1.3` | To be documented
-`NORMAL:-VERS-ALL:+VERS-TLS1.3:%NO_TICKETS` | To be documented
-`NORMAL:-VERS-ALL:+VERS-TLS1.3:%NO_TICKETS_TLS12` | To be documented
-`NORMAL:-VERS-ALL:+VERS-TLS1.3:%NO_SESSION_HASH` | To be documented
-`SECURE256:+SECURE128:-ARCFOUR-128:-3DES-CBC:-MD5:+SIGN-ALL:-SIGN-RSA-MD5:+CTYPE-X509:-VERS-SSL3.0` | To be documented
+- **FtpGnuConfig.Priority** - Priority string to be used for FTPS connections. This is a special value honored by GnuTLS. See [this section](#faq_priority) for more details. To learn more about this, you can read the section on "priority strings" in the GnuTLS documentation (currently chapter 6.10 for GnuTLS 3.7.7). **Default:** empty string (uses automatic config).
 
 
 <a name="faq_what"></a>
@@ -83,3 +68,22 @@ We publish GnuTLS as a separate Nuget because it adds dependencies on C++ librar
 - libnettle-8.dll
 - libwinpthread-1.dll
 - zlib1.dll
+
+
+<a name="faq_priority"></a>
+## How do I set the GnuTLS priority?
+
+Value | Effect
+-----------|--------
+`""` | uses GnuTLS default settings
+String that starts with `+` or `-` | GnuTLS default ciphers will be modified by your entry.
+Any other string | GnuTLS default settings are overridden by your configuration
+
+Example Value | Effect
+-----------|--------
+`-VERS-TLS1.3` or add `:-VERS-TLS1.3` | To disable TLS 1.3
+`NORMAL:-VERS-ALL:+VERS-TLS1.3` | To be documented
+`NORMAL:-VERS-ALL:+VERS-TLS1.3:%NO_TICKETS` | To be documented
+`NORMAL:-VERS-ALL:+VERS-TLS1.3:%NO_TICKETS_TLS12` | To be documented
+`NORMAL:-VERS-ALL:+VERS-TLS1.3:%NO_SESSION_HASH` | To be documented
+`SECURE256:+SECURE128:-ARCFOUR-128:-3DES-CBC:-MD5:+SIGN-ALL:-SIGN-RSA-MD5:+CTYPE-X509:-VERS-SSL3.0` | To be documented
