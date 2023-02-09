@@ -39,14 +39,15 @@ Example Value | Effect
 `SECURE256:+SECURE128:-ARCFOUR-128:-3DES-CBC:-MD5:+SIGN-ALL:-SIGN-RSA-MD5:+CTYPE-X509:-VERS-SSL3.0` | To be documented
 
 
-<a name="faq_tls13"></a>
+<a name="faq_what"></a>
 ## What is GnuTLS and why is it used?
 
 FluentFTP is powered by the [.NET SslStream](https://learn.microsoft.com/en-us/dotnet/api/system.net.security.sslstream?view=net-7.0), which does not support TLS 1.3.
 
 Therefore we included support for GnuTLS, a C++ library that supports TLS.13 and also supports much more secure authentication methods. This also fixes long-standing issues like [session resume failures](https://github.com/robinrodricks/FluentFTP/issues?q=+label%3A%22SSL+Session+Resume%22) on TLS1.2, and other things.
 
-<a name="faq_tls13"></a>
+
+<a name="faq_package"></a>
 ## Why is GnuTLS packaged seperately?
 
 We publish GnuTLS as a separate Nuget because it adds dependencies on C++ library DLLs:
@@ -59,6 +60,8 @@ We publish GnuTLS as a separate Nuget because it adds dependencies on C++ librar
 - libwinpthread-1.dll
 - zlib1.dll
 
+
+<a name="faq_how"></a>
 ## How do I connect with TLS 1.3?
 To use GnuTLS to connect to your FTP server:
 
