@@ -13,7 +13,7 @@ Value | Effect
 -----------|--------
 0 | to suppress GnuTls related messages entirely
 1 | to see messages originating in the GnuTls wrapper, (labelled "Interop"). If you use a value of 1 or higher, you can further filter log messages of severity 1 (from the GnuTls wrapper, labelled "interop") by using the `DebugInformation` enum described next.
-3..99 | to add messages from GnuTls processes (labelled "Internal").
+3 to 99 | to add messages from GnuTls processes (labelled "Internal").
 
 - **FtpGnuConfig.LogDebugInformation** - Additional debug information. This is a bitwise flags value, so you can combine multiple values using the OR (`|`) operator. **Default:** `None`
 
