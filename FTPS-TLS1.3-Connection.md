@@ -81,6 +81,8 @@ All FTPS operations and API can be used as usual with no further changes to your
 <a name="faq_package"></a>
 ## Why is GnuTLS packaged seperately?
 
+We have a [separate repository](https://github.com/robinrodricks/FluentFTP.GnuTLS) for GnuTLS because it uses a license that is incompatible with our MIT license. It uses LGPL v2.
+
 We publish GnuTLS as a separate Nuget because it adds dependencies on C++ library DLLs:
 
 - libgnutls-30.dll
