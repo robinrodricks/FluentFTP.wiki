@@ -1,6 +1,6 @@
-FluentFTP is normally powered by the [.NET SslStream](https://learn.microsoft.com/en-us/dotnet/api/system.net.security.sslstream?view=net-7.0), which does not support [TLS 1.3](https://www.cloudflare.com/learning/ssl/why-use-tls-1.3/).
+FluentFTP normally uses [.NET SslStream/SChannel](https://learn.microsoft.com/en-us/dotnet/api/system.net.security.sslstream?view=net-7.0) for secure encrypted connections. This combination unfortunately currently does not support [TLS 1.3](https://www.cloudflare.com/learning/ssl/why-use-tls-1.3/) on MS Windows systems.
 
-Therefore we included support for [GnuTLS](https://gnutls.org/), a C library that supports TLS 1.3 and also supports much more secure authentication methods.
+Therefore we allow using [GnuTLS](https://gnutls.org/), a C library that supports TLS 1.3 and also supports much more secure authentication methods, as an alternative secure and encrypted transport medium.
 
 This also fixes long-standing issues like [session resume failures](https://github.com/robinrodricks/FluentFTP/issues?q=+label%3A%22SSL+Session+Resume%22) on TLS 1.2, and other things.
 
@@ -64,9 +64,11 @@ To use GnuTLS to connect to your FTP server:
 
 ```cs
 using FluentFTP.GnuTLS;
+using FluentFTP.GnuTLS.Core;
 ...
 client.Config.CustomStream = typeof(GnuTlsStream);
-client.Config.CustomStreamConfig = new GnuConfig(){ // optional configuration
+client.Config.CustomStreamConfig = new GnuConfig(){ 
+   // optional configuration
    SecuritySuite = GnuSuite.Secure128
 };
 ```
