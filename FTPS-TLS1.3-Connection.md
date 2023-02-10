@@ -52,7 +52,7 @@ Value | Effect
 
 ### C#
 
-- [ConnectFTPSGnuTLS.cs](https://github.com/robinrodricks/FluentFTP/blob/master/FluentFTP.CSharpExamples/ConnectFTPSGnuTLS.cs)
+- [ConnectFTPSGnuTLS.cs](https://github.com/robinrodricks/FluentFTP.GnuTLS/blob/master/FluentFTP.CSharpExamples/ConnectFTPSGnuTLS.cs)
 
 
 <a name="faq_how"></a>
