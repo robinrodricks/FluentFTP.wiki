@@ -16,8 +16,6 @@
   
   - **[Disconnect](https://github.com/robinrodricks/FluentFTP/wiki/Class-FtpClient-Disconnect)**() - Closes the connection to the server immediately.
   
-  - **[Execute](https://github.com/robinrodricks/FluentFTP/wiki/Class-FtpClient-Execute)**() - Execute a custom or unsupported command.
-
 ### Read-only properties
   
   - **IsConnected** - Checks if the connection to the FTP server is still open.
