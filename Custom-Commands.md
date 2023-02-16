@@ -3,3 +3,29 @@
   - **[Execute](https://github.com/robinrodricks/FluentFTP/wiki/Class-FtpClient-Execute)**() - Execute a custom or unsupported command, and return a single-line FTP response.
 
   - **ExecuteMultiline**() - Execute a custom or unsupported command, and return a multiline output of the FTP response.
+
+
+## How do I execute a custom command?
+
+Use this code:
+```cs
+var reply = client.Execute("XCRC123");
+if (reply.Success){
+    Console.WriteLine("Code: " + reply.Code);
+    Console.WriteLine("Message: " + reply.message);
+}
+```
+
+## How do I execute a custom command which returns a multi-line output?
+
+Use this code:
+```cs
+var reply = client.ExecuteMultiline("LIST JOB00044");
+if (reply != null){
+    ...
+}
+```
+
+Sample output of executing a custom command to get JCL job output on IBM z/OS systems:
+
+![image](https://user-images.githubusercontent.com/6797866/219360798-63a67908-18db-453e-b509-b269480bb1e5.png)
