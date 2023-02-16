@@ -17,6 +17,7 @@
 - [FTPS TLS1.3 Connection](/robinrodricks/FluentFTP/wiki/FTPS-TLS1.3-Connection)
 - [FTPS Proxies](/robinrodricks/FluentFTP/wiki/FTPS-Proxies)
 - [Custom Servers](/robinrodricks/FluentFTP/wiki/Custom-Servers)
+- [Custom Commands](/robinrodricks/FluentFTP/wiki/Custom-Commands)
 - [Server Information](/robinrodricks/FluentFTP/wiki/Server-Information)
 - [Directory Listing](/robinrodricks/FluentFTP/wiki/Directory-Listing)
 - [Directory Transfer](/robinrodricks/FluentFTP/wiki/Directory-Transfer)
