@@ -9,7 +9,7 @@
 
 Use this code:
 ```cs
-var reply = client.Execute("XCRC123");
+var reply = client.Execute("XCRC myfile.mp4");
 if (reply.Success){
     Console.WriteLine("Code: " + reply.Code);
     Console.WriteLine("Message: " + reply.message);
