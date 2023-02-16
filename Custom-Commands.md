@@ -22,7 +22,7 @@ Use this code:
 ```cs
 var reply = client.ExecuteMultiline("LIST JOB00044");
 if (reply != null){
-    ...
+    Console.WriteLine("Got lines: " + reply.Count);
 }
 ```
 
