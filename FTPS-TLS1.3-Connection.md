@@ -45,7 +45,7 @@ Value | Effect
 -----------|--------
 0 | To suppress GnuTls related messages entirely
 1 | To see messages originating in the GnuTls wrapper (labelled "Interop"). You can further customize which messages are logged using the `LogMessages` option.
-3 to 99 | To add messages from GnuTls processes (labelled "Internal"). You can further customize which messages are logged using the `LogMessages` option.
+3 to 99 | To add messages from GnuTls processes (labelled "Internal").
 
 
 ## Examples
