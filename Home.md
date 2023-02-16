@@ -16,6 +16,8 @@
 
 - [Custom Servers](/robinrodricks/FluentFTP/wiki/Custom-Servers) - How to handle custom FTP servers which behave differently.
 
+- [Custom Commands](/robinrodricks/FluentFTP/wiki/Custom-Commands) - How to send custom server-specific FTP commands.
+
 ### 2. Perform FTP commands
 
 - [Server Information](/robinrodricks/FluentFTP/wiki/Server-Information) - Getting info about your server, its OS, etc
