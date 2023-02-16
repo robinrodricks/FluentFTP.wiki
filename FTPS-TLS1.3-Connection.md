@@ -8,7 +8,7 @@ All credits for the development and testing of our GnuTLS FTP stream go to [Mich
 
 ## Restrictions / Known limits
 
-_Async API calls will end up in synchronous operation in the current implementation of the GnuTLS wrapper
+- Async API calls will end up in synchronous operation in the current implementation of the GnuTLS wrapper
 
 ## Settings
 
