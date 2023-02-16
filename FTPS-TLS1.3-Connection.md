@@ -91,4 +91,3 @@ We publish GnuTLS as a separate Nuget because it adds dependencies on C++ librar
 - libhogweed-6.dll
 - libnettle-8.dll
 - libwinpthread-1.dll
-- zlib1.dll
