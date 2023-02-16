@@ -13,6 +13,7 @@
 - [FtpClient.SetDataType\(\)](https://github.com/robinrodricks/FluentFTP/wiki/Class-FtpClient-SetDataType)
 - [FtpClient.WorkingDirectory\(\)](https://github.com/robinrodricks/FluentFTP/wiki/Class-FtpClient-WorkingDirectory)
 - [FtpClient.Execute\(\)](https://github.com/robinrodricks/FluentFTP/wiki/Class-FtpClient-Execute)
+- [FtpClient.ExecuteGetText\(\)](https://github.com/robinrodricks/FluentFTP/wiki/Class-FtpClient-ExecuteGetText)
 - [FtpClient.Noop\(\)](https://github.com/robinrodricks/FluentFTP/wiki/Class-FtpClient-Noop)
 - [FtpClient.GetReply\(\)](https://github.com/robinrodricks/FluentFTP/wiki/Class-FtpClient-GetReply)
 
