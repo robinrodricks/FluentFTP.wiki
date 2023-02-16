@@ -6,6 +6,10 @@ This also fixes long-standing issues like [session resume failures](https://gith
 
 All credits for the development and testing of our GnuTLS FTP stream go to [Michael Stiemke](https://github.com/FanDjango).
 
+## Restrictions / Known limits
+
+_Async API calls will end up in synchronous operation in the current implementation of the GnuTLS wrapper
+
 ## Settings
 
 _All these settings are properties of the `FtpClient` object._
