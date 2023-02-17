@@ -10,7 +10,7 @@
 
 - [FTP(S) Connection](/robinrodricks/FluentFTP/wiki/FTP-Connection) - Manually connecting to an FTP/FTPS server.
 
-- [FTPS TLS1.3 Connection](/robinrodricks/FluentFTP/wiki/FTPS-TLS1.3-Connection) - Connecting to an FTPS server using the latest TLS 1.3 protocol.
+- [FTP(S) Connection using GnuTLS](https://github.com/robinrodricks/FluentFTP/wiki/FTPS-Connection-using-GnuTLS) - Connecting to an FTPS server using GnuTLS which supports TLS 1.3.
 
 - [FTPS Proxies](/robinrodricks/FluentFTP/wiki/FTPS-Proxies) - Connecting to an FTP/FTPS server through a Proxy.
 
