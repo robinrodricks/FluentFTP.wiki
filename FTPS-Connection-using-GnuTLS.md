@@ -9,7 +9,7 @@ All credits for the development and testing of our GnuTLS FTP stream go to [Mich
 Using GnuTLS FTP streams gives many benefits:
 
 - Full support for TLS 1.3
-- Fixes long-standing issues like [session resume failures](https://github.com/robinrodricks/FluentFTP/issues?q=+label%3A%22SSL+Session+Resume%22) on TLS 1.2
+- Fixes long-standing issues like [session resume failures](https://github.com/robinrodricks/FluentFTP/issues?q=+label%3A%22SSL+Session+Resume%22) on TLS 1.2 due to incorrect .NET SSL Stream implementation
 - ZLIB compression
 
 ### Known limitations
