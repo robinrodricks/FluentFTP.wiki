@@ -2,7 +2,13 @@ FluentFTP normally uses [.NET SslStream/SChannel](https://learn.microsoft.com/en
 
 Therefore we integrated the powerful [GnuTLS](https://gnutls.org/) networking library, a C library that supports TLS 1.3 and also supports much more secure authentication methods, as an alternative secure and encrypted transport medium.
 
-This also fixes long-standing issues like [session resume failures](https://github.com/robinrodricks/FluentFTP/issues?q=+label%3A%22SSL+Session+Resume%22) on TLS 1.2, full support for TLS 1.3, ZLIB compression, and many other issues.
+### Benefits
+
+Using GnuTLS FTP streams gives many benefits:
+
+- Full support for TLS 1.3
+- Fixes long-standing issues like [session resume failures](https://github.com/robinrodricks/FluentFTP/issues?q=+label%3A%22SSL+Session+Resume%22) on TLS 1.2
+- ZLIB compression
 
 All credits for the development and testing of our GnuTLS FTP stream go to [Michael Stiemke](https://github.com/FanDjango).
 
