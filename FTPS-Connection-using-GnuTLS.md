@@ -6,7 +6,7 @@ This also fixes long-standing issues like [session resume failures](https://gith
 
 All credits for the development and testing of our GnuTLS FTP stream go to [Michael Stiemke](https://github.com/FanDjango).
 
-## Restrictions / Known limits
+## Known limitations
 
 - Use Explicit SSL mode only. Implicit may work, use at your discretion
 - CPU: x64 operation only.
