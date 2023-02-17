@@ -4,6 +4,7 @@ Therefore we integrated the powerful [GnuTLS](https://gnutls.org/) networking li
 
 All credits for the development and testing of our GnuTLS FTP stream go to [Michael Stiemke](https://github.com/FanDjango).
 
+## Features
 ### Benefits
 
 Using GnuTLS FTP streams gives many benefits:
