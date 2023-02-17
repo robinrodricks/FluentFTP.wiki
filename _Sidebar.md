@@ -14,7 +14,7 @@
 - [Auto Connection](/robinrodricks/FluentFTP/wiki/Automatic-Connection)
 - [Auto Reconnection](/robinrodricks/FluentFTP/wiki/Automatic-Reconnection)
 - [FTP(S) Connection](/robinrodricks/FluentFTP/wiki/FTP-Connection)
-- [FTPS TLS1.3 Connection](/robinrodricks/FluentFTP/wiki/FTPS-TLS1.3-Connection)
+- [FTP(S) Connection using GnuTLS](https://github.com/robinrodricks/FluentFTP/wiki/FTPS-Connection-using-GnuTLS)
 - [FTPS Proxies](/robinrodricks/FluentFTP/wiki/FTPS-Proxies)
 - [Custom Servers](/robinrodricks/FluentFTP/wiki/Custom-Servers)
 - [Custom Commands](/robinrodricks/FluentFTP/wiki/Custom-Commands)
