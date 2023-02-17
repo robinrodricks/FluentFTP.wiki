@@ -16,7 +16,7 @@ if (reply.Success){
 }
 ```
 
-## How do I execute a custom command which returns a multi-line output?
+## How do I execute a custom command which returns a output on the data connection?
 
 Use this code:
 ```cs
