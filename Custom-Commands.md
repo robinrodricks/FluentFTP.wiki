@@ -2,7 +2,7 @@
 
   - **[Execute](https://github.com/robinrodricks/FluentFTP/wiki/Class-FtpClient-Execute)**() - Execute a custom or unsupported command that answers on the **control connection**. This will consist of the main response line with error or success indication and possibly further lines belonging to this response.
 
-  - **ExecuteGetText**() - Execute a custom or unsupported command that answers on the _control connection_ to indicate either failure or commencement of data transfer followed by success or failure, and collects the output of the command from the **data connection**.
+  - **ExecuteDownloadText**() - Execute a custom or unsupported command that answers on the _control connection_ to indicate either failure or commencement of data transfer followed by success or failure, and collects the output of the command from the **data connection**.
 
 
 ## How do I execute a custom command?
@@ -20,7 +20,7 @@ if (reply.Success){
 
 Use this code:
 ```cs
-var reply = client.ExecuteGetText("LIST JOB00044");
+var reply = client.ExecuteDownloadText("LIST JOB00044");
 if (reply != null){
     Console.WriteLine("Got lines: " + reply.Count);
 }
