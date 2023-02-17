@@ -20,7 +20,7 @@ if (reply.Success){
 
 Use this code:
 ```cs
-var reply = client.ExecuteMultiline("LIST JOB00044");
+var reply = client.ExecuteGetText("LIST JOB00044");
 if (reply != null){
     Console.WriteLine("Got lines: " + reply.Count);
 }
