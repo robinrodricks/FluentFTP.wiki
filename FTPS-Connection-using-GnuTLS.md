@@ -8,9 +8,9 @@ All credits for the development and testing of our GnuTLS FTP stream go to [Mich
 
 ### Known limitations
 
-- Use Explicit SSL mode only. Implicit may work, use at your discretion
-- CPU: x64 operation only.
-- Async API calls will end up in synchronous operation in the current implementation of the GnuTLS wrapper
+- Protocol: Only supports Explicit SSL mode. Implicit SSL may work, but use at your discretion.
+- CPU: Only supports x64 architectures.
+- API: Async API calls will end up in synchronous operation in the current implementation of the GnuTLS wrapper
 
 ## Settings
 
