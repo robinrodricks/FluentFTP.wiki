@@ -1,12 +1,12 @@
 FluentFTP normally uses [.NET SslStream/SChannel](https://learn.microsoft.com/en-us/dotnet/api/system.net.security.sslstream?view=net-7.0) for secure encrypted connections. This combination unfortunately currently does not support [TLS 1.3](https://www.cloudflare.com/learning/ssl/why-use-tls-1.3/) on MS Windows systems.
 
-Therefore we allow using [GnuTLS](https://gnutls.org/), a C library that supports TLS 1.3 and also supports much more secure authentication methods, as an alternative secure and encrypted transport medium.
+Therefore we integrated the powerful [GnuTLS](https://gnutls.org/) networking library, a C library that supports TLS 1.3 and also supports much more secure authentication methods, as an alternative secure and encrypted transport medium.
 
-This also fixes long-standing issues like [session resume failures](https://github.com/robinrodricks/FluentFTP/issues?q=+label%3A%22SSL+Session+Resume%22) on TLS 1.2, and other things.
+This also fixes long-standing issues like [session resume failures](https://github.com/robinrodricks/FluentFTP/issues?q=+label%3A%22SSL+Session+Resume%22) on TLS 1.2, full support for TLS 1.3, ZLIB compression, and many other issues.
 
 All credits for the development and testing of our GnuTLS FTP stream go to [Michael Stiemke](https://github.com/FanDjango).
 
-## Known limitations
+### Known limitations
 
 - Use Explicit SSL mode only. Implicit may work, use at your discretion
 - CPU: x64 operation only.
