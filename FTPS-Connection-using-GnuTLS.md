@@ -91,8 +91,9 @@ To use GnuTLS to connect to your FTP server:
 ```cs
 using FluentFTP.GnuTLS;
 using FluentFTP.GnuTLS.Enums;
-...
+
 var client = new FtpClient(...); // or new AsyncFtpClient(...);
+...
 client.Config.CustomStream = typeof(GnuTlsStream);
 client.Config.CustomStreamConfig = new GnuConfig(){ 
    // optional configuration
