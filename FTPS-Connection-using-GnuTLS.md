@@ -93,13 +93,13 @@ using FluentFTP.GnuTLS;
 using FluentFTP.GnuTLS.Enums;
 
 var client = new FtpClient(...); // or new AsyncFtpClient(...);
-...
 client.Config.CustomStream = typeof(GnuTlsStream);
 client.Config.CustomStreamConfig = new GnuConfig(){ 
    // optional configuration
    SecuritySuite = GnuSuite.Secure128
 };
 client.Connect();
+// now you can perform any FTP operations using client.XYZ()
 ```
 
 All further code then transparently uses `GnuTlsStream` instead of `SslStream` for FTPS communications.
