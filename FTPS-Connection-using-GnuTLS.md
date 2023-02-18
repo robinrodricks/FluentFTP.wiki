@@ -12,7 +12,7 @@ All credits for the development and testing of our GnuTLS FTP stream go to [Mich
 
 It is published as an independent Nuget [`FluentFTP.GnuTLS`](https://www.nuget.org/packages/FluentFTP.GnuTLS), and integrates with the FluentFTP client object. See the diagram below for a visual explanation. 
 
-**Warning: This feature is bound by the LGPL 2.1 license and cannot be used in commercial applications! If you use it, you must also open source your application!**
+**Warning: This feature is bound by the [LGPL 2.1 license](https://github.com/robinrodricks/FluentFTP.GnuTLS/blob/main/LICENSE) and cannot be used in commercial applications! If you use it, you must also open source your application!**
 
 ![GnuTLS diagram](https://github.com/robinrodricks/FluentFTP/raw/master/.github/gnutls.png)
 
