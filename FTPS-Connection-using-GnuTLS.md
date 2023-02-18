@@ -112,7 +112,7 @@ All FTPS operations and API can be used as usual with no further changes to your
 
 We have a [separate repository](https://github.com/robinrodricks/FluentFTP.GnuTLS) for GnuTLS because it uses a license that is incompatible with our MIT license. It uses LGPL v2.
 
-We publish GnuTLS as a separate Nuget because it adds dependencies on C++ library DLLs:
+We publish GnuTLS as a separate Nuget because it adds dependencies on C library DLLs:
 
 - libgnutls-30.dll
 - libgcc_s_seh-1.dll
