@@ -141,16 +141,16 @@ First try [Auto Connection](https://github.com/robinrodricks/FluentFTP/wiki/Auto
 If you want to simply connect using FTP/FTPS and accept any server certificate:
 ```cs
 FtpClient client = new FtpClient(hostname, username, password); // or set Host & Credentials
-client.EncryptionMode = FtpEncryptionMode.Auto;
-client.ValidateAnyCertificate = true;
+client.Config.EncryptionMode = FtpEncryptionMode.Auto;
+client.Config.ValidateAnyCertificate = true;
 client.Connect();
 ```
 
 If you want to manually specific FTPS settings and manually validate the server certificate:
 ```cs
 FtpClient client = new FtpClient(hostname, username, password); // or set Host & Credentials
-client.EncryptionMode = FtpEncryptionMode.Explicit;
-client.SslProtocols = SslProtocols.Tls12;
+client.Config.EncryptionMode = FtpEncryptionMode.Explicit;
+client.Config.SslProtocols = SslProtocols.Tls12;
 client.ValidateCertificate += new FtpSslValidation(OnValidateCertificate);
 client.Connect();
 
@@ -164,12 +164,12 @@ If you have issues connecting to the server, try using either of these:
 
 *Let the OS pick the highest and most relevant TLS protocol.*
 ```cs
-client.SslProtocols = Security.Authentication.SslProtocols.None;
+client.Config.SslProtocols = Security.Authentication.SslProtocols.None;
 ```
 
 *Prevent the OS from using TLS 1.0 which has issues in .NET Framework.*
 ```cs
-client.SslProtocols = SslProtocols.Default | SslProtocols.Tls11 | SslProtocols.Tls12;
+client.Config.SslProtocols = SslProtocols.Default | SslProtocols.Tls11 | SslProtocols.Tls12;
 ```
 
 If you are on Linux and failing to connect via SSL/TLS, you may be [having this issue](https://github.com/robinrodricks/FluentFTP/issues/347).
@@ -225,10 +225,10 @@ SFTP is not supported as it is FTP over SSH, a completely different protocol. Us
 
 Add your certificate into `ClientCertificates` and then `Connect()`.
 ```cs
-client.EncryptionMode = FtpEncryptionMode.Explicit;
-client.SslProtocols = SslProtocols.Tls | SslProtocols.Tls11 | SslProtocols.Tls12;
-client.SocketKeepAlive = false;
-client.ClientCertificates.Add(new X509Certificate2("C:\mycert.cer"));
+client.Config.EncryptionMode = FtpEncryptionMode.Explicit;
+client.Config.SslProtocols = SslProtocols.Tls | SslProtocols.Tls11 | SslProtocols.Tls12;
+client.Config.SocketKeepAlive = false;
+client.Config.ClientCertificates.Add(new X509Certificate2("C:\mycert.cer"));
 client.ValidateCertificate += (control, e) => {
 	e.Accept = e.PolicyErrors == SslPolicyErrors.None;
 };
@@ -280,10 +280,10 @@ public void InitSFTP(){
 
     FluentFTP.FtpClient client = new FluentFTP.FtpClient("WWW.MYSITE.COM", "USER", "PASS");
     X509Certificate2 cert_grt = new X509Certificate2("C:\mycert.xyz"); 
-    client.EncryptionMode = FtpEncryptionMode.Explicit; 
-    client.DataConnectionType = FtpDataConnectionType.PASV; 
-    client.DataConnectionEncryption = true; 
-    client.ClientCertificates.Add(cert_grt); 
+    client.Config.EncryptionMode = FtpEncryptionMode.Explicit; 
+    client.Config.DataConnectionType = FtpDataConnectionType.PASV; 
+    client.Config.DataConnectionEncryption = true; 
+    client.Config.ClientCertificates.Add(cert_grt); 
     client.ValidateCertificate += new FtpSslValidation(OnValidateCertificate); 
     client.Connect();
 }       
