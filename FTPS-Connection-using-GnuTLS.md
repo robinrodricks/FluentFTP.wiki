@@ -28,7 +28,8 @@ Using GnuTLS FTP streams gives many benefits:
 ### Known limitations
 
 - **Protocol:** Only supports Explicit SSL mode. Implicit SSL may work, but use at your discretion.
-- **CPU:** Only supports x64 architectures.
+- **CPU:** Currently only supports x64 architectures.
+- **OS:** Currently only supports MS Windows
 - **API:** Async API calls will be internally executed as synchronous operations within the GnuTLS wrapper library.
 - **Certificates:** Client certificate handling and preparation for verification by the server not yet implemented.
 
