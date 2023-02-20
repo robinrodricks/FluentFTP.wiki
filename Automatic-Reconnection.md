@@ -1,3 +1,7 @@
+## API
+
+ - **DiscoverSslSessionLength**() - Automatically discover the optimal setting value for `SslSessionLength`. Returns the number that must be stored in your application's source code or config file, and then passed to `SslSessionLength` at a later time.
+
 ## Settings
 
   - **Config.SslSessionLength** - Number of FTP responses after which we automatically reconnect to the FTP server. Only honored for SSL connections, and ignored for plaintext FTP connections. Set it to 0 to disable automatic reconnection. **Default:** 750.
