@@ -32,3 +32,19 @@ We noticed that the underlying .NET SSL stream gets "corrupted" (goes into a unr
 It is enabled by default but can be disabled. You can configure it using the setting `Config.SslSessionLength` ([docs above](#advanced-ftps-settings)).
 
 ![reconnect diagram](https://github.com/robinrodricks/FluentFTP/raw/master/.github/auto-reconnect.png)
+
+
+## How do I calculate the best value for these settings?
+
+You can use code similar to this to calibrate the best value for your FTP server.
+
+Once you get the value, save it in your application's source code or config file, and then manually set it into `SslSessionLength` at runtime.
+
+```cs
+using (var client = new FtpClient("ftp://xxx.com/", "xxx", "xxx")){
+    client.Config.EncryptionMode = FtpEncryptionMode.Explicit;
+    client.Config.ValidateAnyCertificate = true;
+    int maxSslCommandLimit = client.DiscoverSslSessionLength();
+    Console.WriteLine("Set SslSessionLength to less than: " + maxSslCommandLimit);
+}
+```
