@@ -65,24 +65,27 @@ Alternatively:
 
 You can use any logging provided to help you log to a file. You then have to set this ILogger instance provided by your logging framework into our FTP Client's `Logger` property.
 
-### Example with Serilog
-*Nuget packages required:*
-- [Serilog.Extensions.Logging](https://www.nuget.org/packages/serilog.extensions.logging)
+### Using Serilog
+- **Example code:**
+  - [Example](https://github.com/robinrodricks/FluentFTP/blob/master/FluentFTP.CSharpExamples/Log_Serilog.cs)
+- **Nuget packages required:**
+  - [Serilog](https://www.nuget.org/packages/Serilog)
+  - [Serilog.Extensions.Logging](https://www.nuget.org/packages/Serilog.Extensions.Logging)
+  - [Serilog.Sinks.File](https://www.nuget.org/packages/Serilog.Sinks.File)
 
-*Usage:*
-```cs
-using FluentFTP;          // from NuGet package FluentFTP
-using FluentFTP.Logging;  // from NuGet package FluentFTP.Logging
+### Using NLog
+- **Example code:**
+  - [Example](https://github.com/robinrodricks/FluentFTP/blob/master/FluentFTP.CSharpExamples/Log_NLog.cs)
+- **Nuget packages required:**
+  - [NLog](https://www.nuget.org/packages/NLog)
+  - [NLog.Extensions.Logging](https://www.nuget.org/packages/NLog.Extensions.Logging)
 
-var builder = WebApplication.CreateBuilder(args);
+### Using Log4Net
+- **Example code:**
+  - [Example](https://github.com/robinrodricks/FluentFTP/blob/master/FluentFTP.CSharpExamples/Log_Log4Net.cs)
+- **Nuget packages required:**
+  - [Log4Net](https://www.nuget.org/packages/log4net)
 
-var logger = new LoggerConfiguration()
-    .MinimumLevel.Debug()
-    .WriteTo.File("logs/Net6Tester.txt", rollingInterval: RollingInterval.Day)
-    .CreateLogger();
-
-client.Logger = new FtpLogAdapter(logger);
-```
 
 
 <a name="faq_hidelog"></a>
