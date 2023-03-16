@@ -31,7 +31,6 @@ Features that are planned for future releases.
 - [DownloadDirectoryAsync not downloading relativly but always with full file name](https://github.com/robinrodricks/FluentFTP/issues/852)
 - [DownloadDirectory may not work on custom systems due to internal FileListing](https://github.com/robinrodricks/FluentFTP/issues/772)
 - [General issues with UserAtHost proxy](https://github.com/robinrodricks/FluentFTP/issues/724)
-- [Add “stopPosition” in “Download” method](https://github.com/robinrodricks/FluentFTP/issues/690)
 - [Timezone conversion issue - Version 33.x](https://github.com/robinrodricks/FluentFTP/issues/656)
 - [Verifying Files from FTP to PC](https://github.com/robinrodricks/FluentFTP/issues/639)
 - [UploadDirectory with FtpFolderSyncMode.Update reads all the remote folders and files](https://github.com/robinrodricks/FluentFTP/issues/616)
