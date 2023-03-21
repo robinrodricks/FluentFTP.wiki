@@ -51,3 +51,4 @@ Features that are planned for future releases.
 - [Support recursive listing/deletes on vsftpd](https://github.com/robinrodricks/FluentFTP/issues/1151)
 - [New FtpSslSessionReuseException](https://github.com/robinrodricks/FluentFTP/issues/1224)
 - [GetListing() with a filepath : problems and workarounds](https://github.com/robinrodricks/FluentFTP/issues/68)
+- [Problem DownloadDirectory with SYST VOS](https://github.com/robinrodricks/FluentFTP/issues/720)
