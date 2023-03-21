@@ -52,3 +52,4 @@ Features that are planned for future releases.
 - [New FtpSslSessionReuseException](https://github.com/robinrodricks/FluentFTP/issues/1224)
 - [GetListing() with a filepath : problems and workarounds](https://github.com/robinrodricks/FluentFTP/issues/68)
 - [Problem DownloadDirectory with SYST VOS](https://github.com/robinrodricks/FluentFTP/issues/720)
+- [Using DI for FluentFTP in ASP.NET Core, NET](https://github.com/robinrodricks/FluentFTP/issues/1199)
