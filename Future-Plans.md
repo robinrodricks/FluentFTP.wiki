@@ -49,3 +49,4 @@ Features that are planned for future releases.
 - [Use transfer compression (ZLIB) to improve speeds](https://github.com/robinrodricks/FluentFTP/issues/93)
 - [Handle edge cases of failure for RETR command](https://github.com/robinrodricks/FluentFTP/issues/51)
 - [Support recursive listing/deletes on vsftpd](https://github.com/robinrodricks/FluentFTP/issues/1151)
+- [New FtpSslSessionReuseException](https://github.com/robinrodricks/FluentFTP/issues/1224)
