@@ -14,9 +14,9 @@ Features that are hotly demanded and prioritized for future releases.
 #### Upload/Download
 
 - [Upload() verification and multiple stream upload ](https://github.com/robinrodricks/FluentFTP/issues/433)
+- [Be able to upload multiple streams](https://github.com/robinrodricks/FluentFTP/issues/1228)
 - [How to get progress when uploading multiple files with UploadFiles?](https://github.com/robinrodricks/FluentFTP/issues/241)
 - [Powershell - How to upload entire local directory recursively](https://github.com/robinrodricks/FluentFTP/issues/915)
-- [Be able to upload multiple streams](https://github.com/robinrodricks/FluentFTP/issues/1228)
 
 #### GetListing path handling
 
