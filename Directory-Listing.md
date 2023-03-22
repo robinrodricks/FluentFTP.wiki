@@ -39,7 +39,7 @@
 
 ## Settings
 
-  - **Config.ListingParser** - File listing parser to be used. Automatically calculated based on the type of the server, unless changed. **Default:** `FtpParser.Auto`.
+  - **Config.ListingParser** - File listing parser to be used. Automatically calculated based on the type of the server, unless changed. **Default:** `FtpParser.Auto`. If you want to override this property, make sure to do it after calling Connect.
 
   - **Config.ListingCustomParser** - Custom file listing parser method to be used. Automatically switches `ListingParser` to `FtpParser.Custom` when set. **Default:** `null`.
   
