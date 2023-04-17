@@ -53,3 +53,4 @@ Features that are planned for future releases.
 - [GetListing() with a filepath : problems and workarounds](https://github.com/robinrodricks/FluentFTP/issues/68)
 - [Problem DownloadDirectory with SYST VOS](https://github.com/robinrodricks/FluentFTP/issues/720)
 - [Using DI for FluentFTP in ASP.NET Core, NET](https://github.com/robinrodricks/FluentFTP/issues/1199)
+- [Implement 'rules' or 'wildcards' in GetListing](https://github.com/robinrodricks/FluentFTP/issues/1246)
