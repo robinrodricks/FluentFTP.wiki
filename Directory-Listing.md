@@ -114,6 +114,9 @@ Yes, if your FTP server supports it.
 
 Different FTP (RFC 959) server implementations have taken various liberties in implementing wildcards, and to which degree. The wildcard functionality that you can achieve **today**, currently depends entirely on the server that you are connecting to.
 
+Wildcards work when the server supports them. You just need to find the right way to code it, and do some experiments to see what works and what does not.
+
+### Example using MSLD on ProFTPD
 Here is an example, using an up-to-date `ProFTPD` server and the `MSLD` FTP command.
 
 ```cs
@@ -138,8 +141,7 @@ Response: 550 /home/mike/*.bin: No such file or directory [<1ms]
 ```
 As you can see, on ProFTPD, `MLSD` with wildcards is rejected.
 
-**But**:
-
+### Example using LIST on ProFTPD
 But if you code this which executes the `LIST` FTP command:
 ```cs
 var item = client.GetListing("*.bin", FtpListOption.ForceList);
@@ -154,5 +156,3 @@ Listing:  -rw-r--r--   1 mike     mike            6 Sep 18  2022 /home/mike/test
 -----------------------------------------
 ```
 and the list items are populated correctly.
-
-Wildcards work, when the server supports them. You just need to find the **right way to code it**, **and do some experiments** to see what works and what does not.
