@@ -112,8 +112,6 @@ If you feel that `GetListing()` is too slow when using recursive listings, and y
 
 Yes, if your FTP server supports it.
 
-I would like to chime in here, if I may.
-
 Different FTP (RFC 959) server implementations have taken various liberties in implementing wildcards, and to which degree. The wildcard functionality that you can achieve **today**, currently depends entirely on the server that you are connecting to.
 
 Here is an example, using an up-to-date `ProFTPD` server and the `MSLD` FTP command.
