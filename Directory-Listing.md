@@ -105,3 +105,56 @@ If you feel that `GetListing()` is too slow when using recursive listings, and y
 1. Locate your FTP server type exists in the `FtpServer` enum.
 
 3. Update `FtpClient.RecursiveList()` to return `true` for your server type.
+
+
+<a name="faq_wildcard"></a>
+## Can I filter file listings using wildcards?
+
+Yes, if your FTP server supports it.
+
+I would like to chime in here, if I may.
+
+Different FTP (RFC 959) server implementations have taken various liberties in implementing wildcards, and to which degree. The wildcard functionality that you can achieve **today**, currently depends entirely on the server that you are connecting to.
+
+Here is an example, using an up-to-date `ProFTPD` server and the `MSLD` FTP command.
+
+```cs
+client.Connect();
+var item = client.GetListing("*.bin");
+client.Disconnect();
+```
+
+FTP logs:
+```
+...
+Command:  PWD
+Response: 257 "/home/mike" is the current directory [<1ms]
+>         GetListing("*.bin", Auto)
+Command:  PASV
+Status:   Waiting for response to: PASV
+Response: 227 Entering Passive Mode (192,168,1,109,154,73). [1ms]
+Status:   Connecting to IP #1= ***:39497
+Command:  MLSD /home/mike/*.bin
+Response: 550 /home/mike/*.bin: No such file or directory [<1ms]
+...
+```
+As you can see, on ProFTPD, `MLSD` with wildcards is rejected.
+
+**But**:
+
+But if you code this which executes the `LIST` FTP command:
+```cs
+var item = client.GetListing("*.bin", FtpListOption.ForceList);
+```
+you will get:
+```
+...
+Command:  LIST /home/mike/*.bin
+Response: 150 Opening BINARY mode data connection for file list [<1ms]
++---------------------------------------+
+Listing:  -rw-r--r--   1 mike     mike            6 Sep 18  2022 /home/mike/test.bin
+-----------------------------------------
+```
+and the list items are populated correctly.
+
+Wildcards work, when the server supports them. You just need to find the **right way to code it**, **and do some experiments** to see what works and what does not.
