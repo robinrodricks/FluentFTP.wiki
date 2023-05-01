@@ -121,3 +121,11 @@ We publish GnuTLS as a separate Nuget because it adds dependencies on C library 
 - libhogweed-6.dll
 - libnettle-8.dll
 - libwinpthread-1.dll
+
+
+<a name="faq_libraries"></a>
+## Required libraries and where to get them
+
+Running under Windows: You need to explicitly use the libraries that the Nuget package brings in for you - they should be copied to the right place by your build process. These were made with a tool chain customized towards the special needs of FluentFTP.GnuTls and especially made for Windows.
+
+Running under Linux: Your distro very probably provides a GnuTLS library. It's version should be at least 3.7.x or higher for satisfactory performance. This library should be automatically located and loaded.
