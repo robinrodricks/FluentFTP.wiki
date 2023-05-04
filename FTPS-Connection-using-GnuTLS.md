@@ -31,7 +31,7 @@ Using GnuTLS FTP streams gives many benefits:
 - **Certificates:** Client certificate handling and preparation for verification by the server not yet implemented.
 - **API:** Async API calls will be internally executed as synchronous operations within the GnuTLS wrapper library.
 - **CPU:** Currently only supports x64 architectures.
-- **ZLIB** Not yet available
+- **ZLIB:** Not yet available
 
 ## Settings
 
