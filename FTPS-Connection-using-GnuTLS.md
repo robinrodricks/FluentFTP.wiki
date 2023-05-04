@@ -132,7 +132,7 @@ We publish GnuTLS as a separate Nuget because it adds dependencies on C library 
 
 For Windows, we package the GnuTLS C library as pre-compiled DLLs within our Nuget package.
 
-You need to explicitly use the libraries that the Nuget package brings in for you - they should be copied to the right place by your build process. These were made with a tool chain customized towards the special needs of `FluentFTP.GnuTls`.
+It is automatically copied into your project and linked for usage by your build process.
 
 ### Linux
 
