@@ -144,7 +144,7 @@ The `DllImport` process on Linux will find the package because will be in the li
 
 #### Debian 11 Bullseye
 
-Run this to install GnuTLS on a freshly-installed Debian 11 Bullseye:
+Run this to verify that GnuTLS is installed on Debian 11 Bullseye:
 
 ```
 > apt list --installed | grep gnutls30
