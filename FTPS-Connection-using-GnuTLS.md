@@ -4,6 +4,8 @@ FluentFTP normally uses [.NET SslStream/SChannel](https://learn.microsoft.com/en
 
 Therefore we integrated the powerful [GnuTLS](https://gnutls.org/) networking library, a C library that supports TLS 1.3 and also supports much more secure authentication methods, as an alternative secure and encrypted transport medium.
 
+We developed a high-level .NET wrapper for GnuTLS called [FluentFTP.GnuTLS](https://github.com/robinrodricks/FluentFTP.GnuTLS), which works on Windows, Unix and Mac OSX.
+
 All credits for the development and testing of our GnuTLS FTP stream and wrapper go to [Michael Stiemke](https://github.com/FanDjango).
 
 ![GnuTLS diagram](https://github.com/robinrodricks/FluentFTP/raw/master/.github/gnutls-2.png)
