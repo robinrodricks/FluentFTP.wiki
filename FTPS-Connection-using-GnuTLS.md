@@ -126,8 +126,28 @@ We publish GnuTLS as a separate Nuget because it adds dependencies on C library 
 
 
 <a name="faq_libraries"></a>
-## Required libraries and where to get them
+## How do I install the required libraries?
 
-Running under Windows: You need to explicitly use the libraries that the Nuget package brings in for you - they should be copied to the right place by your build process. These were made with a tool chain customized towards the special needs of FluentFTP.GnuTls and especially made for Windows.
+### Windows
 
-Running under Linux: Your distro very probably provides a GnuTLS library. It's version should be at least 3.7.x or higher for satisfactory performance. This library should be automatically located and loaded.
+You need to explicitly use the libraries that the Nuget package brings in for you - they should be copied to the right place by your build process. These were made with a tool chain customized towards the special needs of FluentFTP.GnuTls and especially made for Windows.
+
+### Linux
+
+You need to have the GnuTLS library installed on your system, it is NOT packaged along with our nuget package.
+
+1. Many distros already have GnuTLS installed. It's version should be at least 3.7.x or higher for satisfactory performance. This library should be automatically located and loaded.
+2. You can use the package manager of your distro to install libgnutls30 in the standard fashion, but in many cases it will not get you the required version (3.7.x+)
+3. You can get the source code and build the libraries from source 
+
+The `DllImport` process on Linux will find the package because will be in the library search path. No need to copy or move the lib to anywhere.
+
+#### Debian 11 Bullseye
+
+Run this to install GnuTLS on a freshly-installed Debian 11 Bullseye:
+
+```
+> apt list --installed | grep gnutls30
+
+libgnutls30/stable,stable-security,now 3.7.1-5+deb11u3 amd64 [installed]
+```
