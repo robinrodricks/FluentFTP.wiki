@@ -1,7 +1,6 @@
 ## API
 
-<a name="highlevel"></a>
-*High-level API:*
+_**Tip:** For detailed documentation refer to the IntelliSense tips that appear when you call a given API method._
 
   - **UploadStream**() - Uploads a `Stream` to the server. Returns true if succeeded, false if failed. Exceptions are thrown for critical errors. Supports very large files since it uploads data in chunks. **Note:** Your stream needs to provide its length at the start of the upload, as we cannot upload streams with unknown length.
 
