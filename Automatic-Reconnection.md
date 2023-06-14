@@ -1,5 +1,7 @@
 ## API
 
+_**Tip:** For detailed documentation refer to the IntelliSense tips that appear when you call a given API method._
+
  - **DiscoverSslSessionLength**() - Automatically discover the optimal setting value for `SslSessionLength`. Returns the number that must be stored in your application's source code or config file, and then passed to `SslSessionLength` at a later time.
 
 ## Settings
