@@ -46,6 +46,5 @@
 ### [API](/robinrodricks/FluentFTP/wiki/API)
 
 - [Classes](/robinrodricks/FluentFTP/wiki/Classes)
-- [Methods](/robinrodricks/FluentFTP/wiki/Methods)
 - [Enums](/robinrodricks/FluentFTP/wiki/Enums)
 - [Powershell](/robinrodricks/FluentFTP/wiki/Powershell)
