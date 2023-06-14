@@ -1,5 +1,7 @@
 ﻿## API
 
+_**Tip:** For detailed documentation refer to the IntelliSense tips that appear when you call a given API method._
+
 *Standard commands supported by most servers*
 
   - **GetChmod**() - Gets the CHMOD permissions of the file/folder, or 0 if not found.
