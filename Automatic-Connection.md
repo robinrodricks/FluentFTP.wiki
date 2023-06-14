@@ -1,4 +1,6 @@
 ## API
+
+_**Tip:** For detailed documentation refer to the IntelliSense tips that appear when you call a given API method._
   
   - **AutoConnect**() - Automatically discover working FTP connection settings and use those to connect to the server. This method will intelligently try certain combinations of connection settings until it finds a working combination. The connection types are tried in this [order of preference](#faq_autoconnectorder).
 
