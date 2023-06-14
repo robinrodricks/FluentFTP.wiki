@@ -1,5 +1,7 @@
 ﻿## API
 
+_**Tip:** For detailed documentation refer to the IntelliSense tips that appear when you call a given API method._
+
   - **GetListing**() - Get a [file listing](#faq_listings) of the given directory. Add `FtpListOption.Recursive` to [recursively list](#faq_recursivelist) all the sub-directories as well. Returns one `FtpListItem` per file or folder with all available properties set. See [FtpListOption for the full list of option flags you can pass. Each item contains:
 
 	- `Type` : The type of the object. (File, Directory or Link)
