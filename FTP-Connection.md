@@ -1,5 +1,7 @@
 ﻿## API
 
+_**Tip:** For detailed documentation refer to the IntelliSense tips that appear when you call a given API method._
+
 ### Connection API
 
   - **new FtpClient**() - Creates and returns a new FTP client instance.
