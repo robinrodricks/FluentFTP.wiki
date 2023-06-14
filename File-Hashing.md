@@ -1,5 +1,7 @@
 ﻿## API
 
+_**Tip:** For detailed documentation refer to the IntelliSense tips that appear when you call a given API method._
+
 *(Note: The [high-level file transfer API](#faq_verifyhash) supports automatic hashing after upload/download).*
 
   - **CompareFile**() - High level method that compares a local file against a remote file on the FTP server using various kinds of quick equality checks. Configurable to compare any combination of: file size, checksum, date modified. Comparing the checksum of a file is a quick way to check if the contents of the files are exactly equal without downloading the file.
