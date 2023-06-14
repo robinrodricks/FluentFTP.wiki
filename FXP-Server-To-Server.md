@@ -1,8 +1,8 @@
 ## API
 
-  - **[TransferFile](https://github.com/robinrodricks/FluentFTP/wiki/Class-FtpClient-TransferFile)**() - Transfer the specified file from the source FTP Server to the destination FTP Server using the FXP protocol. Returns [`FtpStatus`](https://github.com/robinrodricks/FluentFTP/wiki/Enum-FtpStatus) to indicate success, skipped or failed. Exceptions are thrown for critical errors. Supports very large files since it uploads data in chunks. Optionally [verifies the hash](https://github.com/robinrodricks/FluentFTP/wiki/File-Hashing#faq_verifyhash) of a file & retries transfer if hash mismatches. Provides detailed progress tracking and metrics via callbacks by sending an [`FtpProgress`](https://github.com/robinrodricks/FluentFTP/wiki/Class-FtpProgress) object.
+  - **TransferFile**() - Transfer the specified file from the source FTP Server to the destination FTP Server using the FXP protocol. Returns `FtpStatus` to indicate success, skipped or failed. Exceptions are thrown for critical errors. Supports very large files since it uploads data in chunks. Optionally [verifies the hash](https://github.com/robinrodricks/FluentFTP/wiki/File-Hashing#faq_verifyhash) of a file & retries transfer if hash mismatches. Provides detailed progress tracking and metrics via callbacks by sending an `FtpProgress` object.
 
-  - **[TransferDirectory](https://github.com/robinrodricks/FluentFTP/wiki/Class-FtpClient-TransferDirectory)**() - Transfers the specified directory from the source FTP Server onto the remote FTP Server using the FXP protocol. You will need to create a valid connection to your remote FTP Server before calling this method. If any [rules](https://github.com/robinrodricks/FluentFTP/wiki/Rules#what-kinds-of-rules-are-supported-and-how-do-rules-work) are provided then we only upload the files and folders matching all the rules. Returns one [`FtpResult`](https://github.com/robinrodricks/FluentFTP/wiki/Class-FtpResult) per file or folder, containing its detailed transfer status. All exceptions during uploading are caught, and the exception is stored in the related `FtpResult` and uploading continues. Optionally [verifies the hash](https://github.com/robinrodricks/FluentFTP/wiki/File-Hashing#faq_verifyhash) of the files & retries transfer if hash mismatches. Provides detailed progress tracking and metrics via callbacks by sending an [`FtpProgress`](https://github.com/robinrodricks/FluentFTP/wiki/Class-FtpProgress) object.
+  - **TransferDirectory**() - Transfers the specified directory from the source FTP Server onto the remote FTP Server using the FXP protocol. You will need to create a valid connection to your remote FTP Server before calling this method. If any [rules](https://github.com/robinrodricks/FluentFTP/wiki/Rules#what-kinds-of-rules-are-supported-and-how-do-rules-work) are provided then we only upload the files and folders matching all the rules. Returns one `FtpResult` per file or folder, containing its detailed transfer status. All exceptions during uploading are caught, and the exception is stored in the related `FtpResult` and uploading continues. Optionally [verifies the hash](https://github.com/robinrodricks/FluentFTP/wiki/File-Hashing#faq_verifyhash) of the files & retries transfer if hash mismatches. Provides detailed progress tracking and metrics via callbacks by sending an `FtpProgress` object.
 
 ## Settings
 
@@ -40,7 +40,7 @@ The order of FTP commands is as follows:
 
 ## How do I tell if some files failed to transfer?
 
-See this [Folder Transfer FAQ](https://github.com/robinrodricks/FluentFTP/wiki/Directory-Transfer#how-do-i-tell-if-some-files-failed-to-transfer) to learn about the FtpResult objects returned by TransferDirectory.
+See this [Folder Transfer FAQ](https://github.com/robinrodricks/FluentFTP/wiki/Directory-Transfer#how-do-i-tell-if-some-files-failed-to-transfer) to learn about the `FtpResult` objects returned by `TransferDirectory`.
 
 
 ## What kinds of rules are supported and how do rules work?
@@ -50,7 +50,7 @@ See the [Rules](https://github.com/robinrodricks/FluentFTP/wiki/Rules) page for 
 
 ## How can I track the progress of folder transfers?
 
-See this [File Transfer FAQ](https://github.com/robinrodricks/FluentFTP/wiki/File-Transfer#faq_progress) for basic information on progress tracking. In addition to the basic properties you can access these properties in the [FtpProgress](https://github.com/robinrodricks/FluentFTP/wiki/Class-FtpProgress) object to find out which file is being transferred:
+See this [File Transfer FAQ](https://github.com/robinrodricks/FluentFTP/wiki/File-Transfer#faq_progress) for basic information on progress tracking. In addition to the basic properties you can access these properties in the `FtpProgress` object to find out which file is being transferred:
 
 - **LocalPath** - Stores the absolute path of the current file on the source FTP server.
 

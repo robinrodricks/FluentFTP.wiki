@@ -1,6 +1,6 @@
-## API
+﻿## API
 
-  - **[GetListing](https://github.com/robinrodricks/FluentFTP/wiki/Class-FtpClient-GetListing)**() - Get a [file listing](#faq_listings) of the given directory. Add `FtpListOption.Recursive` to [recursively list](#faq_recursivelist) all the sub-directories as well. Returns one [`FtpListItem`](https://github.com/robinrodricks/FluentFTP/wiki/Class-FtpListItem) per file or folder with all available properties set. See [FtpListOption](https://github.com/robinrodricks/FluentFTP/wiki/Enum-FtpListOption) for the full list of option flags you can pass. Each item contains:
+  - **GetListing**() - Get a [file listing](#faq_listings) of the given directory. Add `FtpListOption.Recursive` to [recursively list](#faq_recursivelist) all the sub-directories as well. Returns one `FtpListItem` per file or folder with all available properties set. See [FtpListOption for the full list of option flags you can pass. Each item contains:
 
 	- `Type` : The type of the object. (File, Directory or Link)
 	
@@ -32,9 +32,9 @@
 
 	- `Input` : The raw string that the server returned for this object. Helps debug if the above properties have been correctly parsed.
 	
-  - **[GetNameListing](https://github.com/robinrodricks/FluentFTP/wiki/Class-FtpClient-GetNameListing)**() - A simple command that only returns the list of file paths in the given directory, using the NLST command.
+  - **GetNameListing**() - A simple command that only returns the list of file paths in the given directory, using the NLST command.
 
-  - **[GetObjectInfo](https://github.com/robinrodricks/FluentFTP/wiki/Class-FtpClient-GetObjectInfo)()** - Get information for a single file or directory as an `FtpListItem`. It includes the type, date created, date modified, file size, permissions/chmod and link target (if any).
+  - **GetObjectInfo()** - Get information for a single file or directory as an `FtpListItem`. It includes the type, date created, date modified, file size, permissions/chmod and link target (if any).
 
 
 ## Settings

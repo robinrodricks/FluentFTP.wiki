@@ -1,6 +1,6 @@
-## API
+﻿## API
 
-  - **[Execute](https://github.com/robinrodricks/FluentFTP/wiki/Class-FtpClient-Execute)**() - Execute a custom or unsupported command that answers on the **control connection**. This will consist of the main response line with error or success indication and possibly further lines belonging to this response.
+  - **Execute**() - Execute a custom or unsupported command that answers on the **control connection**. This will consist of the main response line with error or success indication and possibly further lines belonging to this response.
 
   - **ExecuteDownloadText**() - Execute a custom or unsupported command that answers on the _control connection_ to indicate either failure or commencement of data transfer followed by success or failure, and collects the output of the command from the **data connection**.
 

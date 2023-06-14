@@ -1,10 +1,10 @@
-## API
+﻿## API
 
 These methods currently support the rule engine.
 
-  - **[UploadDirectory](https://github.com/robinrodricks/FluentFTP/wiki/Class-FtpClient-UploadDirectory)**()
+  - **UploadDirectory**()
 
-  - **[DownloadDirectory](https://github.com/robinrodricks/FluentFTP/wiki/Class-FtpClient-DownloadDirectory)**()
+  - **DownloadDirectory**()
 
 
 
@@ -33,12 +33,12 @@ The rules that are supported are listed here:
 
 | Rule Class			| Parameters				| Description                  	|
 |---------------		|-----------				|---------------------------	|
-| **[FtpFileExtensionRule](https://github.com/robinrodricks/FluentFTP/wiki/Class-FtpFileExtensionRule)**  	| `extensions`	| Only transfer files of a certain extension, or blacklist files of a certain extension.|
-| **[FtpFileNameRule](https://github.com/robinrodricks/FluentFTP/wiki/Class-FtpFileNameRule)**  		| `names`	| Only transfer files of a certain name, or blacklist files of a certain name |
-| **[FtpFolderNameRule](https://github.com/robinrodricks/FluentFTP/wiki/Class-FtpFolderNameRule)**  	| `names`	| Only transfer folders of a certain name, or blacklist folders of a certain name |
-| **[FtpSizeRule](https://github.com/robinrodricks/FluentFTP/wiki/Class-FtpSizeRule)**  		| `ruleOperator, x, y`	| Only transfer files within a certain size, or blacklist files above/below a certain size |
-| **[FtpFileNameRegexRule](https://github.com/robinrodricks/FluentFTP/wiki/Class-FtpFileNameRegexRule)**  		| `regexPatterns`	| Only transfer files whose names match the given regular expression(s), or blacklist files that match |
-| **[FtpFolderNameRegexRule](https://github.com/robinrodricks/FluentFTP/wiki/Class-FtpFolderNameRegexRule)**  		| `regexPatterns`	| Only transfer folders whose names match the given regular expression(s), or blacklist folders that match |
+| **FtpFileExtensionRule**  	| `extensions`	| Only transfer files of a certain extension, or blacklist files of a certain extension.|
+| **FtpFileNameRule**  		| `names`	| Only transfer files of a certain name, or blacklist files of a certain name |
+| **FtpFolderNameRule**  	| `names`	| Only transfer folders of a certain name, or blacklist folders of a certain name |
+| **FtpSizeRule**  		| `ruleOperator, x, y`	| Only transfer files within a certain size, or blacklist files above/below a certain size |
+| **FtpFileNameRegexRule**  		| `regexPatterns`	| Only transfer files whose names match the given regular expression(s), or blacklist files that match |
+| **FtpFolderNameRegexRule**  		| `regexPatterns`	| Only transfer folders whose names match the given regular expression(s), or blacklist folders that match |
 
 
 ## How do I use rules to only download PDF files under 1 GB?

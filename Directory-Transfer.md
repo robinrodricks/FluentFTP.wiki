@@ -1,12 +1,12 @@
 ## API
 
-  - **[UploadDirectory](https://github.com/robinrodricks/FluentFTP/wiki/Class-FtpClient-UploadDirectory)**() - Uploads the specified directory onto the server. If any [rules](https://github.com/robinrodricks/FluentFTP/wiki/Rules#what-kinds-of-rules-are-supported-and-how-do-rules-work) are provided then we only upload the files and folders matching all the rules. Returns one [`FtpResult`](https://github.com/robinrodricks/FluentFTP/wiki/Class-FtpResult) per file or folder, containing its detailed transfer status. All exceptions during uploading are caught, and the exception is stored in the related `FtpResult` and uploading continues. Optionally [verifies the hash](https://github.com/robinrodricks/FluentFTP/wiki/File-Hashing#faq_verifyhash) of the files & retries transfer if hash mismatches. Provides detailed progress tracking and metrics via callbacks by sending an [`FtpProgress`](https://github.com/robinrodricks/FluentFTP/wiki/Class-FtpProgress) object.
+  - **UploadDirectory**() - Uploads the specified directory onto the server. If any [rules](https://github.com/robinrodricks/FluentFTP/wiki/Rules#what-kinds-of-rules-are-supported-and-how-do-rules-work) are provided then we only upload the files and folders matching all the rules. Returns one [`FtpResult` per file or folder, containing its detailed transfer status. All exceptions during uploading are caught, and the exception is stored in the related `FtpResult` and uploading continues. Optionally [verifies the hash](https://github.com/robinrodricks/FluentFTP/wiki/File-Hashing#faq_verifyhash) of the files & retries transfer if hash mismatches. Provides detailed progress tracking and metrics via callbacks by sending an `FtpProgress` object.
   
     - In *Mirror* mode, we will upload missing files, and delete any extra files from the server that are not present on disk. This is very useful when publishing an exact copy of a local folder onto an FTP server.
 	
 	- In *Update* mode, we will only upload missing files and preserve any extra files on the server. This is useful when you want to simply upload missing files to a server.
 
-  - **[DownloadDirectory](https://github.com/robinrodricks/FluentFTP/wiki/Class-FtpClient-DownloadDirectory)**() - Downloads the specified directory onto the local file system. If any [rules](https://github.com/robinrodricks/FluentFTP/wiki/Rules#what-kinds-of-rules-are-supported-and-how-do-rules-work) are provided then we only download the files and folders matching all the rules. Returns one [`FtpResult`](https://github.com/robinrodricks/FluentFTP/wiki/Class-FtpResult) per file or folder, containing its detailed transfer status. All exceptions during downloading are caught, and the exception is stored in the related `FtpResult` and downloading continues. Optionally [verifies the hash](https://github.com/robinrodricks/FluentFTP/wiki/File-Hashing#faq_verifyhash) of a file & retries transfer if hash mismatches. Provides detailed progress tracking and metrics via callbacks by sending an [`FtpProgress`](https://github.com/robinrodricks/FluentFTP/wiki/Class-FtpProgress) object.
+  - **DownloadDirectory**() - Downloads the specified directory onto the local file system. If any [rules](https://github.com/robinrodricks/FluentFTP/wiki/Rules#what-kinds-of-rules-are-supported-and-how-do-rules-work) are provided then we only download the files and folders matching all the rules. Returns one [`FtpResult` per file or folder, containing its detailed transfer status. All exceptions during downloading are caught, and the exception is stored in the related `FtpResult` and downloading continues. Optionally [verifies the hash](https://github.com/robinrodricks/FluentFTP/wiki/File-Hashing#faq_verifyhash) of a file & retries transfer if hash mismatches. Provides detailed progress tracking and metrics via callbacks by sending an `FtpProgress` object.
   
     - In *Mirror* mode, we will download missing files, and delete any extra files from disk that are not present on the server. This is very useful when creating an exact local backup of an FTP directory.
   
@@ -52,7 +52,7 @@
 
 ## How do I tell if some files failed to transfer?
 
-You can check the list of [`FtpResult`](https://github.com/robinrodricks/FluentFTP/wiki/Class-FtpResult) objects returned by the method. You can filter all the objects where `result.IsSuccess = false` and then you can read the `result.Exception` property to get the exact error that caused it to fail.
+You can check the list of `FtpResult` objects returned by the method. You can filter all the objects where `result.IsSuccess = false` and then you can read the `result.Exception` property to get the exact error that caused it to fail.
 
 - If any files already existed in the target and they were skipped, then the result object will have `result.IsSkipped = true` and `result.IsSuccess = true`.
 
@@ -68,7 +68,7 @@ See the [Rules](https://github.com/robinrodricks/FluentFTP/wiki/Rules) page for 
 
 ## How can I track the progress of folder transfers?
 
-See this [File Transfer FAQ](https://github.com/robinrodricks/FluentFTP/wiki/File-Transfer#faq_progress) for basic information on progress tracking. In addition to the basic properties you can access these properties in the [FtpProgress](https://github.com/robinrodricks/FluentFTP/wiki/Class-FtpProgress) object to find out which file is being transferred:
+See this [File Transfer FAQ](https://github.com/robinrodricks/FluentFTP/wiki/File-Transfer#faq_progress) for basic information on progress tracking. In addition to the basic properties you can access these properties in the FtpProgress object to find out which file is being transferred:
 
 - **LocalPath** - Stores the absolute local path of the the current file being transferred.
 
