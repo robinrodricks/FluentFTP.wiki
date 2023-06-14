@@ -1,5 +1,7 @@
 ﻿## API
 
+_**Tip:** For detailed documentation refer to the IntelliSense tips that appear when you call a given API method._
+
 *Working directory (relative paths are relative to this directory):*
 
   - **GetWorkingDirectory**() - Gets the full path of the current working directory.
