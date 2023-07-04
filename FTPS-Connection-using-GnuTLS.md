@@ -142,7 +142,7 @@ You need to have the GnuTLS library installed on your system, it is NOT packaged
 2. You can use the package manager of your distro to install libgnutls30 in the standard fashion, but in many cases it will not get you the required version (3.7.x+)
 3. You can get the source code and build the libraries from source 
 
-The `DllImport` process on Linux will find the package because will be in the library search path. No need to copy or move the lib to anywhere.
+The `DllImport` process on Linux will find the package because the files will be in the library search path. No need to copy or move the lib to anywhere.
 
 #### Debian 11 Bullseye
 
