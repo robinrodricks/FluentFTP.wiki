@@ -26,6 +26,8 @@ _**Tip:** For detailed documentation refer to the IntelliSense tips that appear 
 
   - **Config.LocalFileBufferSize** - Buffer size (in bytes) used for reading and writing files on the local file system. **Default:** 4096 (4 KB).
 
+  - **Config.LocalFileShareOption** - File sharing mode used for reading files during file upload. Change it if you have file-locking issues. **Default:** `FileShare.Read`
+
 ### To limit file transfer speed
   
   - **Config.UploadRateLimit** - Rate limit for uploads (in kbyte/s), honored by [high level API](#highlevel). **Default:** 0 (Unlimited).
@@ -38,7 +40,7 @@ _**Tip:** For detailed documentation refer to the IntelliSense tips that appear 
   
   - **Config.DownloadDataType** - Download files in ASCII or Binary mode? **Default:** `FtpDataType.Binary`.
 
-  - **DownloadZeroByteFiles** - If zero-byte files should be downloaded or not. **Default:** true.
+  - **Config.DownloadZeroByteFiles** - If zero-byte files should be downloaded or not. **Default:** true.
 
   - **Config.RetryAttempts** - Retry attempts allowed when a verification failure occurs during download or upload. **Default:** 1.
   
