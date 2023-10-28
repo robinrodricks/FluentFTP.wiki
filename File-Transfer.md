@@ -264,7 +264,8 @@ The return type between these 2 functions are fundamentally different for a very
   - [`FtpStatus`](https://github.com/robinrodricks/FluentFTP/blob/master/FluentFTP/Enums/FtpStatus.cs) is sufficient as a return type because we only need to indicate the type of success/failure
   - Throws exceptions for errors (important also as these exceptions are caught by higher-order functions like `DownloadFiles`)
   - `RemotePath` and `LocalPath` are already provided to it by the caller, so it does not need to return it
-  - `IsSkipped` is out of the question, as it has no mechanism for filtering files
+  - `IsSkipped` is already provided as a value in the enum `FtpStatus`
+  - `IsSkippedByRule` is out of the question, as it has no rule mechanism for filtering files
   - `IsFailed` is not required, just throws exceptions on failure
   - `Type` and `IsDownload` are irrelevant, you know it is a file being downloaded
 
@@ -272,7 +273,8 @@ The return type between these 2 functions are fundamentally different for a very
   - [`FtpStatus`](https://github.com/robinrodricks/FluentFTP/blob/master/FluentFTP/Enums/FtpStatus.cs) is NOT sufficient as a return type because we need to return multiple attributes per file, so we need to return a List of [`FtpResult`](https://github.com/robinrodricks/FluentFTP/blob/master/FluentFTP/Model/FtpResult.cs) instead.
   - Does NOT throws exceptions for errors because otherwise the entire function would abort. So instead just skip that one file if it fails.
   - `RemotePath` and `LocalPath` are NOT provided by the caller, but instead computed by the function, so it makes sense to return it back to the user
-  - `IsSkipped` is set when the file is filtered by rules
+  - `IsSkipped` is set when the file already exists so it does not need to re-transfer it
+  - `IsSkippedByRule` is set when the file is filtered by rules
   - `IsFailed` is required, because exceptions are not used to indicate a file was failed
   - `Type` is used to indicate if its a file/folder/link
 
