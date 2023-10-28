@@ -256,7 +256,7 @@ Here is the full list of codepages based on the charset you need:
 
 
 <a name="faq_returntype"></a>
-## Why does DownloadFile and DownloadFiles return a different data type?
+## Why do DownloadFile and DownloadFiles return different data types?
 
 The return type between these 2 functions are fundamentally different for a very simple reason. They both behave differently.
 
