@@ -252,3 +252,26 @@ Here is the full list of codepages based on the charset you need:
   - 1256 – English + Arabic
   - 1257 – English + Baltic
   - 1258 – English + Vietnamese
+
+
+
+<a name="faq_returntype"></a>
+## Why does `DownloadFile` and `DownloadFiles` return a different data type?
+
+The return type between these 2 functions are fundamentally different for a very simple reason. They both behave differently.
+
+- **DownloadFile**
+  - Throws exceptions for errors (important also as these exceptions are caught by higher-order functions like `DownloadFiles`)
+  - `RemotePath` and `LocalPath` are already provided to it by the caller, so it does not need to return it
+  - `IsSkipped` is out of the question, as it has no mechanism for filtering files
+  - `IsFailed` is not required, just throws exceptions on failure
+  - `Type` and `IsDownload` are irrelevant, you know it is a file being downloaded
+
+- **DownloadFiles**
+  - Does NOT throws exceptions for errors because otherwise the entire function would abort. So instead just skip that one file if it fails.
+  - `RemotePath` and `LocalPath` are NOT provided by the caller, but instead computed by the function, so it makes sense to return it back to the user
+  - `IsSkipped` is set when the file is filtered by rules
+  - `IsFailed` is required, because exceptions are not used to indicate a file was failed
+  - `Type` is used to indicate if its a file/folder/link
+
+Same reasoning applies to `UploadFile` and `UploadFiles`.
