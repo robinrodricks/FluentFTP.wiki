@@ -131,21 +131,21 @@ For .NET 2.0 users, pass an implementation of the `IProgress` class. The `Report
 <a name="faq_uploadbytes"></a>
 ## How can I upload data created on the fly?
 
-Use Upload() for uploading a `Stream` or `byte[]`.
+Use `Upload()` for uploading a `Stream` or `byte[]`.
 
 
 
 <a name="faq_downloadbytes"></a>
 ## How can I download data without saving it to disk?
 
-Use Download() for downloading to a `Stream` or `byte[]`.
+Use `Download()` for downloading to a `Stream` or `byte[]`.
 
 
 
 <a name="faq_resumedownload"></a>
 ## How can I resume downloading a file?
 
-Use DownloadFile() or DownloadFiles() with the `existsMode` set to `FtpLocalExists.Append`.
+Use `DownloadFile()` or `DownloadFiles()` with the `existsMode` set to `FtpLocalExists.Append`.
 
 ```cs
 // download only the missing part of the file
@@ -166,7 +166,7 @@ Other options are:
 <a name="faq_uploadmissing"></a>
 ## How can I resume uploading a file?
 
-Using the new UploadFile() API:
+Using the new `UploadFile()` API:
 ```cs
 // we compare the length of the offline file vs the online file,
 // and only write the missing part to the server
@@ -180,9 +180,9 @@ client.UploadFile("C:\bigfile.iso", "/htdocs/bigfile.iso", FtpRemoteExists.Resum
 
 Set the `UploadRateLimit` and `DownloadRateLimit` properties to control the speed of data transfer. Only honored by the [high-level API](#highlevel), for both the synchronous and async versions, such as:
 
-- Upload() / Download()
-- UploadFile() / DownloadFile()
-- UploadFiles() / DownloadFiles()
+- `UploadBytes()` / `DownloadBytes()`
+- `UploadFile()` / `DownloadFile()`
+- `UploadFiles()` / `DownloadFiles()`
 
 See this [post](https://github.com/robinrodricks/FluentFTP/pull/446#issuecomment-528769465) for more information on the recent improvements to throttling.
 
@@ -191,7 +191,7 @@ See this [post](https://github.com/robinrodricks/FluentFTP/pull/446#issuecomment
 <a name="faq_append"></a>
 ## How do I append to a file?
 
-Using the UploadFile() API to upload only the newly added part of the file (eg. for log files):
+Using the `UploadFile()` API to upload only the newly added part of the file (eg. for log files):
 ```cs
 // append data to an existing copy of the file
 File.AppendAllText(@"C:\readme.txt", "text to be appended" + Environment.NewLine);
@@ -200,13 +200,13 @@ File.AppendAllText(@"C:\readme.txt", "text to be appended" + Environment.NewLine
 client.UploadFile("C:\readme.txt", "/htdocs/readme.txt", FtpRemoteExists.Resume);
 ```
 
-Using the UploadFile() API to upload the given file to the end of the remote file:
+Using the `UploadFile()` API to upload the given file to the end of the remote file:
 ```cs
 // the entire readme.txt will be written to the end of the file on the serer
 client.UploadFile("C:\readme.txt", "/htdocs/readme.txt", FtpRemoteExists.AddToEnd);
 ```
 
-Using the stream-based OpenAppend() API:
+Using the stream-based `OpenAppend()` API:
 ```cs
 using (FtpClient conn = new FtpClient()) {
 	conn.Host = "localhost";
