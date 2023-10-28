@@ -281,3 +281,5 @@ The return type between these 2 functions are fundamentally different for a very
 Same reasoning applies to `UploadFile` and `UploadFiles`.
 
 We like minimizing complexity, therefore using a simpler return type `FtpStatus` is better in this case because the more complex `FtpResult` is not required.
+
+You can use the `FtpResult.ToStatus()` API to obtain a `FtpStatus` enum value and easily compare it against another enum value.
