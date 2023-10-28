@@ -261,6 +261,7 @@ Here is the full list of codepages based on the charset you need:
 The return type between these 2 functions are fundamentally different for a very simple reason. They both behave differently.
 
 - **DownloadFile**
+  - `FtpResult` is sufficient as a return type because we only need to indicate the type of success/failure
   - Throws exceptions for errors (important also as these exceptions are caught by higher-order functions like `DownloadFiles`)
   - `RemotePath` and `LocalPath` are already provided to it by the caller, so it does not need to return it
   - `IsSkipped` is out of the question, as it has no mechanism for filtering files
@@ -268,6 +269,7 @@ The return type between these 2 functions are fundamentally different for a very
   - `Type` and `IsDownload` are irrelevant, you know it is a file being downloaded
 
 - **DownloadFiles**
+  - `FtpResult` is NOT sufficient as a return type because we need more attributes per file, so we use a `List` of `FtpResult` instead.
   - Does NOT throws exceptions for errors because otherwise the entire function would abort. So instead just skip that one file if it fails.
   - `RemotePath` and `LocalPath` are NOT provided by the caller, but instead computed by the function, so it makes sense to return it back to the user
   - `IsSkipped` is set when the file is filtered by rules
