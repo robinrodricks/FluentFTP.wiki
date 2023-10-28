@@ -279,3 +279,5 @@ The return type between these 2 functions are fundamentally different for a very
   - `Type` is used to indicate if its a file/folder/link
 
 Same reasoning applies to `UploadFile` and `UploadFiles`.
+
+We like minimizing complexity, therefore using a simpler return type `FtpStatus` is better in this case because the more complex `FtpResult` is not required.
