@@ -13,7 +13,6 @@ Features that are hotly demanded and prioritized for future releases.
 
 #### Upload/Download
 
-- [DownloadFiles vs. DownloadFile discrepancy in return type/value](https://github.com/robinrodricks/FluentFTP/issues/1360)
 - [Upload() verification and multiple stream upload ](https://github.com/robinrodricks/FluentFTP/issues/433)
 - [Be able to upload multiple streams](https://github.com/robinrodricks/FluentFTP/issues/1228)
 - [How to get progress when uploading multiple files with UploadFiles?](https://github.com/robinrodricks/FluentFTP/issues/241)
