@@ -269,7 +269,7 @@ The return type between these 2 functions are fundamentally different for a very
   - `Type` and `IsDownload` are irrelevant, you know it is a file being downloaded
 
 - **DownloadFiles**
-  - [`FtpStatus`](https://github.com/robinrodricks/FluentFTP/blob/master/FluentFTP/Enums/FtpStatus.cs) is NOT sufficient as a return type because we need to return multiple attributes per file, so we need to return a [List of `FtpResult`](https://github.com/robinrodricks/FluentFTP/blob/master/FluentFTP/Enums/FtpResult.cs) instead.
+  - [`FtpStatus`](https://github.com/robinrodricks/FluentFTP/blob/master/FluentFTP/Enums/FtpStatus.cs) is NOT sufficient as a return type because we need to return multiple attributes per file, so we need to return a List of [`FtpResult`](https://github.com/robinrodricks/FluentFTP/blob/master/FluentFTP/Enums/FtpResult.cs) instead.
   - Does NOT throws exceptions for errors because otherwise the entire function would abort. So instead just skip that one file if it fails.
   - `RemotePath` and `LocalPath` are NOT provided by the caller, but instead computed by the function, so it makes sense to return it back to the user
   - `IsSkipped` is set when the file is filtered by rules
