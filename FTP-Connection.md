@@ -309,7 +309,7 @@ client.Credentials = new NetworkCredential("anonymous", "anonymous");
 
 If your client machine is Windows, then you can use `ConnectTimeout` and `DataConnectionConnectTimeout` to set a timeout value that is shorter than the default of your Windows OS.
 
-If you want to use higher values that than, you need to change the operating system settings. The default OS timeout for TCP connections is 21 seconds on Windows.
+If you want to use higher values than that, you need to change the operating system settings. The default OS timeout for TCP connections is 21 seconds on Windows.
 
 To increase this timeout you need to run the following PowerShell command in Admin mode:
 ```powershell
