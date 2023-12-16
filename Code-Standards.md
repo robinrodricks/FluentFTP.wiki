@@ -1,3 +1,7 @@
+## Code Style
+
+Code style is defined by an [editorconfig file](https://github.com/robinrodricks/FluentFTP/blob/master/.editorconfig). We are not accepting any major changes to that file. We use tabs and not spaces.
+
 ## Framework Targets
 
 Take care to use only official "Target Framework Monikers" to avoid symbol confusion:
