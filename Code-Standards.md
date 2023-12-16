@@ -1,3 +1,5 @@
+## Framework Targets
+
 Take care to use only official "Target Framework Monikers" to avoid symbol confusion:
 Some examples:
 
@@ -17,8 +19,10 @@ FluentFTP is (currently) compiled for these targets:
 
 `net6.0;net5.0;net472;net462;netstandard2.0;netstandard2.1`
 
+## Conditional Compilation Symbols
+
 In the code, preferably AVOID using the generic "NETFRAMEWORK", "NET", "NETSTANDARD"
-symbols
+symbols.
 
 Try to specify EXACTLY under which conditions conditional code will execute.
 If you do INSIST on using one of these generics, be aware that
