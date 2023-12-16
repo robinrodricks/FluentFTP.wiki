@@ -27,17 +27,15 @@ FluentFTP is (currently) compiled for these targets:
 
 ## Conditional Compilation Symbols
 
-In the code, preferably AVOID using the generic "NETFRAMEWORK", "NET", "NETSTANDARD"
-symbols.
+In the code, preferably AVOID using the generic `NETFRAMEWORK`, `NET`, `NETSTANDARD` symbols.
 
 Try to specify EXACTLY under which conditions conditional code will execute.
+
 If you do INSIST on using one of these generics, be aware that
-NETFRAMEWORK	would effectively mean	net462 or net472
-NET				would effectively mean	net5.0 or net6.0
-NETSTANDARD		would effectively mean	netstandard2.0 or netstandard2.1
-until the below targets are modified.
+- `NETFRAMEWORK` would effectively mean	`net462` or `net472`
+- `NET`	would effectively mean	`net5.0` or `net6.0`
+- `NETSTANDARD`	would effectively mean	`netstandard2.0` or `netstandard2.1`
 
-You may also use comparative symbols such as "NET5_0_OR_GREATER" etc.
+You may also use comparative symbols such as `NET5_0_OR_GREATER` etc.
 
-For a full rendering of available preprocessor symbols and their spelling,
-please refer to	"https://learn.microsoft.com/en-us/dotnet/standard/frameworks"
+For a full rendering of available preprocessor symbols and their spelling, see this [MS article](https://learn.microsoft.com/en-us/dotnet/standard/frameworks).
