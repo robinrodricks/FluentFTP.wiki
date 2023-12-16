@@ -41,7 +41,11 @@
 ### [Testing](/robinrodricks/FluentFTP/wiki/Automated-Testing)
 
 - [Automated Testing](/robinrodricks/FluentFTP/wiki/Automated-Testing)
+
+### [Contributing](/robinrodricks/FluentFTP/wiki/Contributing)
+
 - [Contributing](/robinrodricks/FluentFTP/wiki/Contributing)
+- [Code Standards](/robinrodricks/FluentFTP/wiki/Code-Standards)
 
 ### [API](/robinrodricks/FluentFTP/wiki/API)
 
