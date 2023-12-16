@@ -2,6 +2,8 @@
 
 Code style is defined by an [editorconfig file](https://github.com/robinrodricks/FluentFTP/blob/master/.editorconfig). We are not accepting any major changes to that file. We use tabs and not spaces.
 
+All PRs are expected to conform to the defined editorconfig code style.
+
 ## Framework Targets
 
 Take care to use only official "Target Framework Monikers" to avoid symbol confusion:
