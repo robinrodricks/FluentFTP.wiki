@@ -64,6 +64,8 @@
 
 - [Contributing](/robinrodricks/FluentFTP/wiki/Contributing) - FAQs on using Github and creating pull requests
 
+- [Code Standards](/robinrodricks/FluentFTP/wiki/Code-Standards) - Standards to be followed while making contributions
+
 - [Future Plans](/robinrodricks/FluentFTP/wiki/Future-Plans) - Important features that are planned for future releases
 
 - [Notes](/robinrodricks/FluentFTP/blob/master/NOTES.md) - Old notes and info
