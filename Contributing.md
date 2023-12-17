@@ -29,7 +29,7 @@ First you must "fork" FluentFTP, then make changes on your local version, then s
 3. All automated tests must pass (unit & integration)
 4. Follows C# best practices and industry conventions
 5. Clean and structured code
-6. Follows FluentFTP conventions in regard to source code organization structure and naming scheme
+6. [Follows FluentFTP conventions](/robinrodricks/FluentFTP/wiki/Code-Standards) in regard to source code organization structure and naming scheme
 7. Only API methods usable by end users must be `public`, everything else must be `private` or `internal` 
 8. Important or complicated sections must be commented
 9. Add references to FluentFTP issue tickets where possible to show which issue was catered to
