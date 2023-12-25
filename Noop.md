@@ -8,7 +8,15 @@ All credits for the development and testing of our excellent NOOP support go to 
 
 ## Settings
 
-  - **Config.NoopInterval** - Time to wait (in milliseconds) between sending NOOP commands to keep the control socket alive during long file transfers. Setting this interval too low will have a negative impact on performance. Setting this interval to 0 disables NOOP commands altogether. Increase this setting if you are getting timeouts during file transfers. See FAQ entry below for suggested values. **Default:** 0 (Disabled). Do not set this to be less than 15 seconds.
+  - **Config.Noop** - Install the NOOP Daemon whenever an FTP connection is established, which ensures that NOOPs are sent at regular intervals. This is the master switch for all NOOP functionality.
+
+  - **Config.NoopInterval** - Time to wait (in milliseconds) between sending NOOP commands to keep the control socket alive during long file transfers. Setting this interval too low will have a negative impact on performance. Setting this interval to 0 disables NOOP commands altogether. Increase this setting if you are getting timeouts during file transfers. **Default:** 3 minutes, which catches the typical 5 minute timeout by FTP servers. **Warning:** Do not set this to be less than 15 seconds. setting this to zero will cause Noops not to be issued at all.
+
+  - **Config.NoopInactiveCommands** - These commands are to be used when the dataconnection is not active (no transfer is taking place).
+
+  - **Config.NoopActiveCommands** - These commands are to be used when the dataconnection is active (a transfer is taking place).
+
+  - **Config.NoopTestConnectivity** - Each and every command issued by FluentFTP to be preceded by a discrete "NOOP" command to test the connectivity first. This will allow your application to react better in cases of sudden connection failure. Set this to true if you want to make sure beforehand that commands are going to fail due to a connection that has suddenly dropped.  This can incur some control connection overhead and does not alleviate inactivity timeouts, it just helps to identify connectivity issues early on. 
 
 
 ## What is the current status of NOOP support?
@@ -48,11 +56,15 @@ Other servers: Currently **Unknown**.
 
 See the [full issue](https://github.com/robinrodricks/FluentFTP/issues/823) for more info.
 
+
+
 ## If NOOP handling fails, what does it result in?
 
 The incorrect handling of `200...` responses to the NOOP command will typically cause the **next** command **after** the file transfer command to fail. The `RETR` or `STOR` command that was using the NOOP commands to keep it alive will typically end successfully.
 
 As a workaround, you can disconnect the session after the file transfer and reconnect to continue.
+
+
 
 ## Why do we need to send NOOP commands?
 
@@ -69,6 +81,7 @@ Last but not least, we see different behaviour on the client side, depending on 
 References:
 1. [NOOP handling of different servers](https://lists.apache.org/thread/xzpclw1015qncvczt8hg3nom2p5vtcf5)
 2. [Keep Alive Techniques in general (proftpd)](http://www.proftpd.org/docs/howto/KeepAlives.html) (here, read the section on FTP Keep Alive in detail).
+
 
 
 ## How do I set the NoopInterval property?
@@ -88,6 +101,16 @@ Suggested usage for `NoopInterval` (in milliseconds) from past experience;
 References:
 
 1. [Original author comments from the PR that implemented Noop](https://github.com/robinrodricks/FluentFTP/pull/504)
+
+
+## When are NOOP commands internally sent?
+
+NOOP commands are sent on the FTP control connection when:
+
+1. The data connection is idle and the last command to be issued to the control connection is more than `NoopInterval` milliseconds ago. The Noop command to be issued is taken randomly from the list defined in `NoopInactiveCommands`. A reply is awaited and checked for success. Failures (such as due to a lost connection / timeout) will cause a reconnect on the next real command
+
+2. The data connection is active and transferring data and the last command to be issued to the control connection is more than `NoopInterval` milliseconds ago. The Noop command to be issued is taken randomly from the list defined in `NoopActiveCommands`. A reply is not awaited and all Noop commands issued during the transfer period will be collected at the end of the transfer.
+
 
 ## Why do I see many NOOP commands in sequence?
 
