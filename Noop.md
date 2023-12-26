@@ -252,24 +252,3 @@ Most other FTP servers error (RETR data socket closed by client)
 ```
 426,200,200,200,200 (no race condition possible)
 ```
-### Conclusion
-This text is taken from another project, but in FluentFTP we have a similar implementation, so it is left here for posterity.
-```
-If we consume NOOP responses during the transmission, most of the time completePendingCommand() consumes the right response:
-If a server does not support asynchronous NOOPs, then completePendingCommand() consumes the status and cleanUp() consumes all NOOP responses.
-If a server supports asynchronous NOOPs, then all NOOP replies are consumed before completePendingCommand() is called.
-(Except for BulletProof STOR, that forgets to send 226, so completePendingCommand() fails with SocketTimeoutException)
-
-In case of a race condition (for asyncronous servers):
-If transmission succeeds, completePendingCommand() consumes either 226 or "200 NOOP command successful." and return true in either case.
-If transmission fails, Util.copyStream() may throw something. If it doesn't, completePendingCommand() consumes "200 NOOP command successful." and returns false positive.
-This can happen if last data block was sent by client, but never received by server.
-
-If we delay consuming NOOP responses from asynchronous servers, completePendingCommand() always consumes the first NOOP response.
-In case of Pure-FTPd, it is "500 Unknown command", so the method returns false negative.
-For other asynchronous servers it is "200 NOOP command successful." and a possible 426 status is eaten by cleanUp(), so the method returns false positive.
-
-On the other hand, completePendingCommand() won't throw SocketTimeoutException for BulletProof STOR and besides, for servers that don't support async NOOPs we don't have to wait in __noop()
-
-I think that what we need to do is to collect (#NOOPs + 1) responses at the end with a read timeout 10s, filter out 500 and 200 and the remaining status will be 226 or an error status.
-```
