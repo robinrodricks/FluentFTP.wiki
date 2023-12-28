@@ -10,13 +10,13 @@ All credits for the development and testing of our excellent NOOP support go to 
 
   - **Config.Noop** - Install the NOOP Daemon whenever an FTP connection is established, which ensures that NOOPs are sent at regular intervals. This is the master switch for all NOOP functionality.
 
-  - **Config.NoopInterval** - Time to wait (in milliseconds) between sending NOOP commands to keep the control socket alive during long file transfers. Setting this interval too low will have a negative impact on performance. Setting this interval to 0 disables NOOP commands altogether. Increase this setting if you are getting timeouts during file transfers. **Default:** 3 minutes, which catches the typical 5 minute timeout by FTP servers. **Warning:** Do not set this to be less than 15 seconds. setting this to zero will cause Noops not to be issued at all.
+  - **Config.NoopInterval** - Time to wait (in milliseconds) between sending NOOP commands to keep the control socket alive during long file transfers and command idle times. Setting this interval too low will have a (slightly) negative impact on performance. Use this setting if you are getting dropped control connections during file transfers. **Default:** 3 minutes, which catches the typical 5 minute timeout by FTP servers. Setting this to zero will cause NOOPs not to be issued. You can change this setting on the fly repeatedly during your FTP session. **Warning:** Do not set this to  values under 15 seconds.
 
   - **Config.NoopInactiveCommands** - These commands are to be used when the dataconnection is not active (no transfer is taking place).
 
-  - **Config.NoopActiveCommands** - These commands are to be used when the dataconnection is active (a transfer is taking place).
+  - **Config.NoopActiveCommands** - These commands are to be used when the dataconnection is active (a transfer is taking place). It is strongly recommended to only use "NOOP" in this situation.
 
-  - **Config.NoopTestConnectivity** - Each and every command issued by FluentFTP to be preceded by a discrete "NOOP" command to test the connectivity first. This will allow your application to react better in cases of sudden connection failure. Set this to true if you want to make sure beforehand that commands are going to fail due to a connection that has suddenly dropped.  This can incur some control connection overhead and does not alleviate inactivity timeouts, it just helps to identify connectivity issues early on. 
+  - **Config.NoopTestConnectivity** - Cause each and every command issued by FluentFTP to be preceded by a discrete "NOOP" command to test the connectivity first. This will allow your application to react better in cases of a sudden connection failure. Set this to true if you want to make sure beforehand that commands are going to fail due to a connection that has suddenly dropped.  This can incur some control connection overhead and does not alleviate inactivity timeouts, it just helps to identify connectivity issues early on. Using this **in conjunction with** Config.NoopInterval further improves recovery from connection problems.
 
 
 ## What is the current status of NOOP support?
@@ -107,9 +107,9 @@ References:
 
 NOOP commands are sent on the FTP control connection when:
 
-1. The data connection is idle and the last command to be issued to the control connection is more than `NoopInterval` milliseconds ago. The Noop command to be issued is taken randomly from the list defined in `NoopInactiveCommands`. A reply is awaited and checked for success. Failures (such as due to a lost connection / timeout) will cause a reconnect on the next real command
+1. The data connection is idle and the last command to be issued to the control connection is more than `NoopInterval` milliseconds ago. The Noop command to be issued is taken randomly from the list defined in `NoopInactiveCommands`. A reply is awaited and checked for success. Failures (such as due to a lost connection / timeout) will cause a reconnect on the next real command - but not in all cases. Use NoopTestConnectivity for additional safety.
 
-2. The data connection is active and transferring data and the last command to be issued to the control connection is more than `NoopInterval` milliseconds ago. The Noop command to be issued is taken randomly from the list defined in `NoopActiveCommands`. A reply is not awaited and all Noop commands issued during the transfer period will be collected at the end of the transfer.
+2. The data connection is active and transferring data and the last command to be issued to the control connection is more than `NoopInterval` milliseconds ago. The Noop command to be issued is taken randomly from the list defined in `NoopActiveCommands` (preferably only "NOOP"). A reply is not awaited and all Noop commands issued during the transfer period will be collected at the end of the transfer and investigated.
 
 
 ## Why do I see many NOOP commands in sequence?
