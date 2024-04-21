@@ -1,3 +1,5 @@
+## Warning: This page is manually maintained and may be a bit out of date!
+
 ### Connection settings
 
 - FtpDataConnectionType
