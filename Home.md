@@ -58,6 +58,8 @@
 
 - [FTP Support Table](/robinrodricks/FluentFTP/wiki/FTP-Support) - The FTP commands supported by FluentFTP
 
+- [Logging](/robinrodricks/FluentFTP/wiki/Logging) - Logging for debugging or production use
+
 ### 4. Testing and contributing
 
 - [Automated Testing](/robinrodricks/FluentFTP/wiki/Automated-Testing) - How to run the automated test suite and supported servers
@@ -68,7 +70,7 @@
 
 - [Future Plans](/robinrodricks/FluentFTP/wiki/Future-Plans) - Important features that are planned for future releases
 
-- [Notes](/robinrodricks/FluentFTP/blob/master/NOTES.md) - Old notes and info
+- [Performance](/robinrodricks/FluentFTP/wiki/Performance) - Optimizing for maximum file transfer speed.
 
 ### 5. API documentation
 
