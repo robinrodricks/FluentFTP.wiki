@@ -60,6 +60,8 @@
 
 - [Logging](/robinrodricks/FluentFTP/wiki/Logging) - Logging for debugging or production use
 
+- [Performance](/robinrodricks/FluentFTP/wiki/Performance) - Optimizing for maximum file transfer speed.
+
 ### 4. Testing and contributing
 
 - [Automated Testing](/robinrodricks/FluentFTP/wiki/Automated-Testing) - How to run the automated test suite and supported servers
@@ -69,8 +71,6 @@
 - [Code Standards](/robinrodricks/FluentFTP/wiki/Code-Standards) - Standards to be followed while making contributions
 
 - [Future Plans](/robinrodricks/FluentFTP/wiki/Future-Plans) - Important features that are planned for future releases
-
-- [Performance](/robinrodricks/FluentFTP/wiki/Performance) - Optimizing for maximum file transfer speed.
 
 ### 5. API documentation
 
