@@ -1,4 +1,4 @@
-## Performance Comparison
+## File Transfer Speed
 
 Currently, the synchronous `FtpClient` is much faster than the async `AsyncFtpClient`.
 
