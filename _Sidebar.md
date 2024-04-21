@@ -37,6 +37,7 @@
 - [Logging](/robinrodricks/FluentFTP/wiki/Logging)
 - [Timeouts](/robinrodricks/FluentFTP/wiki/Timeouts)
 - [FTP Support Table](/robinrodricks/FluentFTP/wiki/FTP-Support)
+- [Performance](/robinrodricks/FluentFTP/wiki/Performance)
 
 ### [Testing](/robinrodricks/FluentFTP/wiki/Automated-Testing)
 
