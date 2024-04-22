@@ -1,16 +1,56 @@
 ## File Transfer Speed
 
-Currently, the synchronous `FtpClient` is much faster than the async `AsyncFtpClient`.
+FTP(S) was designed to have virtually **no protocol overhead** on the data transfer itself. No overhead, that is, other than that imposed by Ethernet (or whatever transport you are using), as well as IP and TCP.
 
-As a sample we will download a 1.07 GB file inside a 1Gbps local ethernet network:
+Replace Ethernet by WiFi, for example, and you will be very surprised to see quite severe degradation, but this will **not be** due to any "_flaws_" in the actual FTP(S) protocol. Even the (CPU bound) calculations needed for encryption/decryption are so fast on modern CPUs that the main potential bottlenecks are to be found elsewhere.
 
-### FtpClient
+Note: Some of the aspects of FTPS are heavily dependant on:
 
-- Download speed was **104.1 MB/s**
-- Download duration was 2.73 hours
-- This speed is close to the theoretical max.
+1. Network speed/latency
 
-### AsyncFtpClient
+While the influence of network transfer speed is a major factor in the performance of large data transfers, the transfer of very many small files will profit also from overall network latency and round-trip times, as the command-response sequences on the control connection become a bottleneck.
 
-- Download speed was **20.5 MB/s**
-- Download duration was 13.88 hours
+2. Server CPU / IO performance
+
+The server must of course be able to supply or ingest data fast enough fully utilize the available network resources.
+
+3. Client CPU / IO performance
+
+The client must also not be hampered by a slow or busy CPU whilst the IO performance will seriously slow down transfers.
+
+### Here is a set of transfers to show typical performance in good conditions:
+
+* Network transfer rate: 1Gb/s
+* Server side CPU is one core of a Core I9-10900K writing to / reading from a 1500MB/s SSD.
+* Client side, unless otherwise stated is Windows 10, Core I9-13900K client side, writing to / reading from a 1500MB/s SSD.
+* Server is proFTPd on Debian 11.
+* Downloading a 1GB file filled with random bytes.
+* Winforms or Console Application using FluentFTP V50+
+* SslStream (Performance of FluentFTP.GnuTLS was equivalent in all cases)
+* All supported .NET versions
+
+Note: Theoretical maximum transfer rate on a 1Gb/s ethernet connection, taking all ethernet frame headers into account would be 118MB/s (even 123MB/s using jumbo frames = 99% of 1Gb/s). Now take into account IP / TCP headers, which can be minimised by avoiding fragmentation, using jumbo packets, avoiding resends, delaying ACKs and other measures. This can be estimated at about 2.8% of the available bandwidth, so we arrive at a speed of about 114MB/s.
+
+### FtpClient (WinForms)
+* Download speed was about 111 MB/s
+* Download duration was about 9.01 seconds
+* This speed is close to the theoretical max.
+### AsyncFtpClient (WinForms)
+* Download speed was about 111 MB/s
+* Download duration was about 9.01 seconds
+* This speed is close to the theoretical max.
+### FtpClient (Console Application)
+* Download speed was about 111 MB/s
+* Download duration was about 9.01 seconds
+* This speed is close to the theoretical max.
+### AsyncFtpClient (Console Application), Core I7-6700HQ client side)
+* Download speed was about 20 MB/s
+* Download duration was about 50 seconds
+### AsyncFtpClient (Console Application, Core I9-13900K client side)
+* Download speed was about  70 MB/s
+* Download duration was about 50 seconds
+
+### Researching and testing to explain the bad transfer rates on **Console Application**:
+1. The transfer speed was **heavily** dependant on client side CPU performance. This was a clue.
+2. The tests were run Visual Studio in "Debug" configuration. Once the tests were built and run in "Release" configuration, the transfers speeds were completely normal.
+Something about Console Applications and Async code causes severe performance degradation.
