@@ -33,11 +33,15 @@ Note: Theoretical maximum transfer rate on a 1Gb/s ethernet connection, taking a
 
 ### FtpClient (WinForms)
 * Download speed was about 111 MB/s
-* Download duration was about 9.01 seconds
+* Download duration was about 9 seconds
 * This speed is close to the theoretical max.
-### AsyncFtpClient (WinForms)
+### AsyncFtpClient (WinForms, Core I9-13900K client side)
 * Download speed was about 111 MB/s
-* Download duration was about 9.01 seconds
+* Download duration was about 9 seconds
+* This speed is close to the theoretical max.
+### AsyncFtpClient (WinForms, Core I7-6700HQ client side)
+* Download speed was about 73 MB/s
+* Download duration was about 14 seconds
 * This speed is close to the theoretical max.
 ### FtpClient (Console Application)
 * Download speed was about 111 MB/s
@@ -50,7 +54,6 @@ Note: Theoretical maximum transfer rate on a 1Gb/s ethernet connection, taking a
 * Download speed was about  70 MB/s
 * Download duration was about 50 seconds
 
-### Researching and testing to explain the bad transfer rates on **Console Application**:
-1. The transfer speed was **heavily** dependant on client side CPU performance. This was a clue.
-2. The tests were run Visual Studio in "Debug" configuration. Once the tests were built and run in "Release" configuration, the transfers speeds were completely normal.
-Something about Console Applications and Async code causes severe performance degradation.
+### Researching and testing to explain the bad transfer rates on **Async** and also **Console Application**:
+1. The transfer speed was **heavily** dependant on client side CPU performance. Async state machine handling **does** incur some CPU overhead that can be visible on less powerful clients.
+2. The tests were run Visual Studio in "Debug" configuration. Once the tests were built and run in "Release" configuration, the transfers speeds were significantly improved - probably due to optimisation being disabled in Debug builds.
