@@ -56,4 +56,4 @@ Note: Theoretical maximum transfer rate on a 1Gb/s ethernet connection, taking a
 
 ### Researching and testing to explain the bad transfer rates on **Async** and also **Console Application**:
 1. The transfer speed was **heavily** dependant on client side CPU performance. Async state machine handling **does** incur some CPU overhead that can be visible on less powerful clients.
-2. The tests were run Visual Studio in "Debug" configuration. Once the tests were built and run in "Release" configuration, the transfers speeds were significantly improved - probably due to optimisation being disabled in Debug builds.
+2. The tests were run in Visual Studio in "Debug" configuration. Once the tests were built and run in "Release" configuration, the transfers speeds were significantly improved - probably due to optimisation being disabled in Debug builds.
