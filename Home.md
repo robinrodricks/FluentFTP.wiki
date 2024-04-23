@@ -17,7 +17,7 @@
 
 - [Custom Commands](/robinrodricks/FluentFTP/wiki/Custom-Commands) - How to send custom server-specific FTP commands.
 
-- [v40 Migration Guide](https://github.com/robinrodricks/FluentFTP/wiki/v40-Migration-Guide) - Migrating from v39 and older to v40+.
+- [v40 Migration Guide](https://github.com/robinrodricks/FluentFTP/wiki/v40-Migration-Guide) - Migrating from FluentFTP v39 and older to v40+.
 
 ### 2. Perform FTP commands
 
