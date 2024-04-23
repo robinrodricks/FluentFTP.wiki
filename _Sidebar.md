@@ -1,15 +1,15 @@
-### [Project](/robinrodricks/FluentFTP/wiki)
+### Project
 
   - [v40 Migration Guide](https://github.com/robinrodricks/FluentFTP/wiki/v40-Migration-Guide)
   - [Future Plans](https://github.com/robinrodricks/FluentFTP/wiki/Future-Plans)
 
-### [Examples](/robinrodricks/FluentFTP/wiki/Examples)
+### Examples
 
   - [C# Quick Start](/robinrodricks/FluentFTP/wiki/Quick-Start-Example)
   - [C# Examples](/robinrodricks/FluentFTP/tree/master/FluentFTP.CSharpExamples)
   - [VB.NET Examples](/robinrodricks/FluentFTP/tree/master/FluentFTP.VBExamples)
 
-### [Connection](/robinrodricks/FluentFTP/wiki)
+### Connection
 
 - [Auto Connection](/robinrodricks/FluentFTP/wiki/Automatic-Connection)
 - [Auto Reconnection](/robinrodricks/FluentFTP/wiki/Automatic-Reconnection)
@@ -19,7 +19,7 @@
 - [Custom Servers](/robinrodricks/FluentFTP/wiki/Custom-Servers)
 - [Custom Commands](/robinrodricks/FluentFTP/wiki/Custom-Commands)
 
-### [Features](/robinrodricks/FluentFTP/wiki)
+### Features
 
 - [Server Information](/robinrodricks/FluentFTP/wiki/Server-Information)
 - [Directory Listing](/robinrodricks/FluentFTP/wiki/Directory-Listing)
@@ -35,23 +35,25 @@
 - [Path Utilities](/robinrodricks/FluentFTP/wiki/Path-Utilities)
 - [Noop](/robinrodricks/FluentFTP/wiki/Noop)
 
-### [Troubleshooting](/robinrodricks/FluentFTP/wiki/Troubleshooting)
+### Troubleshooting
 
 - [Logging](/robinrodricks/FluentFTP/wiki/Logging)
 - [Performance](/robinrodricks/FluentFTP/wiki/Performance)
 - [Timeouts](/robinrodricks/FluentFTP/wiki/Timeouts)
 - [FTP Support Table](/robinrodricks/FluentFTP/wiki/FTP-Support)
+- [Troubleshooting](/robinrodricks/FluentFTP/wiki/Troubleshooting)
+- [Common questions](/robinrodricks/FluentFTP/issues?q=label%3Afaq+is%3Aclosed)
 
-### [Testing](/robinrodricks/FluentFTP/wiki/Automated-Testing)
+### Testing
 
 - [Automated Testing](/robinrodricks/FluentFTP/wiki/Automated-Testing)
 
-### [Contributing](/robinrodricks/FluentFTP/wiki/Contributing)
+### Contributing
 
 - [Contributing](/robinrodricks/FluentFTP/wiki/Contributing)
 - [Code Standards](/robinrodricks/FluentFTP/wiki/Code-Standards)
 
-### [API](/robinrodricks/FluentFTP/wiki/API)
+### API
 
 - [Classes](/robinrodricks/FluentFTP/wiki/Classes)
 - [Enums](/robinrodricks/FluentFTP/wiki/Enums)
