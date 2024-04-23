@@ -46,12 +46,12 @@ The client must also not be hampered by a slow or busy CPU whilst the IO perform
 
 #### 4. .NET Version
 
-The newer the version of .NET that you target, the better you results will be. The differences in CPU usage between older .NET Framework version and .NET 6, for example, can be **significant**, especially when using async methods. Your file transfer can easily become CPU bound and thus your transfer times will scale to your CPU and not your network.
+The newer the version of .NET that you target, the better your results will be. The differences in CPU usage between older .NET Framework versions and .NET 6, for example, can be **very significant**, especially when using async methods. Your file transfer can easily become CPU bound and thus your transfer times will scale to your CPU and not your network.
 
 
-## Does FTP slow down file transfer?
+## Is FTP a slow file transfer protocol?
 
-No, FTP(S) was designed to have virtually no protocol overhead on the data transfer itself. No overhead, that is, other than that imposed by Ethernet, as well as IP and TCP.
+No, FTP(S) was designed to have virtually no protocol overhead on the data transfer itself. No overhead, that is, other than that imposed by Ethernet, as well as IP and TCP. You can't get much better than that.
 
 
 ## What is the theoretical maximum file transfer speed?
