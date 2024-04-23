@@ -15,9 +15,9 @@ The following table shows the typical transfer speeds on various different Clien
 | FluentFTP Class   | Application | Download speed | Upload speed      |
 | ---------------   | ----------- | -------------- | ----------------- |
 | `FtpClient`       | WinForms    | 111 MB/sec     | 80 MB/sec         |
-| `AsyncFtpClient`  | WinForms    | 70 MB/sec      | 80 MB/sec         |
-| `FtpClient`       | Console     | 111 MB/sec     | 90 MB/sec         |
-| `AsyncFtpClient`  | Console     | 90 MB/sec      | 80 MB/sec         |
+| `AsyncFtpClient`  | WinForms    | 80 MB/sec      | 80 MB/sec         |
+| `FtpClient`       | Console     | 111 MB/sec     | 80 MB/sec         |
+| `AsyncFtpClient`  | Console     | 60 MB/sec      | 80 MB/sec         |
 
 ### Test conditions
 These are the test conditions that were used to measure the file transfer speed.
