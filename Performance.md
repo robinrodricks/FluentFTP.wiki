@@ -1,3 +1,28 @@
+## What are the typical file transfer speeds I can expect?
+
+### Test results
+
+| FluentFTP Class | Application | Download speed | Download duration | Client CPU     |
+| --------------- | ----------- | -------------- | ----------------- | -------------- |
+| FtpClient       | WinForms    | 111 MB/sec     | 9 seconds         |                |
+| AsyncFtpClient  | WinForms    | 111 MB/sec     | 9 seconds         | Core I9-13900K |
+| AsyncFtpClient  | WinForms    | 73 MB/sec      | 14 seconds        | Core I7-6700HQ |
+| FtpClient       | Console     | 111 MB/sec     | 9.01 seconds      |                |
+| AsyncFtpClient  | Console     | 20 MB/sec      | 50 seconds        | Core I7-6700HQ |
+| AsyncFtpClient  | Console     | 70 MB/sec      | 50 seconds        | Core I9-13900K |
+
+### Test conditions
+These are the test conditions that were used to measure the file transfer speed.
+* Network transfer rate: 1Gb/s
+* Server side CPU is one core of a Core I9-10900K writing to / reading from a 1500MB/s SSD.
+* Client side, unless otherwise stated is Windows 10, Core I9-13900K client side, writing to / reading from a 1500MB/s SSD.
+* Server is proFTPd on Debian 11.
+* Downloading a 1GB file filled with random bytes.
+* Winforms or Console Application using FluentFTP V50+
+* SslStream (Performance of FluentFTP.GnuTLS was equivalent in all cases)
+* All supported .NET versions
+
+
 ## What aspects influence FTP file transfer speed?
 
 #### 1. Network speed/latency
@@ -33,47 +58,6 @@ Theoretical maximum transfer rate on a 1Gb/s ethernet connection, taking all eth
 
 Now take into account IP / TCP headers, which can be minimised by avoiding fragmentation, using jumbo packets, avoiding resends, delaying ACKs and other measures. This can be estimated at about 2.8% of the available bandwidth, so we arrive at a speed of about **114MB/sec.**
 
-
-## What are the typical file transfer speeds I can expect?
-
-### Test conditions
-These are the test conditions that were used to measure the file transfer speed.
-* Network transfer rate: 1Gb/s
-* Server side CPU is one core of a Core I9-10900K writing to / reading from a 1500MB/s SSD.
-* Client side, unless otherwise stated is Windows 10, Core I9-13900K client side, writing to / reading from a 1500MB/s SSD.
-* Server is proFTPd on Debian 11.
-* Downloading a 1GB file filled with random bytes.
-* Winforms or Console Application using FluentFTP V50+
-* SslStream (Performance of FluentFTP.GnuTLS was equivalent in all cases)
-* All supported .NET versions
-
-### FtpClient (WinForms)
-* Download speed was about 111 MB/s
-* Download duration was about 9 seconds
-* This speed is close to the theoretical max.
-
-### AsyncFtpClient (WinForms, Core I9-13900K client side)
-* Download speed was about 111 MB/s
-* Download duration was about 9 seconds
-* This speed is close to the theoretical max.
-
-### AsyncFtpClient (WinForms, Core I7-6700HQ client side)
-* Download speed was about 73 MB/s
-* Download duration was about 14 seconds
-* This speed is close to the theoretical max.
-
-### FtpClient (Console Application)
-* Download speed was about 111 MB/s
-* Download duration was about 9.01 seconds
-* This speed is close to the theoretical max.
-
-### AsyncFtpClient (Console Application), Core I7-6700HQ client side)
-* Download speed was about 20 MB/s
-* Download duration was about 50 seconds
-
-### AsyncFtpClient (Console Application, Core I9-13900K client side)
-* Download speed was about  70 MB/s
-* Download duration was about 50 seconds
 
 
 ## Why do Async and Console apps show poor file transfer speeds?
