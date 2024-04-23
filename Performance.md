@@ -14,10 +14,10 @@ The following table shows the typical transfer speeds on various different Clien
 ### Client CPU: Core I7-6700HQ
 | FluentFTP Class   | Application | Download speed | Upload speed      |
 | ---------------   | ----------- | -------------- | ----------------- |
-| `FtpClient`       | WinForms    |                |                   |
-| `AsyncFtpClient`  | WinForms    |                |                   |
-| `FtpClient`       | Console     |                |                   |
-| `AsyncFtpClient`  | Console     |                |                   |
+| `FtpClient`       | WinForms    | 111 MB/sec     | 80 MB/sec         |
+| `AsyncFtpClient`  | WinForms    | 70 MB/sec      | 80 MB/sec         |
+| `FtpClient`       | Console     | 111 MB/sec     | 90 MB/sec         |
+| `AsyncFtpClient`  | Console     | 90 MB/sec      | 80 MB/sec         |
 
 ### Test conditions
 These are the test conditions that were used to measure the file transfer speed.
@@ -43,6 +43,10 @@ The server must of course be able to supply or ingest data fast enough fully uti
 #### 3. Client CPU / IO performance
 
 The client must also not be hampered by a slow or busy CPU whilst the IO performance will seriously slow down transfers.
+
+#### 4. .NET Version
+
+The newer the version of .NET that you target, the better you results will be. The differences in CPU usage between older .NET Framework version and .NET 6, for example, can be **significant**, especially when using async methods. Your file transfer can easily become CPU bound and thus your transfer times will scale to your CPU and not your network.
 
 
 ## Does FTP slow down file transfer?
