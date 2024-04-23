@@ -4,14 +4,20 @@
 
 The following table shows the typical transfer speeds on various different .NET frameworks and CPUs, using both sync and async FTP clients.
 
-| FluentFTP Class   | Application | Download speed | Download duration | Client CPU     |
-| ---------------   | ----------- | -------------- | ----------------- | -------------- |
-| `FtpClient`       | WinForms    | 111 MB/sec     | 9 seconds         |                |
-| `AsyncFtpClient`  | WinForms    | 111 MB/sec     | 9 seconds         | Core I9-13900K |
-| `AsyncFtpClient`  | WinForms    | 73 MB/sec      | 14 seconds        | Core I7-6700HQ |
-| `FtpClient`       | Console     | 111 MB/sec     | 9.01 seconds      |                |
-| `AsyncFtpClient`  | Console     | 20 MB/sec      | 50 seconds        | Core I7-6700HQ |
-| `AsyncFtpClient`  | Console     | 70 MB/sec      | 50 seconds        | Core I9-13900K |
+### Client CPU: Core I9-13900K
+| FluentFTP Class   | Application | Download speed | Upload speed      |
+| ---------------   | ----------- | -------------- | ----------------- |
+| `FtpClient`       | WinForms    | 111 MB/sec     | 80 MB/sec         |
+| `AsyncFtpClient`  | WinForms    | 111 MB/sec     | 80 MB/sec         |
+| `FtpClient`       | Console     | 111 MB/sec     | 80 MB/sec         |
+| `AsyncFtpClient`  | Console     | 60 MB/sec      | 80 MB/sec         |
+### Client CPU: Core I7-6700HQ
+| FluentFTP Class   | Application | Download speed | Upload speed      |
+| ---------------   | ----------- | -------------- | ----------------- |
+| `FtpClient`       | WinForms    |                |                   |
+| `AsyncFtpClient`  | WinForms    |                |                   |
+| `FtpClient`       | Console     |                |                   |
+| `AsyncFtpClient`  | Console     |                |                   |
 
 ### Test conditions
 These are the test conditions that were used to measure the file transfer speed.
@@ -45,15 +51,6 @@ The client must also not be hampered by a slow or busy CPU whilst the IO perform
 No, FTP(S) was designed to have virtually no protocol overhead on the data transfer itself. No overhead, that is, other than that imposed by Ethernet, as well as IP and TCP.
 
 
-## Which transport should be used for fastest file transfer?
-
-#### Wired Ethernet
-Wired Ethernet will be the fastest transport for file transfer and should be preferred in all cases.
-
-#### WiFi
-WiFi will be significantly slower than Wired Ethernet. But this will **not be** due to any "_flaws_" in the actual FTP(S) protocol. Even the CPU-bound calculations needed for encryption/decryption are so fast on modern CPUs.
-
-
 ## What is the theoretical maximum file transfer speed?
 
 Theoretical maximum transfer rate on a 1Gb/s ethernet connection, taking all ethernet frame headers into account would be **118MB/sec** (even 123MB/s using jumbo frames = 99% of 1Gb/s).
@@ -62,7 +59,3 @@ Now take into account IP / TCP headers, which can be minimised by avoiding fragm
 
 
 
-## Why do Async and Console apps show poor file transfer speeds?
-
-1. The transfer speed was **heavily** dependent on client side CPU performance. Async state machine handling **does** incur some CPU overhead that can be visible on less powerful clients.
-2. The tests were run in Visual Studio in "Debug" configuration. Once the tests were built and run in "Release" configuration, the transfers speeds were significantly improved - probably due to optimisation being disabled in Debug builds.
