@@ -1,14 +1,14 @@
 ## What aspects influence FTP file transfer speed?
 
-### 1. Network speed/latency
+#### 1. Network speed/latency
 
 While the influence of network transfer speed is a major factor in the performance of large data transfers, the transfer of very many small files will profit also from overall network latency and round-trip times, as the command-response sequences on the control connection become a bottleneck.
 
-### 2. Server CPU / IO performance
+#### 2. Server CPU / IO performance
 
 The server must of course be able to supply or ingest data fast enough fully utilize the available network resources.
 
-### 3. Client CPU / IO performance
+#### 3. Client CPU / IO performance
 
 The client must also not be hampered by a slow or busy CPU whilst the IO performance will seriously slow down transfers.
 
