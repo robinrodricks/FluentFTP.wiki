@@ -4,8 +4,10 @@ _**Tip:** For detailed documentation refer to the IntelliSense tips that appear 
 
 ### Connection API
 
-  - **new FtpClient**() - Creates and returns a new FTP client instance.
+  - **new FtpClient**() - Creates and returns a new synchronous FTP client instance.
   
+  - **new AsyncFtpClient**() - Creates and returns a new asynchronous FTP client instance.
+
   - **Host** - The FTP server IP or hostname. Required.
   
   - **Port** - The FTP port to connect to. **Default:** Auto (21 or 990 depending on FTPS config)
