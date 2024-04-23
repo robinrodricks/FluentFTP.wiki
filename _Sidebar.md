@@ -1,7 +1,3 @@
-### Project
-
-  - [v40 Migration Guide](https://github.com/robinrodricks/FluentFTP/wiki/v40-Migration-Guide)
-
 ### Examples
 
   - [C# Quick Start](/robinrodricks/FluentFTP/wiki/Quick-Start-Example)
@@ -17,6 +13,7 @@
 - [FTPS Proxies](/robinrodricks/FluentFTP/wiki/FTPS-Proxies)
 - [Custom Servers](/robinrodricks/FluentFTP/wiki/Custom-Servers)
 - [Custom Commands](/robinrodricks/FluentFTP/wiki/Custom-Commands)
+- [v40 Migration Guide](https://github.com/robinrodricks/FluentFTP/wiki/v40-Migration-Guide)
 
 ### Features
 
