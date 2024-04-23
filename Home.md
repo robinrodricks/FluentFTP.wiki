@@ -48,6 +48,8 @@
 
 - [Logging](/robinrodricks/FluentFTP/wiki/Logging) - Logging for debugging or production use
 
+- [Performance](/robinrodricks/FluentFTP/wiki/Performance) - Optimizing for maximum file transfer speed.
+
 - [Troubleshooting](/robinrodricks/FluentFTP/wiki/Troubleshooting) - Common issues and how to fix them
 
 - [Commonly asked questions](/robinrodricks/FluentFTP/issues?q=label%3Afaq+is%3Aclosed) - Issues that have already been solved.
@@ -59,8 +61,6 @@
 - [FTP Support Table](/robinrodricks/FluentFTP/wiki/FTP-Support) - The FTP commands supported by FluentFTP
 
 - [Logging](/robinrodricks/FluentFTP/wiki/Logging) - Logging for debugging or production use
-
-- [Performance](/robinrodricks/FluentFTP/wiki/Performance) - Optimizing for maximum file transfer speed.
 
 ### 4. Testing and contributing
 
