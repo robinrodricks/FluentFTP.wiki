@@ -1,9 +1,3 @@
-## Does FTP slow down file transfer?
-
-No, FTP(S) was designed to have virtually **no protocol overhead** on the data transfer itself. No overhead, that is, other than that imposed by Ethernet, as well as IP and TCP.
-
-WiFi will be significantly slower than Wired Ethernet. But this will **not be** due to any "_flaws_" in the actual FTP(S) protocol. Even the CPU-bound calculations needed for encryption/decryption are so fast on modern CPUs.
-
 ## What aspects influence FTP file transfer speed?
 
 ### 1. Network speed/latency
@@ -18,11 +12,22 @@ The server must of course be able to supply or ingest data fast enough fully uti
 
 The client must also not be hampered by a slow or busy CPU whilst the IO performance will seriously slow down transfers.
 
+
+## Does FTP slow down file transfer?
+
+No, FTP(S) was designed to have virtually **no protocol overhead** on the data transfer itself. No overhead, that is, other than that imposed by Ethernet, as well as IP and TCP.
+
+Wired Ethernet will be the fastest transport for file transfer and should be preferred in all cases.
+
+WiFi will be significantly slower than Wired Ethernet. But this will **not be** due to any "_flaws_" in the actual FTP(S) protocol. Even the CPU-bound calculations needed for encryption/decryption are so fast on modern CPUs.
+
+
 ## What is the theoretical maximum file transfer speed?
 
 Theoretical maximum transfer rate on a 1Gb/s ethernet connection, taking all ethernet frame headers into account would be **118MB/sec** (even 123MB/s using jumbo frames = 99% of 1Gb/s).
 
 Now take into account IP / TCP headers, which can be minimised by avoiding fragmentation, using jumbo packets, avoiding resends, delaying ACKs and other measures. This can be estimated at about 2.8% of the available bandwidth, so we arrive at a speed of about **114MB/sec.**
+
 
 ## What are the typical file transfer speeds I can expect?
 
@@ -64,6 +69,7 @@ These are the test conditions that were used to measure the file transfer speed.
 ### AsyncFtpClient (Console Application, Core I9-13900K client side)
 * Download speed was about  70 MB/s
 * Download duration was about 50 seconds
+
 
 ## Why do Async and Console apps show poor file transfer speeds?
 
