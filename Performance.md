@@ -2,6 +2,8 @@
 
 ### Test results
 
+The following table shows the typical transfer speeds on various different .NET frameworks and CPUs, using both sync and async FTP clients.
+
 | FluentFTP Class | Application | Download speed | Download duration | Client CPU     |
 | --------------- | ----------- | -------------- | ----------------- | -------------- |
 | FtpClient       | WinForms    | 111 MB/sec     | 9 seconds         |                |
