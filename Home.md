@@ -62,9 +62,11 @@
 
 - [Logging](/robinrodricks/FluentFTP/wiki/Logging) - Logging for debugging or production use
 
-### 4. Testing and contributing
+### 4. Testing
 
 - [Automated Testing](/robinrodricks/FluentFTP/wiki/Automated-Testing) - How to run the automated test suite and supported servers
+
+### 5. Contributing
 
 - [Contributing](/robinrodricks/FluentFTP/wiki/Contributing) - FAQs on using Github and creating pull requests
 
@@ -72,7 +74,7 @@
 
 - [Future Plans](/robinrodricks/FluentFTP/wiki/Future-Plans) - Important features that are planned for future releases
 
-### 5. API documentation
+### 6. API documentation
 
 - [Classes](/robinrodricks/FluentFTP/wiki/Classes) - All the API classes in FluentFTP
 
