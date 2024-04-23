@@ -2,7 +2,7 @@
 
 ### Test results
 
-The following table shows the typical transfer speeds on various different .NET frameworks and CPUs, using both sync and async FTP clients.
+The following table shows the typical transfer speeds on various different Client CPUs, using both sync and async FTP clients.
 
 ### Client CPU: Core I9-13900K
 | FluentFTP Class   | Application | Download speed | Upload speed      |
@@ -23,12 +23,11 @@ The following table shows the typical transfer speeds on various different .NET 
 These are the test conditions that were used to measure the file transfer speed.
 * Network transfer rate: 1Gb/s
 * Server side CPU is one core of a Core I9-10900K writing to / reading from a 1500MB/s SSD.
-* Client side, unless otherwise stated is Windows 10, Core I9-13900K client side, writing to / reading from a 1500MB/s SSD.
 * Server is proFTPd on Debian 11.
+* Client side, unless otherwise stated is Windows 10, writing to / reading from a 1500MB/s SSD.
 * Downloading a 1GB file filled with random bytes.
-* Winforms or Console Application using FluentFTP V50+
-* SslStream (Performance of FluentFTP.GnuTLS was equivalent in all cases)
-* All supported .NET versions
+* Winforms or Console Application using FluentFTP V50+, Release type build, .NET 6
+* Using SslStream (Performance of FluentFTP.GnuTLS was equivalent in all cases)
 
 
 ## What aspects influence FTP file transfer speed?
