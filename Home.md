@@ -1,6 +1,5 @@
 # <img src="https://github.com/robinrodricks/FluentFTP/raw/master/.github/logo-new.png" height="50"> Documentation
 
-### [v40 Migration Guide](https://github.com/robinrodricks/FluentFTP/wiki/v40-Migration-Guide)
 
 ### 1. Connect to your FTP server
 
@@ -17,6 +16,8 @@
 - [Custom Servers](/robinrodricks/FluentFTP/wiki/Custom-Servers) - How to handle custom FTP servers which behave differently.
 
 - [Custom Commands](/robinrodricks/FluentFTP/wiki/Custom-Commands) - How to send custom server-specific FTP commands.
+
+- [v40 Migration Guide](https://github.com/robinrodricks/FluentFTP/wiki/v40-Migration-Guide)
 
 ### 2. Perform FTP commands
 
