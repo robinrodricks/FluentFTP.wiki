@@ -4,14 +4,14 @@
 
 The following table shows the typical transfer speeds on various different .NET frameworks and CPUs, using both sync and async FTP clients.
 
-| FluentFTP Class | Application | Download speed | Download duration | Client CPU     |
-| --------------- | ----------- | -------------- | ----------------- | -------------- |
-| FtpClient       | WinForms    | 111 MB/sec     | 9 seconds         |                |
-| AsyncFtpClient  | WinForms    | 111 MB/sec     | 9 seconds         | Core I9-13900K |
-| AsyncFtpClient  | WinForms    | 73 MB/sec      | 14 seconds        | Core I7-6700HQ |
-| FtpClient       | Console     | 111 MB/sec     | 9.01 seconds      |                |
-| AsyncFtpClient  | Console     | 20 MB/sec      | 50 seconds        | Core I7-6700HQ |
-| AsyncFtpClient  | Console     | 70 MB/sec      | 50 seconds        | Core I9-13900K |
+| FluentFTP Class   | Application | Download speed | Download duration | Client CPU     |
+| ---------------   | ----------- | -------------- | ----------------- | -------------- |
+| `FtpClient`       | WinForms    | 111 MB/sec     | 9 seconds         |                |
+| `AsyncFtpClient`  | WinForms    | 111 MB/sec     | 9 seconds         | Core I9-13900K |
+| `AsyncFtpClient`  | WinForms    | 73 MB/sec      | 14 seconds        | Core I7-6700HQ |
+| `FtpClient`       | Console     | 111 MB/sec     | 9.01 seconds      |                |
+| `AsyncFtpClient`  | Console     | 20 MB/sec      | 50 seconds        | Core I7-6700HQ |
+| `AsyncFtpClient`  | Console     | 70 MB/sec      | 50 seconds        | Core I9-13900K |
 
 ### Test conditions
 These are the test conditions that were used to measure the file transfer speed.
