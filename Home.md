@@ -53,15 +53,13 @@
 
 - [Troubleshooting](/robinrodricks/FluentFTP/wiki/Troubleshooting) - Common issues and how to fix them
 
-- [Commonly asked questions](/robinrodricks/FluentFTP/issues?q=label%3Afaq+is%3Aclosed) - Issues that have already been solved.
-
 - [Timeouts](/robinrodricks/FluentFTP/wiki/Timeouts) - Modifying the default timeouts for FTP operations
 
 - [Path Utilities](/robinrodricks/FluentFTP/wiki/Path-Utilities) - Methods to work with FTP file and folder paths
 
 - [FTP Support Table](/robinrodricks/FluentFTP/wiki/FTP-Support) - The FTP commands supported by FluentFTP
 
-- [Logging](/robinrodricks/FluentFTP/wiki/Logging) - Logging for debugging or production use
+- [Commonly asked questions](/robinrodricks/FluentFTP/issues?q=label%3Afaq+is%3Aclosed) - Issues that have already been solved.
 
 ### 4. Testing
 
