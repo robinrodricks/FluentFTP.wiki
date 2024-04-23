@@ -17,8 +17,13 @@ The client must also not be hampered by a slow or busy CPU whilst the IO perform
 
 No, FTP(S) was designed to have virtually **no protocol overhead** on the data transfer itself. No overhead, that is, other than that imposed by Ethernet, as well as IP and TCP.
 
+
+## Which transport should be used for fastest file transfer?
+
+#### Wired Ethernet
 Wired Ethernet will be the fastest transport for file transfer and should be preferred in all cases.
 
+#### WiFi
 WiFi will be significantly slower than Wired Ethernet. But this will **not be** due to any "_flaws_" in the actual FTP(S) protocol. Even the CPU-bound calculations needed for encryption/decryption are so fast on modern CPUs.
 
 
