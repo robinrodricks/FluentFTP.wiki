@@ -1,7 +1,6 @@
 ### Project
 
   - [v40 Migration Guide](https://github.com/robinrodricks/FluentFTP/wiki/v40-Migration-Guide)
-  - [Future Plans](https://github.com/robinrodricks/FluentFTP/wiki/Future-Plans)
 
 ### Examples
 
@@ -52,6 +51,7 @@
 
 - [Contributing](/robinrodricks/FluentFTP/wiki/Contributing)
 - [Code Standards](/robinrodricks/FluentFTP/wiki/Code-Standards)
+- [Future Plans](/robinrodricks/FluentFTP/wiki/Future-Plans)
 
 ### API
 
