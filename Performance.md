@@ -18,10 +18,16 @@ The server must of course be able to supply or ingest data fast enough fully uti
 
 The client must also not be hampered by a slow or busy CPU whilst the IO performance will seriously slow down transfers.
 
-## What are typical file transfer speeds I can expect?
+## What is the theoretical maximum file transfer speed?
 
-Here is a set of transfers to show typical performance in good conditions:
+Theoretical maximum transfer rate on a 1Gb/s ethernet connection, taking all ethernet frame headers into account would be **118MB/sec** (even 123MB/s using jumbo frames = 99% of 1Gb/s).
 
+Now take into account IP / TCP headers, which can be minimised by avoiding fragmentation, using jumbo packets, avoiding resends, delaying ACKs and other measures. This can be estimated at about 2.8% of the available bandwidth, so we arrive at a speed of about **114MB/sec.**
+
+## What are the typical file transfer speeds I can expect?
+
+### Test conditions
+These are the test conditions that were used to measure the file transfer speed.
 * Network transfer rate: 1Gb/s
 * Server side CPU is one core of a Core I9-10900K writing to / reading from a 1500MB/s SSD.
 * Client side, unless otherwise stated is Windows 10, Core I9-13900K client side, writing to / reading from a 1500MB/s SSD.
@@ -30,14 +36,6 @@ Here is a set of transfers to show typical performance in good conditions:
 * Winforms or Console Application using FluentFTP V50+
 * SslStream (Performance of FluentFTP.GnuTLS was equivalent in all cases)
 * All supported .NET versions
-
-## What is the theoretical maximum file transfer speed?
-
-Theoretical maximum transfer rate on a 1Gb/s ethernet connection, taking all ethernet frame headers into account would be **118MB/sec** (even 123MB/s using jumbo frames = 99% of 1Gb/s).
-
-Now take into account IP / TCP headers, which can be minimised by avoiding fragmentation, using jumbo packets, avoiding resends, delaying ACKs and other measures. This can be estimated at about 2.8% of the available bandwidth, so we arrive at a speed of about **114MB/sec.**
-
-## What are file transfer speeds in different conditions?
 
 ### FtpClient (WinForms)
 * Download speed was about 111 MB/s
