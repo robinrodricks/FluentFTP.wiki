@@ -9,7 +9,7 @@
   - [C# Examples](/robinrodricks/FluentFTP/tree/master/FluentFTP.CSharpExamples)
   - [VB.NET Examples](/robinrodricks/FluentFTP/tree/master/FluentFTP.VBExamples)
 
-### [Features](/robinrodricks/FluentFTP/wiki)
+### [Connection](/robinrodricks/FluentFTP/wiki)
 
 - [Auto Connection](/robinrodricks/FluentFTP/wiki/Automatic-Connection)
 - [Auto Reconnection](/robinrodricks/FluentFTP/wiki/Automatic-Reconnection)
@@ -18,6 +18,9 @@
 - [FTPS Proxies](/robinrodricks/FluentFTP/wiki/FTPS-Proxies)
 - [Custom Servers](/robinrodricks/FluentFTP/wiki/Custom-Servers)
 - [Custom Commands](/robinrodricks/FluentFTP/wiki/Custom-Commands)
+
+### [Features](/robinrodricks/FluentFTP/wiki)
+
 - [Server Information](/robinrodricks/FluentFTP/wiki/Server-Information)
 - [Directory Listing](/robinrodricks/FluentFTP/wiki/Directory-Listing)
 - [Directory Transfer](/robinrodricks/FluentFTP/wiki/Directory-Transfer)
