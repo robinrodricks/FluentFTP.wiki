@@ -67,7 +67,7 @@ Now take into account IP / TCP headers, which can be minimised by avoiding fragm
 * Download speed was about  70 MB/s
 * Download duration was about 50 seconds
 
-## Why do Async and Console Applications show poor file transfer speeds?
+## Why do Async and Console apps show poor file transfer speeds?
 
 1. The transfer speed was **heavily** dependant on client side CPU performance. Async state machine handling **does** incur some CPU overhead that can be visible on less powerful clients.
 2. The tests were run in Visual Studio in "Debug" configuration. Once the tests were built and run in "Release" configuration, the transfers speeds were significantly improved - probably due to optimisation being disabled in Debug builds.
