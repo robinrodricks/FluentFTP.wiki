@@ -21,13 +21,24 @@ The following table shows the typical transfer speeds on various different Clien
 
 ### Test conditions
 These are the test conditions that were used to measure the file transfer speed.
-* Network transfer rate: 1Gb/s
-* Server side CPU is one core of a Core I9-10900K writing to / reading from a 1500MB/s SSD.
-* Server is proFTPd on Debian 11.
-* Client side, unless otherwise stated is Windows 10, writing to / reading from a 1500MB/s SSD.
-* Downloading a 1GB file filled with random bytes.
-* Winforms or Console Application using FluentFTP V50+, Release type build, .NET 6
-* Using SslStream (Performance of FluentFTP.GnuTLS was equivalent in all cases)
+* Network
+  * Network transfer rate: **1Gb/s**
+* File
+  * File size: **1GB**
+  * File contents: **Random bytes**.
+* Server 
+  * Server CPU: **Core I9-10900K**
+  * Server Hard Disk: **1500MB/s SSD.**
+  * Server Operating System: **Debian 11**.
+  * Server FTP Software: **ProFTPd**
+* Client
+  * Operating System: **Windows 10**
+  * Hard Disk: **1500MB/s SSD**.
+  * Application type: **WinForms or Console Application**
+  * Build type: **Release build**
+  * .NET version: **.NET 6**
+  * Library version: **FluentFTP V50.0.1**
+  * Stream type: **SslStream**, in-built in FluentFTP (Performance of FluentFTP.GnuTLS was equivalent in all cases)
 
 
 ## What aspects influence FTP file transfer speed?
