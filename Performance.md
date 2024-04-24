@@ -36,9 +36,9 @@ These are the test conditions that were used to measure the file transfer speed.
 * Client
   * Operating System: **Windows 10**
   * Hard Disk: **1500MB/s SSD**
-  * Application type: **WinForms or Console Application**
   * Build type: **Release build**
   * .NET version: **.NET 6**
+  * .NET application: **WinForms or Console Application**
   * Library version: **FluentFTP V50.0.1**
   * Stream type: **SslStream**, in-built in FluentFTP (Performance of FluentFTP.GnuTLS was equivalent in all cases)
 
