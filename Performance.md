@@ -27,15 +27,15 @@ These are the test conditions that were used to measure the file transfer speed.
   * Network transfer rate: **1Gb/s**
 * File
   * File size: **1GB**
-  * File contents: **Random bytes**.
+  * File contents: **Random bytes**
 * Server 
   * Server CPU: **Core I9-10900K**
-  * Server Hard Disk: **1500MB/s SSD.**
-  * Server Operating System: **Debian 11**.
+  * Server Hard Disk: **1500MB/s SSD**
+  * Server Operating System: **Debian 11**
   * Server FTP Software: **ProFTPd**
 * Client
   * Operating System: **Windows 10**
-  * Hard Disk: **1500MB/s SSD**.
+  * Hard Disk: **1500MB/s SSD**
   * Application type: **WinForms or Console Application**
   * Build type: **Release build**
   * .NET version: **.NET 6**
