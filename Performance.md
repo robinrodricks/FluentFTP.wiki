@@ -6,20 +6,16 @@ All credits for our performance testing go to [Michael Stiemke](https://github.c
 
 The following table shows the typical transfer speeds on various different Client CPUs, using both sync and async FTP clients.
 
-#### Client CPU: Core I9-13900K
-| FluentFTP Class   | Application | Download speed | Upload speed      |
-| ---------------   | ----------- | -------------- | ----------------- |
-| `FtpClient`       | WinForms    | 111 MB/sec     | 80 MB/sec         |
-| `AsyncFtpClient`  | WinForms    | 111 MB/sec     | 80 MB/sec         |
-| `FtpClient`       | Console     | 111 MB/sec     | 80 MB/sec         |
-| `AsyncFtpClient`  | Console     | 60 MB/sec      | 80 MB/sec         |
-#### Client CPU: Core I7-6700HQ
-| FluentFTP Class   | Application | Download speed | Upload speed      |
-| ---------------   | ----------- | -------------- | ----------------- |
-| `FtpClient`       | WinForms    | 111 MB/sec     | 80 MB/sec         |
-| `AsyncFtpClient`  | WinForms    | 80 MB/sec      | 80 MB/sec         |
-| `FtpClient`       | Console     | 111 MB/sec     | 80 MB/sec         |
-| `AsyncFtpClient`  | Console     | 60 MB/sec      | 80 MB/sec         |
+| FluentFTP Class   | Application | Download speed | Upload speed      | Client CPU      |
+| ---------------   | ----------- | -------------- | ----------------- | --------------- |
+| `FtpClient`       | WinForms    | 111 MB/sec     | 80 MB/sec         | Intel Core I9-13900K  |
+| `AsyncFtpClient`  | WinForms    | 111 MB/sec     | 80 MB/sec         | Intel Core I9-13900K  |
+| `FtpClient`       | Console     | 111 MB/sec     | 80 MB/sec         | Intel Core I9-13900K  |
+| `AsyncFtpClient`  | Console     | 60 MB/sec      | 80 MB/sec         | Intel Core I9-13900K  |
+| `FtpClient`       | WinForms    | 111 MB/sec     | 80 MB/sec         | Intel Core I7-6700HQ  |
+| `AsyncFtpClient`  | WinForms    | 80 MB/sec      | 80 MB/sec         | Intel Core I7-6700HQ  |
+| `FtpClient`       | Console     | 111 MB/sec     | 80 MB/sec         | Intel Core I7-6700HQ  |
+| `AsyncFtpClient`  | Console     | 60 MB/sec      | 80 MB/sec         | Intel Core I7-6700HQ  |
 
 ### Test conditions
 These are the test conditions that were used to measure the file transfer speed.
