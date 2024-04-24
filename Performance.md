@@ -6,14 +6,14 @@ All credits for our performance testing go to [Michael Stiemke](https://github.c
 
 The following table shows the typical transfer speeds on various different Client CPUs, using both sync and async FTP clients.
 
-### Client CPU: Core I9-13900K
+#### Client CPU: Core I9-13900K
 | FluentFTP Class   | Application | Download speed | Upload speed      |
 | ---------------   | ----------- | -------------- | ----------------- |
 | `FtpClient`       | WinForms    | 111 MB/sec     | 80 MB/sec         |
 | `AsyncFtpClient`  | WinForms    | 111 MB/sec     | 80 MB/sec         |
 | `FtpClient`       | Console     | 111 MB/sec     | 80 MB/sec         |
 | `AsyncFtpClient`  | Console     | 60 MB/sec      | 80 MB/sec         |
-### Client CPU: Core I7-6700HQ
+#### Client CPU: Core I7-6700HQ
 | FluentFTP Class   | Application | Download speed | Upload speed      |
 | ---------------   | ----------- | -------------- | ----------------- |
 | `FtpClient`       | WinForms    | 111 MB/sec     | 80 MB/sec         |
