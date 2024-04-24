@@ -1,4 +1,4 @@
-All credits for performance testing go to [Michael Stiemke](https://github.com/FanDjango).
+All credits for our performance testing go to [Michael Stiemke](https://github.com/FanDjango).
 
 ## What are the typical file transfer speeds I can expect?
 
