@@ -8,14 +8,14 @@ The following table shows the typical transfer speeds on various different Clien
 
 | FluentFTP Class   | Application | Download speed | Upload speed      | Client CPU      |
 | ---------------   | ----------- | -------------- | ----------------- | --------------- |
-| `FtpClient`       | WinForms    | 111 MB/sec     | 80 MB/sec         | Intel Core I9-13900K  |
-| `AsyncFtpClient`  | WinForms    | 111 MB/sec     | 80 MB/sec         | Intel Core I9-13900K  |
-| `FtpClient`       | Console     | 111 MB/sec     | 80 MB/sec         | Intel Core I9-13900K  |
-| `AsyncFtpClient`  | Console     | 60 MB/sec      | 80 MB/sec         | Intel Core I9-13900K  |
-| `FtpClient`       | WinForms    | 111 MB/sec     | 80 MB/sec         | Intel Core I7-6700HQ  |
-| `AsyncFtpClient`  | WinForms    | 80 MB/sec      | 80 MB/sec         | Intel Core I7-6700HQ  |
-| `FtpClient`       | Console     | 111 MB/sec     | 80 MB/sec         | Intel Core I7-6700HQ  |
-| `AsyncFtpClient`  | Console     | 60 MB/sec      | 80 MB/sec         | Intel Core I7-6700HQ  |
+| `FtpClient`       | WinForms    | 111 MB/sec     | 80 MB/sec         | Intel Core i9-13900K  |
+| `AsyncFtpClient`  | WinForms    | 111 MB/sec     | 80 MB/sec         | Intel Core i9-13900K  |
+| `FtpClient`       | Console     | 111 MB/sec     | 80 MB/sec         | Intel Core i9-13900K  |
+| `AsyncFtpClient`  | Console     | 60 MB/sec      | 80 MB/sec         | Intel Core i9-13900K  |
+| `FtpClient`       | WinForms    | 111 MB/sec     | 80 MB/sec         | Intel Core i7-6700HQ  |
+| `AsyncFtpClient`  | WinForms    | 80 MB/sec      | 80 MB/sec         | Intel Core i7-6700HQ  |
+| `FtpClient`       | Console     | 111 MB/sec     | 80 MB/sec         | Intel Core i7-6700HQ  |
+| `AsyncFtpClient`  | Console     | 60 MB/sec      | 80 MB/sec         | Intel Core i7-6700HQ  |
 
 ### Test conditions
 These are the test conditions that were used to measure the file transfer speed.
