@@ -30,9 +30,10 @@ These are the test conditions that were used to measure the file transfer speed.
   * Server Operating System: **Debian 11**
   * Server FTP Software: **ProFTPd**
 * Client
-  * Operating System: **Windows 10**
-  * Hard Disk: **1500MB/s SSD**
-  * Build type: **Release build**
+  * Client CPU: **Mentioned in the table above**
+  * Client Operating System: **Windows 10**
+  * Client Hard Disk: **1500MB/s SSD**
+  * .NET Build type: **Release build**
   * .NET version: **.NET 6**
   * .NET application: **WinForms or Console Application**
   * Library version: **FluentFTP V50.0.1**
