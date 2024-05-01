@@ -37,7 +37,7 @@ These are the test conditions that were used to measure the file transfer speed.
   * .NET version: **.NET 6**
   * .NET application: **WinForms or Console Application**
   * Library version: **FluentFTP V50.0.1**
-  * Stream type: **SslStream**, in-built in FluentFTP (Performance of FluentFTP.GnuTLS was equivalent in all cases)
+  * Stream type: **SslStream**, in-built in FluentFTP (Performance of [FluentFTP.GnuTLS](/robinrodricks/FluentFTP/wiki/FTPS-Connection-using-GnuTLS) was equivalent in all cases)
 
 
 ## What aspects influence FTP file transfer speed?
