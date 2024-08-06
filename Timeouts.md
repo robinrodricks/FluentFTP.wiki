@@ -8,8 +8,6 @@
   
   - **Config.DataConnectionReadTimeout** - Time to wait (in milliseconds) for the server to send data on the Active FTP data channel, before giving up. Does not affect data sent on the control channel or Passive FTP connections. **Default:** 15000 (15 seconds).
   
-  - **Config.SocketPollInterval** - Time that must pass (in milliseconds) since the last socket activity before calling `Poll()` on the socket to test for connectivity. Setting this interval too low will have a negative impact on performance. Setting this interval to 0 disables Polling altogether. **Default:** 15000 (15 seconds).
-
 
 
 ## How to execute an FTP command with a different timeout?
