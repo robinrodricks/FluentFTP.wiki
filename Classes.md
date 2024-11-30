@@ -22,6 +22,14 @@
       - AsyncFtpClientSocks5Proxy
       - AsyncFtpClientBlueCoatProxy
 
+### FtpMonitor classes
+
+- BaseFtpMonitor
+
+  - FtpMonitor
+  - AsyncFtpClient
+  - BlockingAsyncFtpMonitor
+
 ### Rule classes
 
 - FtpRule
