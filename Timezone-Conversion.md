@@ -14,11 +14,11 @@
   
 ### Utilities ###
 
-  - **Config.SetServerTimeZone** - Allows you to easily set the server timezone across any OS by providing the Windows and Unix timezone names.
+  - **Config.SetServerTimeZone**() - Allows you to easily set the server timezone across any OS by providing the Windows and Unix timezone names.
 
-  - **Config.SetClientTimeZone** - Allows you to easily set the client timezone across any OS by providing the Windows and Unix timezone names.
+  - **Config.SetClientTimeZone**() - Allows you to easily set the client timezone across any OS by providing the Windows and Unix timezone names.
 
-  - client.**ConvertDate** - Main method used to translate local dates to server dates. Typically converts the date provided by the FTP server into the timezone required locally. If reverse is true, converts the local timezone date into the date required by the FTP server. In most cases you will never need to use this directly.
+  - client.**ConvertDate**() - Main method used to translate local dates to server dates. Typically converts the date provided by the FTP server into the timezone required locally. If reverse is true, converts the local timezone date into the date required by the FTP server. In most cases you will never need to use this directly.
 
 ## FAQs
 
