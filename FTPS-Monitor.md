@@ -1,0 +1,31 @@
+## Overview
+
+FluentFTP includes high-level classes that will monitor any number of folders on an FTP(S) server and generate events when files are added, edited or deleted.
+
+You can use this to implement FTP monitoring functionality on any client program or cloud service.
+
+An FTP monitor class must be given an FTP client instance, which it will use to connect to your FTP server. You then provide a set of FTP folder paths that it should monitor. It will periodically check the FTP folder (by getting a listing of files) and then compare the previous listing with the current listing, to see which files have been changed.
+
+![diagram](https://github.com/robinrodricks/FluentFTP/raw/master/.github/ftp-monitor.png)
+
+## API
+
+### Classes
+
+Create an instance of any one of these classes to monitor an FTP server.
+
+  - **new FtpMonitor()** - regular synchronous monitor
+  - **new AsyncFtpClient()** - regular async monitor
+  - **new BlockingAsyncFtpMonitor()** - unusual async pattern monitor ([documented here](https://github.com/robinrodricks/FluentFTP/pull/1663))
+
+### Configuration
+
+The FTP monitor classes have these settings:
+
+  - monitor.**ChangeDetected** - Event handler or callback that will be triggered when any files have changed.
+
+  - monitor.**PollInterval** - Gets or sets the polling interval. Default: 10 minutes.
+
+  - monitor.**Recursive** - Gets or sets whether to recursively monitor subfolders. Default: false.
+
+  - monitor.**WaitForUpload** - Whether to wait for list items to be fully uploaded (having a stable file size) before reporting them as added. Default: true.
