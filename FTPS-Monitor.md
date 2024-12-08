@@ -4,7 +4,11 @@ FluentFTP includes high-level classes that will monitor any number of folders on
 
 You can use this to implement FTP monitoring functionality on any client program or cloud service.
 
-An FTP monitor class must be given an FTP client instance, which it will use to connect to your FTP server. You then provide a set of FTP folder paths that it should monitor. It will periodically check the FTP folder (by getting a listing of files) and then compare the previous listing with the current listing, to see which files have been changed.
+How it works:
+1. An FTP monitor class must be given an FTP client instance, which it will use to connect to your FTP server.\
+2. You then provide a set of FTP folder paths that it should monitor.
+3. It will periodically check the FTP folder (by getting a listing of files) and then compare the previous listing with the current listing, to see which files have been changed.
+4. If any files have changed, it will trigger the `ChangeDetected` event/callback with the details passed in a `FtpMonitorEventArgs` object
 
 ![diagram](https://github.com/robinrodricks/FluentFTP/raw/master/.github/ftp-monitor.png)
 
