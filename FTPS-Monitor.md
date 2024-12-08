@@ -7,13 +7,6 @@ FluentFTP includes high-level classes that will monitor any number of folders on
 
 You can use this to implement FTP monitoring functionality on any client program or cloud service.
 
-How it works:
-1. You must create an FTP client class which can [connect to your FTP server](https://github.com/robinrodricks/FluentFTP/wiki/FTP-Connection).
-2. Create [any FTP monitor class](#classes), and provide it your FTP client instance, which it will exclusively use to connect to your FTP server.
-3. You must then provide a set of FTP folder paths that it should monitor (in the constructor).
-4. It will periodically check the FTP folder (by getting a [listing of files](https://github.com/robinrodricks/FluentFTP/wiki/Directory-Listing)) and then compare the previous listing with the current listing, to see which files have been changed.
-5. If any files have changed, it will trigger the `ChangeDetected` event/callback with the details passed in a [`FtpMonitorEventArgs`](https://github.com/robinrodricks/FluentFTP/blob/master/FluentFTP/Events/FtpMonitorEventArgs.cs) object
-
 ## API
 
 ### Classes
@@ -35,3 +28,11 @@ The FTP monitor classes have these settings:
   - monitor.**Recursive** - Gets or sets whether to recursively monitor subfolders. Default: false.
 
   - monitor.**WaitForUpload** - Whether to wait for list items to be fully uploaded (having a stable file size) before reporting them as added. Default: true.
+
+## How do I monitor some folders on my FTP(S) server?
+
+1. You must create an FTP client class which can [connect to your FTP server](https://github.com/robinrodricks/FluentFTP/wiki/FTP-Connection).
+2. Create [any FTP monitor class](#classes), and provide it your FTP client instance, which it will exclusively use to connect to your FTP server.
+3. You must then provide a set of FTP folder paths that it should monitor (in the constructor).
+4. It will periodically check the FTP folder (by getting a [listing of files](https://github.com/robinrodricks/FluentFTP/wiki/Directory-Listing)) and then compare the previous listing with the current listing, to see which files have been changed.
+5. If any files have changed, it will trigger the `ChangeDetected` event/callback with the details passed in a [`FtpMonitorEventArgs`](https://github.com/robinrodricks/FluentFTP/blob/master/FluentFTP/Events/FtpMonitorEventArgs.cs) object
