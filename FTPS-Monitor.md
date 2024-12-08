@@ -1,5 +1,7 @@
 ## Overview
 
+![diagram](https://github.com/robinrodricks/FluentFTP/raw/master/.github/ftp-monitor.png)
+
 FluentFTP includes high-level classes that will monitor any number of folders on an FTP(S) server and generate events when files are added, edited or deleted.
 
 You can use this to implement FTP monitoring functionality on any client program or cloud service.
@@ -9,8 +11,6 @@ How it works:
 2. You then provide a set of FTP folder paths that it should monitor.
 3. It will periodically check the FTP folder (by getting a listing of files) and then compare the previous listing with the current listing, to see which files have been changed.
 4. If any files have changed, it will trigger the `ChangeDetected` event/callback with the details passed in a `FtpMonitorEventArgs` object
-
-![diagram](https://github.com/robinrodricks/FluentFTP/raw/master/.github/ftp-monitor.png)
 
 ## API
 
