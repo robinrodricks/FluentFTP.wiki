@@ -1,7 +1,8 @@
-## Overview
+## Architecture
 
 ![diagram](https://github.com/robinrodricks/FluentFTP/raw/master/.github/ftp-monitor.png)
 
+## Overview
 FluentFTP includes high-level classes that will monitor any number of folders on an FTP(S) server and generate events when files are added, edited or deleted.
 
 You can use this to implement FTP monitoring functionality on any client program or cloud service.
