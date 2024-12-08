@@ -27,6 +27,8 @@
 
 - [Directory Transfer](/robinrodricks/FluentFTP/wiki/Directory-Transfer) - Uploading or downloading an entire directory
 
+- [FTPS Monitor](/robinrodricks/FluentFTP/wiki/FTPS-Monitor) - Monitor FTP folders and generate events when files are added
+
 - [Rules](/robinrodricks/FluentFTP/wiki/Rules) - Only transfer files matching these rules, or blacklist files matching them
 
 - [File Transfer](/robinrodricks/FluentFTP/wiki/File-Transfer) - Uploading or downloading a single file
