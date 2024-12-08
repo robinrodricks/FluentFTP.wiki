@@ -1,10 +1,14 @@
+## Architecture
+
+This diagram shows the classes, properties and Nuget packages required for logging.
+
+![logging diagram](https://github.com/robinrodricks/FluentFTP/raw/master/.github/logging.png)
+
 ## API
 
 ### Modern Logger
 
   - client.**Logger** - A custom `IFtpLogger` instance, which can be used with [`FluentFTP.Logging`](https://www.nuget.org/packages/FluentFTP.Logging) to connect to the industry-standard [`ILogger`](https://docs.microsoft.com/en-us/dotnet/api/microsoft.extensions.logging.ilogger?view=dotnet-plat-ext-6.0) instance that can in turn integrate with [any .NET logging framework](#faq_framework). See the diagram below for a visual explanation. See [this issue](https://github.com/robinrodricks/FluentFTP/issues/1106) for the full design discussion.
-
-![logging diagram](https://github.com/robinrodricks/FluentFTP/raw/master/.github/logging.png)
 
 ### Legacy Logger
 
