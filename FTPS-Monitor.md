@@ -29,7 +29,7 @@ The FTP monitor classes have these settings:
 
   - monitor.**WaitForUpload** - Whether to wait for list items to be fully uploaded (having a stable file size) before reporting them as added. Default: true.
 
-## How do I monitor some folders on my FTP(S) server?
+## How do I monitor folders on my FTP(S) server?
 
 1. You must create an FTP client class which can [connect to your FTP server](https://github.com/robinrodricks/FluentFTP/wiki/FTP-Connection).
 2. Create [any FTP monitor class](#classes), and provide it your FTP client instance, which it will exclusively use to connect to your FTP server.
