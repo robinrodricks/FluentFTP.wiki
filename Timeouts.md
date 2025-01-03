@@ -21,3 +21,7 @@ client.Config.ReadTimeout = 10000;   // 10 seconds timeout
 ```
 
 Reason: `stream.ReadLine` is only called in 3 places for Execute, and all of them honor `Config.ReadTimeout`.
+
+**For a client on windows, please also read the following:**
+
+[Special considerations for windows timeout setting](https://github.com/robinrodricks/FluentFTP/wiki/FTP-Connection#how-do-i-change-the-connection-timeout-on-windows)
