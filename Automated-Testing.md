@@ -29,7 +29,6 @@ _**Note:** You don't need to download these projects manually, everything you ne
 | **Bftpd**      	| First-party | Created by the FluentFTP team in [this PR](https://github.com/robinrodricks/FluentFTP/pull/1010/files).     	| 
 | **ProFTPD**      	| First-party | Created by the FluentFTP team in [this PR](https://github.com/robinrodricks/FluentFTP/pull/1008/files).     	| 
 | **glFTPd**      	| First-party | Created by the FluentFTP team in [this PR](https://github.com/robinrodricks/FluentFTP/pull/1012/files).		| 
-| **FileZilla**      	| First-party | Created by the FluentFTP team in [this PR](https://github.com/robinrodricks/FluentFTP/pull/1016/files).		| 
 | **PureFTPd**      | First-party | Created by the FluentFTP team in [this PR](https://github.com/robinrodricks/FluentFTP/pull/1022/files).		|
 | **Apache FTP**      	| First-party | Created by the FluentFTP team in [this PR](https://github.com/robinrodricks/FluentFTP/pull/1063/files).     	|
 | **PyFtpdLib**      | Third-party | Created by [Andrii Kohut](https://github.com/andriykohut/docker-pyftpdlib).	|  
