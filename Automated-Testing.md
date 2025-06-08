@@ -56,12 +56,11 @@ _**Note:** You don't need to download these projects manually, everything you ne
 1. We support a variety of FTP servers which are docker images created and published by third parties
 2. Each FTP server has a [container class](https://github.com/robinrodricks/FluentFTP/tree/master/FluentFTP.Xunit/Docker/Containers) that manages it
 3. All container classes inherit from `DockerFtpContainer`
-4. `DockerFtpContainer` has a `Build` method responsible for building a test container (`TestcontainersContainer`)
+4. `DockerFtpContainer` has a `Build` method responsible for building a test container (`DockerContainer`)
 5. The [Build method](
 https://github.com/robinrodricks/FluentFTP/blob/master/FluentFTP.Xunit/Docker/DockerFtpContainer.cs#L21) creates the image using the configured `DockerImage` and sets the default port binding for port 21
-6. Each type of container can then add additional options in their `Configure` method
-7. We then use the test container data to start a docker container using the [Testcontainers library](https://github.com/testcontainers/testcontainers-dotnet)
-8. After running the tests we run a system command to shut down the docker container 
+6. We then use the test container data to start a docker container using the [Testcontainers library](https://github.com/testcontainers/testcontainers-dotnet)
+7. After running the tests we run a system command to shut down the docker container 
 
 ## How do I reduce the space used by Docker on my development machine?
 
