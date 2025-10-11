@@ -269,7 +269,7 @@ string pwd = client.GetWorkingDirectory();
 
 ## How do I check if I am at the root directory?
 
-To check if you are already "up at the top", use `IsRoot()`. It knows about z/OS dataset names and would consider a name such as `'SYS1.'` to be a root. Any HLQ (high level qualifier on its own is considered to be root. 
+To check if you are already "up at the top", use `IsRoot()`. It knows about z/OS dataset names and would consider a name such as `'SYS1.'` to be a root. Any HLQ (high level qualifier) on its own is considered to be root. 
 
 You can use `SetWorkingDirectory("..")` from such a root, but there no way to get a listing from there.
 
