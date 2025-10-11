@@ -32,7 +32,7 @@ Return values can be:
 
 - `FtpZOSListRealm.Unix` when the current working directory is in the unix (HFS / USS) realm.
 
-- `FtpZOSListRealm.Dataset` when the current working directory is in the general z/OS dataset realm. Note: This value is returned both for directories that represent an existing dataset ( which is then by nature sequential (DSROG PS)) or a directory that is not yet fully qualified .
+- `FtpZOSListRealm.Dataset` when the current working directory is in the general z/OS dataset realm. Note: This value is returned both for directories that represent an existing dataset ( which is then by nature sequential (DSORG PS)) or a directory that is not yet fully qualified .
 
 - `FtpZOSListRealm.Member` The current working directory fully qualifies a partitioned dataset. You could now list the members.
 
