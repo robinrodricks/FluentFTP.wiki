@@ -4,6 +4,8 @@ It is a mandatory feature and cannot be disabled for the protection of your appl
 
 The exact policies used by FluentFTP APIs are documented below.
 
+Credits for discovering and disclosing the CRLF vulnerability go to by [Pramod Kumar](https://www.linkedin.com/in/pramodkumar2002/). Credits for discovering the URL-encoded, directory traversal, path confusion and Unicode-spoofing vulnerabilities go to [Robin Rodricks](https://github.com/robinrodricks).
+
 
 ## Background
 
