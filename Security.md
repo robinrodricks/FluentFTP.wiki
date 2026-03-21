@@ -23,6 +23,8 @@ Developers should care because the impact is direct. A bad path can lead to file
 
 ## FTP Path Policy
 
+The following policy applies to the majority of APIs:
+
 1. You cannot use directory traversal commands in FTP file paths (like `/../../myFolder/myFile.txt`), if you do it will be converted to the current directory (like `/myFolder/myFile.txt`)
 2. You cannot use sensitive unix-terminal characters in FTP file paths (`;`,`|`,`&`)
 3. You cannot use ASCII control chars in FTP file paths (`\0` and `0-32` ASCII)
@@ -72,11 +74,11 @@ Applies to the following APIs:
 
 ## FTP Command Policy
 
-1. You cannot send multiple commands by using multiple lines
+The following policy only applies to the `Execute` API:
+
+1. You cannot send multiple commands by using multiple lines in a single `Execute` call
 2. You CAN use sensitive unix-terminal characters, ASCII control chars in custom commands
 3. You CAN use URL-encoded characters in custom commands
-
-Applies to `Execute` API.
 
 
 ## Security Features
