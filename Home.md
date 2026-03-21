@@ -51,7 +51,9 @@
 
 - [Logging](/robinrodricks/FluentFTP/wiki/Logging) - Logging for debugging or production use
 
-- [Performance](/robinrodricks/FluentFTP/wiki/Performance) - Optimizing for maximum file transfer speed.
+- [Security](/robinrodricks/FluentFTP/wiki/Security) - Security features to prevent client-side attacks
+
+- [Performance](/robinrodricks/FluentFTP/wiki/Performance) - Optimizing for maximum file transfer speed
 
 - [Troubleshooting](/robinrodricks/FluentFTP/wiki/Troubleshooting) - Common issues and how to fix them
 
