@@ -115,22 +115,17 @@ Following is a list of FTP attacks and the means FluentFTP uses to protect again
    * Leading/trailing spaces can break parsing or be used to hide payloads
    * Trimming ensures no ambiguity in how the path is interpreted
 
-7. **Forces absolute path usage**
-
-   * Ensures paths always start with `/`
-   * Prevents relative-path tricks that depend on server working directory
-
-8. **Prevents malformed path exploitation**
+7. **Prevents malformed path exploitation**
 
    * Collapsing redundant separators and cleaning structure avoids edge-case parser bugs
    * Reduces attack surface from weird-but-valid path formats
 
-9. **Ensures consistent post-sanitization state**
+8. **Ensures consistent post-sanitization state**
 
    * Re-normalizing after decoding closes gaps where decoding reintroduces unsafe patterns
    * Prevents `sanitize -> decode -> exploit` bypass chains
 
-10. **Fail-safe fallback to root (`/`)**
+9. **Fail-safe fallback to root (`/`)**
 
    * If input becomes invalid/empty after cleaning -> defaults to `/`
    * Avoids undefined behavior or accidental execution on unintended paths
