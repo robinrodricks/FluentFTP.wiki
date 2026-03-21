@@ -33,6 +33,7 @@ The following policy applies to the majority of APIs:
 6. You CAN use any slash (forward slash/backslash) in FTP file paths, however they will be normalized
 7. You CAN use whitespace around FTP file paths (like `myFile.txt   `), however it will be trimmed
 8. You CAN use whitespace in FTP file names, it will be preserved (like `My File.txt`)
+9. You CAN use relative FTP paths (paths not starting with `/`)
 
 Applies to the following APIs:
 
