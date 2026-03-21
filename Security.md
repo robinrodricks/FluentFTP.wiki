@@ -9,7 +9,7 @@ Credits for discovering and disclosing the CRLF vulnerability go to by [Pramod K
 
 ## Background
 
-**TLDR: FTP commands can contain attack-sequences which can executed unintended commands on your FTP server. A new feature in FluentFTP protects against such attacks, using a process called "sanitization".**
+**TLDR: FTP commands can contain attack-sequences which can execute unintended commands on your FTP server. A new feature in FluentFTP protects against such attacks, using a process called "sanitization".**
 
 In FTP, file paths and file names are inserted directly into the plaintext FTP commands. If those values come from outside your code such as from user interface or an external file, they cannot be trusted. Without proper sanitization, the client can end up sending unintended commands which can end up attacking your FTP server.
 
