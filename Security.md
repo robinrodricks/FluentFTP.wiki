@@ -28,7 +28,7 @@ Developers should care because the impact is direct. A bad path can lead to file
 The following policy applies to the majority of APIs:
 
 1. You cannot use directory traversal commands in FTP file paths (like `/../../myFolder/myFile.txt`), if you do it will be converted to the current directory (like `/myFolder/myFile.txt`)
-2. You cannot use sensitive unix-terminal characters in FTP file paths (`;`,`|`,`&`)
+2. You cannot use sensitive unix-terminal characters in FTP file paths (`;`,`|`)
 3. You cannot use ASCII control chars in FTP file paths (`\0` and `0-32` ASCII)
 4. You cannot send multiline FTP paths to any API function (only the first line will be kept, and the rest truncated)
 5. You CAN use URL-encoded characters in FTP file paths, however they will be decoded and sent to the server
