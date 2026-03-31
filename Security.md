@@ -130,3 +130,7 @@ Following is a list of FTP attacks and the means FluentFTP uses to protect again
    * If input becomes invalid/empty after cleaning -> defaults to `/`
    * Avoids undefined behavior or accidental execution on unintended paths
 
+## Credits
+
+- Credits for discovering and disclosing the CRLF vulnerability go to by [Pramod Kumar](https://www.linkedin.com/in/pramodkumar2002/).
+- Credits for discovering the URL-encoded, directory traversal, path confusion and Unicode-spoofing vulnerabilities go to [Robin Rodricks](https://github.com/robinrodricks).
