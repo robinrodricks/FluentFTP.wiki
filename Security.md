@@ -19,7 +19,7 @@ Developers should care because the impact is direct. A bad path can lead to file
 
 ## Settings
 
-  - **Config.SanitizeControlChars** - Prevents FTP command-injection attacks by removing any characters after an ASCII control character in filepaths. Anything after these chars is truncated: `\0` and `0-32` ASCII, newlines `\r` and `\n`.
+  - **Config.SanitizeControlChars** - Prevents FTP command-injection attacks by removing any characters after an ASCII control character in filepaths. Anything after these chars is truncated: `\0`, `0-32` ASCII, `;`, `|`, `\r`, `\n`.
 
   - **Config.SanitizeMultiline** - Prevents FTP command-injection attacks by only retaining the first line of any multiline path. This prevents attackers from adding payloads consisting of rogue commands after the first line. Anything after these chars is truncated: `\r` and `\n`.
 
@@ -34,15 +34,17 @@ Developers should care because the impact is direct. A bad path can lead to file
 
 The following policy applies to the majority of APIs:
 
-1. You cannot use directory traversal commands in FTP file paths (like `/../../myFolder/myFile.txt`), if you do it will be converted to the current directory (like `/myFolder/myFile.txt`)
-2. You cannot use sensitive unix-terminal characters in FTP file paths (`;`,`|`)
-3. You cannot use ASCII control chars in FTP file paths (`\0` and `0-32` ASCII)
-4. You cannot send multiline FTP paths to any API function (only the first line will be kept, and the rest truncated)
-5. You CAN use URL-encoded characters in FTP file paths, however they will be decoded and sent to the server
-6. You CAN use any slash (forward slash/backslash) in FTP file paths, however they will be normalized
-7. You CAN use whitespace around FTP file paths (like `myFile.txt   `), however it will be trimmed
-8. You CAN use whitespace in FTP file names, it will be preserved (like `My File.txt`)
-9. You CAN use relative FTP paths (paths not starting with `/`)
+| # | Policy                      | Setting to disable it     |
+| -- | --------------------------- | ------------------------  |
+| 1 | You cannot use directory traversal commands in FTP file paths (like `/../../myFolder/myFile.txt`), if you do it will be converted to the current directory (like `/myFolder/myFile.txt`) | `SanitizeTraversal`   |
+| 2 | You cannot use sensitive unix-terminal characters in FTP file paths (`;`,`\|`)   | `SanitizeControlChars`  |
+| 3 | You cannot use ASCII control chars in FTP file paths (`\0` and `0-32` ASCII)    | `SanitizeControlChars`  |
+| 4 | You cannot send multiline FTP paths to any API function (only the first line will be kept, and the rest truncated)  | `SanitizeMultiline` and `SanitizeControlChars` |
+| 5 | You CAN use URL-encoded characters in FTP file paths, however they will be decoded and sent to the server           | `SanitizeUnicodeSpoofing`  |
+| 6 | You CAN use any slash (forward slash/backslash) in FTP file paths, however they will be normalized  | Cannot be disabled   |
+| 7 | You CAN use whitespace around FTP file paths (like `myFile.txt   `), however it will be trimmed     | Cannot be disabled   |
+| 8 | You CAN use whitespace in FTP file names, it will be preserved (like `My File.txt`)  | Cannot be disabled   |
+| 9 | You CAN use relative FTP paths (paths not starting with `/`)   | Cannot be disabled   |
 
 Applies to the following APIs:
 
