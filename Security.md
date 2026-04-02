@@ -1,8 +1,6 @@
 New in version 54, FluentFTP introduces a secure path sanitizer to protect against FTP command injection, traversal, encoding bypasses, and parser confusion attacks.
 
-It is a mandatory feature and cannot be disabled for the protection of your application/server. If you feel certain security features are overtuned and wish to have them turned off, submit an issue and we will look into it.
-
-The exact policies used by FluentFTP APIs are documented below.
+It is enabled by default, but can be disabled at a granular level if it affects your FTP file uploads/downloads. It is highly recommended to keep all sanitizer features enabled for the protection of your application/server.
 
 ## Background
 
@@ -18,6 +16,18 @@ Developers should care because the impact is direct. A bad path can lead to file
 
 **Sanitizing FTP paths at the FTP client level is a simple way to prevent this entire class of problems, which is why FluentFTP has introduced these security measures.**
 
+
+## Settings
+
+  - **Config.SanitizeControlChars** - Prevents FTP command-injection attacks by removing any characters after an ASCII control character in filepaths.
+
+  - **Config.SanitizeMultiline** - Prevents FTP command-injection attacks by only retaining the first line of any multiline path. This prevents attackers from adding payloads consisting of rogue commands after the first line.
+
+  - **Config.SanitizeUnicodeSpoofing** - Prevents FTP Unicode-spoofing attacks by removing Unicode control characters from filepaths.
+
+  - **Config.SanitizeTraversal** - Prevents FTP URL-encoded attacks by performing a URL decode on filepaths.
+
+  - **Config.SanitizeUrlEncoding** - Prevents FTP directory-traversal attacks by removing directory traversal prefixes in filepaths. This prevents attackers from using relative FTP filepaths to access sensitive folders outside the scope of their current FTP folder.
 
 
 ## FTP Path Policy
