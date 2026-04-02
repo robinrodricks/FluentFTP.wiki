@@ -41,10 +41,10 @@ The following policy applies to the majority of APIs:
 | 3 | You cannot use ASCII control chars in FTP file paths (`\0` and `0-32` ASCII)    | `SanitizeControlChars`  |
 | 4 | You cannot send multiline FTP paths to any API function (only the first line will be kept, and the rest truncated)  | `SanitizeMultiline` and `SanitizeControlChars` |
 | 5 | You CAN use URL-encoded characters in FTP file paths, however they will be decoded and sent to the server           | `SanitizeUnicodeSpoofing`  |
-| 6 | You CAN use any slash (forward slash/backslash) in FTP file paths, however they will be normalized  | Cannot be disabled   |
-| 7 | You CAN use whitespace around FTP file paths (like `myFile.txt   `), however it will be trimmed     | Cannot be disabled   |
-| 8 | You CAN use whitespace in FTP file names, it will be preserved (like `My File.txt`)  | Cannot be disabled   |
-| 9 | You CAN use relative FTP paths (paths not starting with `/`)   | Cannot be disabled   |
+| 6 | You CAN use any slash (forward slash/backslash) in FTP file paths, however they will be normalized  | Always enabled |
+| 7 | You CAN use whitespace around FTP file paths (like `myFile.txt   `), however it will be trimmed     | Always enabled |
+| 8 | You CAN use whitespace in FTP file names, it will be preserved (like `My File.txt`)  | Always enabled |
+| 9 | You CAN use relative FTP paths (paths not starting with `/`)   | Always enabled |
 
 Applies to the following APIs:
 
