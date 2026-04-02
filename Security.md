@@ -19,7 +19,7 @@ Developers should care because the impact is direct. A bad path can lead to file
 
 ## Settings
 
-  - **Config.SanitizeControlChars** - Prevents FTP command-injection attacks by removing any characters after an ASCII control character in filepaths. Anything after these chars is truncated: `\0` and `0-32` ASCII, and newlines `\r` and `\n`.
+  - **Config.SanitizeControlChars** - Prevents FTP command-injection attacks by removing any characters after an ASCII control character in filepaths. Anything after these chars is truncated: `\0` and `0-32` ASCII, newlines `\r` and `\n`.
 
   - **Config.SanitizeMultiline** - Prevents FTP command-injection attacks by only retaining the first line of any multiline path. This prevents attackers from adding payloads consisting of rogue commands after the first line. Anything after these chars is truncated: `\r` and `\n`.
 
