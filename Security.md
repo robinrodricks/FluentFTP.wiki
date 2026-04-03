@@ -1,6 +1,6 @@
 New in version 54, FluentFTP introduces a secure path sanitizer to protect against FTP command injection, directory traversal attacks, encoding bypasses, and parser confusion attacks.
 
-It is enabled by default, but can be disabled at a granular level if it affects your FTP file uploads/downloads. It is highly recommended to keep all sanitizer features enabled for the protection of your application/server.
+It is enabled by default, but can be [disabled at a granular](#settings) level if it affects your FTP file uploads/downloads. It is highly recommended to keep all sanitizer features enabled for the protection of your application/server.
 
 ## Background
 
