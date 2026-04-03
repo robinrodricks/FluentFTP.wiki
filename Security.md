@@ -19,15 +19,15 @@ Developers should care because the impact is direct. A bad path can lead to file
 
 ## Settings
 
-  - **Config.SanitizeControlChars** - Prevents FTP command-injection attacks by removing any characters after an ASCII control character in filepaths. Anything after these chars is truncated: `\0`, `0-32` ASCII, `;`, `|`, `\r`, `\n`.
+  - **Config.SanitizeControlChars** - Prevents FTP command-injection attacks by removing any characters after an ASCII control character in filepaths. Anything after these chars is truncated: `\0`, `0-32` ASCII, `;`, `|`, `\r`, `\n`. **Default:** Enabled.
 
-  - **Config.SanitizeMultiline** - Prevents FTP command-injection attacks by only retaining the first line of any multiline path. This prevents attackers from adding payloads consisting of rogue commands after the first line. Anything after these chars is truncated: `\r` and `\n`.
+  - **Config.SanitizeMultiline** - Prevents FTP command-injection attacks by only retaining the first line of any multiline path. This prevents attackers from adding payloads consisting of rogue commands after the first line. Anything after these chars is truncated: `\r` and `\n`. **Default:** Enabled.
 
-  - **Config.SanitizeUnicodeSpoofing** - Prevents FTP Unicode-spoofing attacks by removing Unicode control characters from filepaths.
+  - **Config.SanitizeUnicodeSpoofing** - Prevents FTP Unicode-spoofing attacks by removing Unicode control characters from filepaths. **Default:** Enabled.
 
-  - **Config.SanitizeTraversal** - Prevents FTP URL-encoded attacks by performing a URL decode on filepaths.
+  - **Config.SanitizeTraversal** - Prevents FTP URL-encoded attacks by performing a URL decode on filepaths. **Default:** Enabled.
 
-  - **Config.SanitizeUrlEncoding** - Prevents FTP directory-traversal attacks by removing directory traversal prefixes in filepaths. This prevents attackers from using relative FTP filepaths to access sensitive folders outside the scope of their current FTP folder.
+  - **Config.SanitizeUrlEncoding** - Prevents FTP directory-traversal attacks by removing directory traversal prefixes in filepaths. This prevents attackers from using relative FTP filepaths to access sensitive folders outside the scope of their current FTP folder. **Default:** Enabled.
 
 
 ## FTP Path Policy
