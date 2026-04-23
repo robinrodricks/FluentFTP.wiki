@@ -14,7 +14,7 @@ You can use this to implement FTP monitoring functionality on any client program
 Create an instance of any one of these classes to monitor an FTP server.
 
   - **new FtpMonitor()** - regular synchronous monitor
-  - **new AsyncFtpClient()** - regular async monitor
+  - **new AsyncFtpMonitor()** - regular async monitor
   - **new BlockingAsyncFtpMonitor()** - unusual async pattern monitor ([documented here](https://github.com/robinrodricks/FluentFTP/pull/1663))
 
 ### Configuration
