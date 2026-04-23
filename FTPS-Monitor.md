@@ -7,6 +7,8 @@ FluentFTP includes high-level classes that will monitor any number of folders on
 
 You can use this to implement FTP monitoring functionality on any client program or cloud service.
 
+It works by periodically checking the FTP folder(s) under monitoring by getting a [listing of files](https://github.com/robinrodricks/FluentFTP/wiki/Directory-Listing)) and then comparing the previous listing with the current listing, to see which files have been changed.
+
 ## API
 
 ### Classes
