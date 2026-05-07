@@ -24,7 +24,8 @@ client.Execute(..);                  // execute whatever command here, you can a
 client.Config.ReadTimeout = 10000;   // 10 seconds timeout
 ```
 
-Reason: `stream.ReadLine` is only called in 3 places for Execute, and all of them honor `Config.ReadTimeout`.
+Also works for `...WriteTimeout`, `...DataConnectionReadTimeout` and `...DataConnectionWriteTimeout` as well as `...ConnectTimeout` and
+`...DataConnectionConnectTimeout`. 
 
 **For a client on windows, please also read the following:**
 
