@@ -19,7 +19,7 @@ Developers should care because the impact is direct. A bad path can lead to file
 
 ## Settings
 
-  - **Config.SanitizeMode** - Configures the type of FTP path sanitization. Sanitizer can be disabled, or throw exceptions, or silently rename FTP paths. **Default:** `FtpSanitize.Rename`.
+  - **Config.SanitizeMode** - Configures the type of FTP path sanitization. Sanitizer can be disabled, or throw exceptions, or silently rename FTP paths. **Default:** `FtpSanitize.Throw`.
 
   - **Config.SanitizeControlChars** - Prevents FTP command-injection attacks by removing any characters after an ASCII control character in filepaths. Anything after these chars is truncated: `\0`, `0-32` ASCII, `;`, `|`, `\r`, `\n`. **Default:** Enabled.
 
