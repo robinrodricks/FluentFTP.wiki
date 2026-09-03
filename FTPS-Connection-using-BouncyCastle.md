@@ -16,7 +16,7 @@ TODO
 ## Features
 ### Benefits
 
-Using GnuTLS FTP streams gives many benefits:
+Using BouncyCastle FTP streams gives many benefits:
 
 - ??
 
