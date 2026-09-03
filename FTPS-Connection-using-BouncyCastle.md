@@ -34,7 +34,7 @@ _All these settings are properties of the `FtpClient` object._
 - **Config.CustomStreamConfig** - Set this to an instance of `BouncyCastleFtpConfig` to configure the GnuTLS connection settings.
 
 
-## GnuTLS Settings
+## BouncyCastle Settings
 
 _All these settings are properties of the `BouncyCastleFtpConfig` object._
 
