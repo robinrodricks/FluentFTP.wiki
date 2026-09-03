@@ -2,7 +2,7 @@
 
 FluentFTP normally uses [.NET SslStream/SChannel](https://learn.microsoft.com/en-us/dotnet/api/system.net.security.sslstream?view=net-7.0) for secure encrypted connections. This combination unfortunately currently does not support [TLS 1.3](https://www.cloudflare.com/learning/ssl/why-use-tls-1.3/) on MS Windows systems.
 
-Therefore we integrated the powerful [BouncyCastle](https://www.bouncycastle.org/documentation/documentation-c/) networking library, a .NET library ported from Java, which supports TLS 1.3 and also supports much more secure authentication methods, as an alternative secure and encrypted transport medium.
+Therefore we integrated the powerful [BouncyCastle](https://www.bouncycastle.org/documentation/documentation-c/) networking library, a .NET library ported from Java, which contains a bulletproof implementation of TLS 1.3, and also supports much more secure authentication methods, as an alternative secure and encrypted transport medium.
 
 We developed a FluentFTP adapter wrapper for BouncyCastle called [FluentFTP.BouncyCastle](__), which works on Windows, Unix and Mac OSX.
 
