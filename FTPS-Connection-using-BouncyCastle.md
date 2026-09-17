@@ -2,7 +2,7 @@
 
 FluentFTP normally uses [.NET SslStream/SChannel](https://learn.microsoft.com/en-us/dotnet/api/system.net.security.sslstream?view=net-7.0) for secure encrypted connections. This combination unfortunately does not support TLS session resumption.
 
-Therefore we integrated the powerful [BouncyCastle](https://www.bouncycastle.org/documentation/documentation-c/) networking library, a .NET library ported from Java, which contains a bulletproof implementation of TLS 1.2, and also supports much more secure authentication methods, as an alternative secure and encrypted transport medium. It does NOT support TLS 1.3 currently.
+Therefore we integrated the powerful [BouncyCastle](https://www.bouncycastle.org/documentation/documentation-c/) networking library, a .NET library ported from Java, which contains a more flexible implementation of TLS, as an alternative secure and encrypted transport medium. It does NOT currently support TLS 1.3.
 
 We developed a FluentFTP adapter wrapper for BouncyCastle called [FluentFTP.BouncyCastle](__), which works on Windows, Unix and Mac OSX.
 
@@ -10,7 +10,16 @@ We developed a FluentFTP adapter wrapper for BouncyCastle called [FluentFTP.Boun
 
 It is published as an independent Nuget [`FluentFTP.BouncyCastle`](https://www.nuget.org/packages/FluentFTP.BouncyCastle), and integrates with the FluentFTP client object.
 
-## Current limitations
+## Features
+
+### Benefits
+
+- Allows for LS session resumption
+- Allows an FTPS data connection to explicitly resume the TLS 1.2 session established by the control connection
+- Useful for 3D printers and other hardware FTP servers that reject data connections unless the TLS session is reused
+- Useful to fix this error `522 SSL connection failed: session reuse required`.
+
+### Known limitations
 
 - The adapter offers TLS 1.2 only.
 - Client certificates are not supported. If `client.Config.ClientCertificates` is filled, a warning is logged and the handshake proceeds without one.
@@ -21,9 +30,7 @@ It is published as an independent Nuget [`FluentFTP.BouncyCastle`](https://www.n
 
 ## Features
 
-`FluentFTP.BouncyCastle` allows an FTPS data connection to explicitly resume the TLS 1.2 session established by the control connection.
 
-This is useful with servers that reject data connections unless the TLS session is reused, commonly with an error such as: `522 SSL connection failed: session reuse required`.
 
 ## Certificate validation
 
