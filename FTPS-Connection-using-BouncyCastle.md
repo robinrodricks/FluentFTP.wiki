@@ -14,7 +14,7 @@ It is published as an independent Nuget [`FluentFTP.BouncyCastle`](https://www.n
 
 ### Benefits
 
-- Allows for LS session resumption
+- Allows for TLS session resumption
 - Allows an FTPS data connection to explicitly resume the TLS 1.2 session established by the control connection
 - Useful for 3D printers and other hardware FTP servers that reject data connections unless the TLS session is reused
 - Useful to fix this error `522 SSL connection failed: session reuse required`.
