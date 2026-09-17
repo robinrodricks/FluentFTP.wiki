@@ -10,6 +10,7 @@
 - [Auto Reconnection](/robinrodricks/FluentFTP/wiki/Automatic-Reconnection)
 - [FTP(S) Connection](/robinrodricks/FluentFTP/wiki/FTP-Connection)
 - [FTP(S) Connection using GnuTLS](https://github.com/robinrodricks/FluentFTP/wiki/FTPS-Connection-using-GnuTLS)
+- [FTP(S) Connection using BouncyCastle](https://github.com/robinrodricks/FluentFTP/wiki/FTPS-Connection-using-BouncyCastle)
 - [FTPS Proxies](/robinrodricks/FluentFTP/wiki/FTPS-Proxies)
 - [Custom Servers](/robinrodricks/FluentFTP/wiki/Custom-Servers)
 - [Custom Commands](/robinrodricks/FluentFTP/wiki/Custom-Commands)
