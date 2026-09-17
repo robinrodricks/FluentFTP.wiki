@@ -132,7 +132,7 @@ _All these settings are properties of the `BouncyCastleFtpConfig` object._
 - `Diagnostic` - Optional callback that receives the non-sensitive connection diagnostics the stream also writes to FluentFTP's log at the Verbose level.
 
 <a name="faq_how"></a>
-## How do I connect with TLS 1.3?
+## How do I connect with BouncyCastle stream?
 
 ```csharp
 using FluentFTP;
