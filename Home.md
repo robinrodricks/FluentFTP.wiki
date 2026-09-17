@@ -11,6 +11,8 @@
 
 - [FTP(S) Connection using GnuTLS](https://github.com/robinrodricks/FluentFTP/wiki/FTPS-Connection-using-GnuTLS) - Connecting to an FTPS server using GnuTLS which supports TLS 1.3.
 
+- [FTP(S) Connection using BouncyCastle](https://github.com/robinrodricks/FluentFTP/wiki/FTPS-Connection-using-BouncyCastle) - Connecting to an FTPS server using BouncyCastle which supports TLS session resumption.
+
 - [FTPS Proxies](/robinrodricks/FluentFTP/wiki/FTPS-Proxies) - Connecting to an FTP/FTPS server through a Proxy.
 
 - [Custom Servers](/robinrodricks/FluentFTP/wiki/Custom-Servers) - How to handle custom FTP servers which behave differently.
