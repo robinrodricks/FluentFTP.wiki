@@ -21,13 +21,11 @@ It is published as an independent Nuget [`FluentFTP.BouncyCastle`](https://www.n
 
 ### Known limitations
 
-- The adapter offers TLS 1.2 only.
-- Client certificates are not supported. If `client.Config.ClientCertificates` is filled, a warning is logged and the handshake proceeds without one.
-- The Bouncy Castle handshake is synchronous, including when used through `AsyncFtpClient`. The custom-stream interface does not pass a cancellation
-  token to the handshake.
-- Bouncy Castle's stream does not observe cancellation tokens on reads and writes. A cancelled `AsyncFtpClient` operation completes only when the
-  socket read timeout (`client.Config.ReadTimeout`) expires.
-
+- Only supports TLS 1.2
+- Does not support client certificates.
+- If `client.Config.ClientCertificates` is filled, a warning is logged and the handshake proceeds without one.
+- FTP connection handshake is synchronous, even when used through `AsyncFtpClient` (we do not pass a cancellation token to the handshake)
+- Cancellation tokens are not supported (Bouncy Castle's stream does not observe cancellation tokens on reads and writes)
 
 ## Settings
 
