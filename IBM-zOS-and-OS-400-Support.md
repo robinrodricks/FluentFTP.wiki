@@ -1,6 +1,6 @@
 FluentFTP has extensive support for all variants of IBM z/OS and OS/400 Servers.
 
-All credits for the development and testing of our excellent IBM z/OS API go to [Michael Stiemke](https://github.com/FanDjango).
+All credits for the development and testing of our excellent IBM z/OS API go to [FanDjango](https://github.com/FanDjango).
 
 z/OS, also historically known as MVS, is only one of IBM's four mainframe operating systems (z/OS, z/VM, z/VSE, z/TPF).
 
