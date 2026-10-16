@@ -146,5 +146,6 @@ Following is a list of FTP attacks and the means FluentFTP uses to protect again
 
 ## Credits
 
+- Credits for discovering and disclosing the MITM vulnerabilities go to [Adrian Dymorz](https://github.com/adymorz)
 - Credits for discovering and disclosing the CRLF vulnerability go to [Pramod Kumar](https://www.linkedin.com/in/pramodkumar2002/).
 - Credits for discovering the URL-encoded, directory traversal, path confusion and Unicode-spoofing vulnerabilities go to [Robin Rodricks](https://github.com/robinrodricks).
