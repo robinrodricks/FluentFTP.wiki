@@ -4,11 +4,15 @@ FluentFTP normally uses [.NET SslStream/SChannel](https://learn.microsoft.com/en
 
 Therefore we integrated the powerful [BouncyCastle](https://www.bouncycastle.org/documentation/documentation-c/) networking library, a .NET library ported from Java, which contains a more flexible implementation of TLS, as an alternative secure and encrypted transport medium. It does NOT currently support TLS 1.3.
 
-We developed a FluentFTP adapter wrapper for BouncyCastle called [FluentFTP.BouncyCastle](__), which works on Windows, Unix and Mac OSX.
+We developed a FluentFTP adapter wrapper for BouncyCastle called [FluentFTP.BouncyCastle](https://github.com/robinrodricks/FluentFTP/tree/master/FluentFTP.BouncyCastle), which works on Windows, Unix and Mac OSX.
+
+![diagram](https://github.com/robinrodricks/FluentFTP/raw/master/.github/bouncy2.png)
 
 ## Packaging
 
 It is published as an independent Nuget [`FluentFTP.BouncyCastle`](https://www.nuget.org/packages/FluentFTP.BouncyCastle), and integrates with the FluentFTP client object.
+
+![diagram](https://github.com/robinrodricks/FluentFTP/raw/master/.github/bouncy1.png)
 
 ## Features
 
