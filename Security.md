@@ -6,12 +6,6 @@ It is enabled by default, but can be [disabled at a granular level](#settings) i
 
 All major security issues are reported as [Github Security Advisories](https://github.com/robinrodricks/FluentFTP/security/advisories).
 
-## Credits
-
-- Credits for discovering and disclosing the MITM vulnerabilities go to [Adrian Dymorz](https://github.com/adymorz)
-- Credits for discovering and disclosing the CRLF vulnerability go to [Pramod Kumar](https://www.linkedin.com/in/pramodkumar2002/).
-- Credits for discovering the URL-encoded, directory traversal, path confusion and Unicode-spoofing vulnerabilities go to [Robin Rodricks](https://github.com/robinrodricks).
-
 ## Background
 
 **TLDR: FTP commands can contain attack-sequences which can execute unintended commands on your FTP server. A new feature in FluentFTP protects against such attacks, using a process called "sanitization".**
@@ -153,3 +147,9 @@ Following is a list of FTP attacks and the means FluentFTP uses to protect again
 
    * If input becomes invalid/empty after cleaning -> defaults to `/`
    * Avoids undefined behavior or accidental execution on unintended paths
+
+## Credits
+
+- Credits for discovering and disclosing the MITM vulnerabilities go to [Adrian Dymorz](https://github.com/adymorz)
+- Credits for discovering and disclosing the CRLF vulnerability go to [Pramod Kumar](https://www.linkedin.com/in/pramodkumar2002/).
+- Credits for discovering the URL-encoded, directory traversal, path confusion and Unicode-spoofing vulnerabilities go to [Robin Rodricks](https://github.com/robinrodricks).
