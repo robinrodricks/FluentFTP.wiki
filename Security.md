@@ -2,6 +2,10 @@ New in version 54, FluentFTP introduces a secure path sanitizer to protect again
 
 It is enabled by default, but can be [disabled at a granular level](#settings) if it affects your FTP file uploads/downloads. It is highly recommended to keep all sanitizer features enabled for the protection of your application/server.
 
+## Advisories
+
+All major security issues are reported as [Github Security Advisories](https://github.com/robinrodricks/FluentFTP/security/advisories).
+
 ## Credits
 
 - Credits for discovering and disclosing the MITM vulnerabilities go to [Adrian Dymorz](https://github.com/adymorz)
